@@ -12,8 +12,8 @@
 "Drama"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 9184,
-"wr": 8.103
+"imdb_votes": 9200,
+"wr": 8.104
 },
 {
 "id": "tt0222012",
@@ -29,8 +29,8 @@
 "Crime"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 15399,
-"wr": 7.896
+"imdb_votes": 15424,
+"wr": 7.897
 },
 {
 "id": "tt0361818",
@@ -45,8 +45,8 @@
 "Romance"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 7102,
-"wr": 7.702
+"imdb_votes": 7111,
+"wr": 7.703
 },
 {
 "id": "tt0242572",
@@ -61,8 +61,8 @@
 "Romance"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 4385,
-"wr": 7.439
+"imdb_votes": 4387,
+"wr": 7.44
 },
 {
 "id": "tt0262037",
@@ -77,8 +77,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2934,
-"wr": 7.268
+"imdb_votes": 2944,
+"wr": 7.271
 },
 {
 "id": "tt0948462",
@@ -92,8 +92,8 @@
 "Drama"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 3681,
-"wr": 7.243
+"imdb_votes": 3685,
+"wr": 7.244
 },
 {
 "id": "tt0285993",
@@ -108,8 +108,8 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 1503,
-"wr": 7.199
+"imdb_votes": 1508,
+"wr": 7.202
 },
 {
 "id": "tt1388441",
@@ -125,8 +125,8 @@
 "Family"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 1747,
-"wr": 6.934
+"imdb_votes": 1749,
+"wr": 6.937
 },
 {
 "id": "tt0810469",
@@ -140,23 +140,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 530,
-"wr": 6.574
-},
-{
-"id": "tt0274604",
-"tmdb_id": 69656,
-"name": "Kannukkul Nilavu",
-"year": 2000,
-"poster": "https://image.tmdb.org/t/p/w500/dYsVevca2nzJ1srdx595dDK3NcJ.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/zNtFyREfrQbC6abWmiUtsfTde8h.jpg",
-"overview": "Gautham meets Dr Rajasekhar, a psychologist, to learn about his memories pertaining to a girl named Gayathri. Rajasekhar learns that he is looking for Shanmugam, who he thinks has killed Gayathri.",
-"genres": [
-"Romance"
-],
-"imdb_rating": 6.7,
-"imdb_votes": 1669,
-"wr": 6.548
+"imdb_votes": 532,
+"wr": 6.579
 },
 {
 "id": "tt2022587",
@@ -172,7 +157,22 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 386,
-"wr": 6.547
+"wr": 6.552
+},
+{
+"id": "tt0274604",
+"tmdb_id": 69656,
+"name": "Kannukkul Nilavu",
+"year": 2000,
+"poster": "https://image.tmdb.org/t/p/w500/dYsVevca2nzJ1srdx595dDK3NcJ.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/zNtFyREfrQbC6abWmiUtsfTde8h.jpg",
+"overview": "Gautham meets Dr Rajasekhar, a psychologist, to learn about his memories pertaining to a girl named Gayathri. Rajasekhar learns that he is looking for Shanmugam, who he thinks has killed Gayathri.",
+"genres": [
+"Romance"
+],
+"imdb_rating": 6.7,
+"imdb_votes": 1673,
+"wr": 6.551
 },
 {
 "id": "tt0354922",
@@ -187,8 +187,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 408,
-"wr": 6.413
+"imdb_votes": 409,
+"wr": 6.417
 },
 {
 "id": "tt4971292",
@@ -203,8 +203,8 @@
 "Action"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 394,
-"wr": 6.325
+"imdb_votes": 395,
+"wr": 6.329
 },
 {
 "id": "tt0308280",
@@ -220,8 +220,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 6253,
-"wr": 7.679
+"imdb_votes": 6264,
+"wr": 7.68
 },
 {
 "id": "tt6832682",
@@ -235,8 +235,8 @@
 "Romance"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 3251,
-"wr": 7.293
+"imdb_votes": 3254,
+"wr": 7.295
 },
 {
 "id": "tt0375997",
@@ -252,8 +252,8 @@
 "Romance"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2925,
-"wr": 7.268
+"imdb_votes": 2929,
+"wr": 7.269
 },
 {
 "id": "tt0357905",
@@ -268,8 +268,8 @@
 "Romance"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2846,
-"wr": 7.261
+"imdb_votes": 2848,
+"wr": 7.262
 },
 {
 "id": "tt1039952",
@@ -285,8 +285,8 @@
 "Crime"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 3961,
-"wr": 7.098
+"imdb_votes": 3963,
+"wr": 7.099
 },
 {
 "id": "tt0294264",
@@ -300,8 +300,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 3509,
-"wr": 6.999
+"imdb_votes": 3517,
+"wr": 7.001
 },
 {
 "id": "tt0807944",
@@ -316,8 +316,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3195,
-"wr": 6.908
+"imdb_votes": 3199,
+"wr": 6.91
 },
 {
 "id": "tt2778674",
@@ -331,8 +331,8 @@
 "Drama"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 2912,
-"wr": 6.745
+"imdb_votes": 2920,
+"wr": 6.747
 },
 {
 "id": "tt0375705",
@@ -347,8 +347,8 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 1152,
-"wr": 6.673
+"imdb_votes": 1151,
+"wr": 6.675
 },
 {
 "id": "tt0386422",
@@ -363,8 +363,8 @@
 "Action"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 705,
-"wr": 6.587
+"imdb_votes": 706,
+"wr": 6.59
 },
 {
 "id": "tt2229996",
@@ -379,8 +379,8 @@
 "Romance"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 393,
-"wr": 6.551
+"imdb_votes": 396,
+"wr": 6.556
 },
 {
 "id": "tt2249388",
@@ -395,7 +395,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 364,
-"wr": 6.51
+"wr": 6.514
 },
 {
 "id": "tt0375514",
@@ -410,8 +410,8 @@
 "Romance"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 517,
-"wr": 6.331
+"imdb_votes": 518,
+"wr": 6.335
 },
 {
 "id": "tt1051252",
@@ -425,8 +425,8 @@
 "Drama"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 1211,
-"wr": 6.298
+"imdb_votes": 1212,
+"wr": 6.301
 },
 {
 "id": "tt0312859",
@@ -441,7 +441,7 @@
 "War"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 10985,
+"imdb_votes": 10995,
 "wr": 8.133
 },
 {
@@ -458,8 +458,8 @@
 "Family"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 5185,
-"wr": 7.892
+"imdb_votes": 5201,
+"wr": 7.894
 },
 {
 "id": "tt0378647",
@@ -474,8 +474,8 @@
 "Drama"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 2488,
-"wr": 7.654
+"imdb_votes": 2491,
+"wr": 7.656
 },
 {
 "id": "tt0386650",
@@ -490,8 +490,8 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 2796,
-"wr": 7.33
+"imdb_votes": 2802,
+"wr": 7.332
 },
 {
 "id": "tt0422908",
@@ -506,8 +506,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 2066,
-"wr": 6.905
+"imdb_votes": 2072,
+"wr": 6.907
 },
 {
 "id": "tt0417241",
@@ -523,8 +523,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3026,
-"wr": 6.9
+"imdb_votes": 3030,
+"wr": 6.902
 },
 {
 "id": "tt6358182",
@@ -539,8 +539,8 @@
 "Family"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1220,
-"wr": 6.793
+"imdb_votes": 1221,
+"wr": 6.795
 },
 {
 "id": "tt0331621",
@@ -556,8 +556,8 @@
 "Romance"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 1232,
-"wr": 6.684
+"imdb_votes": 1234,
+"wr": 6.687
 },
 {
 "id": "tt0459186",
@@ -572,8 +572,8 @@
 "Romance"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 398,
-"wr": 6.581
+"imdb_votes": 399,
+"wr": 6.586
 },
 {
 "id": "tt2326107",
@@ -588,8 +588,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 2142,
-"wr": 6.435
+"imdb_votes": 2146,
+"wr": 6.437
 },
 {
 "id": "tt0327761",
@@ -605,22 +605,7 @@
 ],
 "imdb_rating": 6.3,
 "imdb_votes": 1312,
-"wr": 6.298
-},
-{
-"id": "tt0384495",
-"tmdb_id": 69663,
-"name": "Samurai",
-"year": 2002,
-"poster": "https://image.tmdb.org/t/p/w500/8NPoHZK4vkDEfY0YiHMVcqebS9C.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/fQmt4yQ3Kwt2KKt0pQSolr1CZYn.jpg",
-"overview": "Thiyagu is a medico who leads a masked gang of four to abduct corrupt politicians and bureaucrats who use the loophole in law to enjoy their prison term in hospitals or guest houses. Deiva, a schoolgirl and daughter of the police officer who is hot on the trail of the mysterious gang, has a crush on Thiyagu, but she is not aware of his real identity.",
-"genres": [
-"Action"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 714,
-"wr": 6.297
+"wr": 6.301
 },
 {
 "id": "tt1621983",
@@ -635,8 +620,23 @@
 "Drama"
 ],
 "imdb_rating": 6.3,
+"imdb_votes": 720,
+"wr": 6.301
+},
+{
+"id": "tt0384495",
+"tmdb_id": 69663,
+"name": "Samurai",
+"year": 2002,
+"poster": "https://image.tmdb.org/t/p/w500/8NPoHZK4vkDEfY0YiHMVcqebS9C.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/fQmt4yQ3Kwt2KKt0pQSolr1CZYn.jpg",
+"overview": "Thiyagu is a medico who leads a masked gang of four to abduct corrupt politicians and bureaucrats who use the loophole in law to enjoy their prison term in hospitals or guest houses. Deiva, a schoolgirl and daughter of the police officer who is hot on the trail of the mysterious gang, has a crush on Thiyagu, but she is not aware of his real identity.",
+"genres": [
+"Action"
+],
+"imdb_rating": 6.3,
 "imdb_votes": 715,
-"wr": 6.297
+"wr": 6.301
 },
 {
 "id": "tt0330977",
@@ -651,8 +651,8 @@
 "Action"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 2389,
-"wr": 6.158
+"imdb_votes": 2393,
+"wr": 6.159
 },
 {
 "id": "tt0367495",
@@ -661,13 +661,13 @@
 "year": 2003,
 "poster": "https://image.tmdb.org/t/p/w500/nT556HbikCCLABe8xQ4zQ2QIb0O.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/9QaebfA43SkffIy6sDFje5q0jdk.jpg",
-"overview": "Anbarasu, young and arrogant, and Nallasivam, damaged - physically but not spiritually - by life, are thrown together by circumstances, and find that they are in some ways bound together by fate.",
+"overview": "Anbarasu, an arrogant advertisement director, and Nallasivam, a physically deformed social activist, meet while waiting for a flight in Bhubaneswar. Both men are desperate to reach Chennai: the former has to attend his upcoming wedding, and the latter has to deliver a ₹32 lakh compensation to a group of union workers. Heavy rainfall causes total flight cancellations and floods the city, leaving Anbarasu with no choice but to share a hotel room with Sivam for the night, and soon, the pair find themselves embarking on a journey to Chennai together.",
 "genres": [
 "Comedy",
 "Drama"
 ],
 "imdb_rating": 8.6,
-"imdb_votes": 28838,
+"imdb_votes": 28883,
 "wr": 8.523
 },
 {
@@ -675,16 +675,16 @@
 "tmdb_id": 69638,
 "name": "Pithamagan",
 "year": 2003,
-"poster": "https://image.tmdb.org/t/p/w500/5arTF1o6FvdgJoVZzFmzyB9U6O.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/8iBGlQm72f3nb4piDq1ei2bvNBz.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/rVjlkoD5jfSkSrVJlaBlxFOQ4X0.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/w7Q1pGDPtBmLmEqbtqfTHw6INA2.jpg",
 "overview": "A young orphan grows up in a graveyard and is devoid of any human feelings; when he leaves the cemetery and meets people, he experiences emotions for the first time.",
 "genres": [
 "Action",
 "Drama"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 8595,
-"wr": 8.091
+"imdb_votes": 8610,
+"wr": 8.092
 },
 {
 "id": "tt0375878",
@@ -700,8 +700,8 @@
 "Action"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 7630,
-"wr": 7.802
+"imdb_votes": 7640,
+"wr": 7.803
 },
 {
 "id": "tt0375880",
@@ -717,8 +717,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 2799,
-"wr": 7.551
+"imdb_votes": 2807,
+"wr": 7.554
 },
 {
 "id": "tt0373733",
@@ -734,8 +734,8 @@
 "Romance"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 4524,
-"wr": 7.036
+"imdb_votes": 4531,
+"wr": 7.037
 },
 {
 "id": "tt0376144",
@@ -750,8 +750,8 @@
 "Drama"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 2752,
-"wr": 7.032
+"imdb_votes": 2757,
+"wr": 7.034
 },
 {
 "id": "tt0434105",
@@ -767,8 +767,8 @@
 "Action"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 795,
-"wr": 6.962
+"imdb_votes": 801,
+"wr": 6.968
 },
 {
 "id": "tt3332304",
@@ -785,8 +785,8 @@
 "Romance"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3573,
-"wr": 6.924
+"imdb_votes": 3582,
+"wr": 6.926
 },
 {
 "id": "tt0362548",
@@ -803,8 +803,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1912,
-"wr": 6.889
+"imdb_votes": 1913,
+"wr": 6.891
 },
 {
 "id": "tt0388323",
@@ -819,8 +819,8 @@
 "Romance"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 760,
-"wr": 6.859
+"imdb_votes": 761,
+"wr": 6.862
 },
 {
 "id": "tt0382866",
@@ -835,7 +835,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 812,
-"wr": 6.656
+"wr": 6.659
 },
 {
 "id": "tt0476706",
@@ -850,8 +850,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 2742,
-"wr": 6.592
+"imdb_votes": 2750,
+"wr": 6.594
 },
 {
 "id": "tt1699525",
@@ -867,8 +867,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 569,
-"wr": 6.37
+"imdb_votes": 574,
+"wr": 6.374
 },
 {
 "id": "tt8116258",
@@ -885,8 +885,8 @@
 "Action"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 527,
-"wr": 6.263
+"imdb_votes": 531,
+"wr": 6.266
 },
 {
 "id": "tt0466854",
@@ -902,8 +902,8 @@
 "Drama"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 785,
-"wr": 6.253
+"imdb_votes": 787,
+"wr": 6.257
 },
 {
 "id": "tt0390184",
@@ -918,8 +918,8 @@
 "Romance"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 461,
-"wr": 6.234
+"imdb_votes": 462,
+"wr": 6.238
 },
 {
 "id": "tt0364647",
@@ -934,8 +934,8 @@
 "Action"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 9976,
-"wr": 8.208
+"imdb_votes": 10004,
+"wr": 8.209
 },
 {
 "id": "tt0422320",
@@ -952,7 +952,7 @@
 "Romance"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 19441,
+"imdb_votes": 19463,
 "wr": 8.107
 },
 {
@@ -967,8 +967,8 @@
 "Comedy"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 4460,
-"wr": 7.688
+"imdb_votes": 4472,
+"wr": 7.69
 },
 {
 "id": "tt0375571",
@@ -984,8 +984,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 5619,
-"wr": 7.658
+"imdb_votes": 5626,
+"wr": 7.659
 },
 {
 "id": "tt0439418",
@@ -1001,8 +1001,8 @@
 "Romance"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 3486,
-"wr": 7.542
+"imdb_votes": 3493,
+"wr": 7.544
 },
 {
 "id": "tt0411131",
@@ -1017,8 +1017,8 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 1368,
-"wr": 7.165
+"imdb_votes": 1371,
+"wr": 7.168
 },
 {
 "id": "tt0453740",
@@ -1033,8 +1033,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 1407,
-"wr": 7.058
+"imdb_votes": 1411,
+"wr": 7.061
 },
 {
 "id": "tt0464106",
@@ -1050,8 +1050,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 3368,
-"wr": 6.993
+"imdb_votes": 3373,
+"wr": 6.994
 },
 {
 "id": "tt0459449",
@@ -1066,7 +1066,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 1889,
-"wr": 6.887
+"wr": 6.889
 },
 {
 "id": "tt0422934",
@@ -1081,8 +1081,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1924,
-"wr": 6.43
+"imdb_votes": 1927,
+"wr": 6.432
 },
 {
 "id": "tt0376003",
@@ -1099,7 +1099,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 578,
-"wr": 6.37
+"wr": 6.374
 },
 {
 "id": "tt0881894",
@@ -1114,8 +1114,8 @@
 "Drama"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 1905,
-"wr": 6.298
+"imdb_votes": 1907,
+"wr": 6.3
 },
 {
 "id": "tt0463939",
@@ -1131,7 +1131,7 @@
 ],
 "imdb_rating": 6.2,
 "imdb_votes": 515,
-"wr": 6.263
+"wr": 6.267
 },
 {
 "id": "tt1483773",
@@ -1148,7 +1148,7 @@
 ],
 "imdb_rating": 6.1,
 "imdb_votes": 790,
-"wr": 6.209
+"wr": 6.212
 },
 {
 "id": "tt0376127",
@@ -1165,7 +1165,7 @@
 "Crime"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 27287,
+"imdb_votes": 27367,
 "wr": 8.326
 },
 {
@@ -1182,7 +1182,7 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 17270,
+"imdb_votes": 17289,
 "wr": 7.529
 },
 {
@@ -1198,8 +1198,8 @@
 "Romance"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 8301,
-"wr": 7.281
+"imdb_votes": 8309,
+"wr": 7.282
 },
 {
 "id": "tt0453190",
@@ -1215,8 +1215,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 1574,
-"wr": 7.215
+"imdb_votes": 1576,
+"wr": 7.218
 },
 {
 "id": "tt0449869",
@@ -1232,8 +1232,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 8350,
-"wr": 7.103
+"imdb_votes": 8379,
+"wr": 7.104
 },
 {
 "id": "tt0768708",
@@ -1248,8 +1248,8 @@
 "Family"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 642,
-"wr": 6.962
+"imdb_votes": 643,
+"wr": 6.966
 },
 {
 "id": "tt0466679",
@@ -1264,8 +1264,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 833,
-"wr": 6.707
+"imdb_votes": 834,
+"wr": 6.71
 },
 {
 "id": "tt0497573",
@@ -1280,8 +1280,8 @@
 "Romance"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 1180,
-"wr": 6.677
+"imdb_votes": 1182,
+"wr": 6.68
 },
 {
 "id": "tt0808892",
@@ -1296,8 +1296,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 508,
-"wr": 6.634
+"imdb_votes": 509,
+"wr": 6.638
 },
 {
 "id": "tt0458184",
@@ -1313,7 +1313,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 563,
-"wr": 6.585
+"wr": 6.589
 },
 {
 "id": "tt0475756",
@@ -1328,8 +1328,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 5487,
-"wr": 6.553
+"imdb_votes": 5498,
+"wr": 6.554
 },
 {
 "id": "tt0455578",
@@ -1344,8 +1344,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 425,
-"wr": 6.356
+"imdb_votes": 426,
+"wr": 6.361
 },
 {
 "id": "tt0459566",
@@ -1359,8 +1359,8 @@
 "Drama"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 626,
-"wr": 6.259
+"imdb_votes": 627,
+"wr": 6.262
 },
 {
 "id": "tt0439714",
@@ -1376,7 +1376,7 @@
 ],
 "imdb_rating": 6.1,
 "imdb_votes": 1479,
-"wr": 6.179
+"wr": 6.181
 },
 {
 "id": "tt0459516",
@@ -1392,8 +1392,8 @@
 "Crime"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 9914,
-"wr": 8.207
+"imdb_votes": 9942,
+"wr": 8.208
 },
 {
 "id": "tt0455829",
@@ -1408,8 +1408,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 8958,
-"wr": 7.739
+"imdb_votes": 8970,
+"wr": 7.74
 },
 {
 "id": "tt2325675",
@@ -1423,8 +1423,8 @@
 "Drama"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 1382,
-"wr": 7.284
+"imdb_votes": 1385,
+"wr": 7.288
 },
 {
 "id": "tt0888503",
@@ -1439,8 +1439,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 1730,
-"wr": 7.249
+"imdb_votes": 1736,
+"wr": 7.252
 },
 {
 "id": "tt0442781",
@@ -1454,8 +1454,8 @@
 "Drama"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 4180,
-"wr": 7.106
+"imdb_votes": 4185,
+"wr": 7.107
 },
 {
 "id": "tt1045898",
@@ -1469,8 +1469,8 @@
 "Drama"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 909,
-"wr": 7.059
+"imdb_votes": 911,
+"wr": 7.063
 },
 {
 "id": "tt0464071",
@@ -1485,8 +1485,8 @@
 "Romance"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 4741,
-"wr": 6.96
+"imdb_votes": 4750,
+"wr": 6.961
 },
 {
 "id": "tt0485486",
@@ -1502,8 +1502,8 @@
 "Action"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 1610,
-"wr": 6.792
+"imdb_votes": 1615,
+"wr": 6.795
 },
 {
 "id": "tt1034402",
@@ -1518,7 +1518,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 531,
-"wr": 6.609
+"wr": 6.613
 },
 {
 "id": "tt2325589",
@@ -1535,8 +1535,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 351,
-"wr": 6.53
+"imdb_votes": 353,
+"wr": 6.536
 },
 {
 "id": "tt3358534",
@@ -1551,8 +1551,8 @@
 "Romance"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1076,
-"wr": 6.401
+"imdb_votes": 1084,
+"wr": 6.405
 },
 {
 "id": "tt0910869",
@@ -1567,8 +1567,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 471,
-"wr": 6.265
+"imdb_votes": 472,
+"wr": 6.269
 },
 {
 "id": "tt0458176",
@@ -1584,7 +1584,7 @@
 ],
 "imdb_rating": 6.1,
 "imdb_votes": 375,
-"wr": 6.242
+"wr": 6.246
 },
 {
 "id": "tt1480296",
@@ -1600,7 +1600,7 @@
 ],
 "imdb_rating": 6.1,
 "imdb_votes": 636,
-"wr": 6.219
+"wr": 6.223
 },
 {
 "id": "tt1501298",
@@ -1615,8 +1615,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.5,
-"imdb_votes": 3917,
-"wr": 8.052
+"imdb_votes": 3922,
+"wr": 8.053
 },
 {
 "id": "tt0458050",
@@ -1632,8 +1632,8 @@
 "Action"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 4643,
-"wr": 7.862
+"imdb_votes": 4653,
+"wr": 7.864
 },
 {
 "id": "tt1034053",
@@ -1649,15 +1649,15 @@
 "Romance"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 2347,
-"wr": 7.561
+"imdb_votes": 2350,
+"wr": 7.563
 },
 {
 "id": "tt0479751",
 "tmdb_id": 24049,
 "name": "Sivaji: The Boss",
 "year": 2007,
-"poster": "https://image.tmdb.org/t/p/w500/3ZckU1gr33fjIcVXM60exv2knaG.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/t5oPb8q91gdClkyJG2hxyebEglv.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/vpVF5tPI5v7h9knuwnwpPSaRToW.jpg",
 "overview": "A wealthy engineer arrives in India with the mission of serving the nation and investing in the country's welfare but is met with strong opposition from corrupt officials and politicians. After being faced with insurmountable hardships, he decides to take drastic measures.",
 "genres": [
@@ -1665,7 +1665,7 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 24470,
+"imdb_votes": 24532,
 "wr": 7.549
 },
 {
@@ -1683,7 +1683,7 @@
 "Comedy"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 15213,
+"imdb_votes": 15227,
 "wr": 7.52
 },
 {
@@ -1698,8 +1698,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 2905,
-"wr": 7.489
+"imdb_votes": 2909,
+"wr": 7.491
 },
 {
 "id": "tt2355791",
@@ -1714,8 +1714,8 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 3158,
-"wr": 7.362
+"imdb_votes": 3171,
+"wr": 7.365
 },
 {
 "id": "tt0920457",
@@ -1730,7 +1730,7 @@
 "Thriller"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 8815,
+"imdb_votes": 8820,
 "wr": 7.198
 },
 {
@@ -1746,8 +1746,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 934,
-"wr": 6.732
+"imdb_votes": 935,
+"wr": 6.735
 },
 {
 "id": "tt1160328",
@@ -1761,8 +1761,8 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 615,
-"wr": 6.716
+"imdb_votes": 616,
+"wr": 6.72
 },
 {
 "id": "tt1166809",
@@ -1776,8 +1776,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 454,
-"wr": 6.578
+"imdb_votes": 455,
+"wr": 6.582
 },
 {
 "id": "tt1999910",
@@ -1791,8 +1791,8 @@
 "Drama"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 2191,
-"wr": 6.505
+"imdb_votes": 2193,
+"wr": 6.506
 },
 {
 "id": "tt0977625",
@@ -1808,7 +1808,7 @@
 ],
 "imdb_rating": 6.8,
 "imdb_votes": 420,
-"wr": 6.445
+"wr": 6.449
 },
 {
 "id": "tt1436481",
@@ -1823,8 +1823,24 @@
 "Drama"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 2695,
-"wr": 6.372
+"imdb_votes": 2705,
+"wr": 6.373
+},
+{
+"id": "tt0955313",
+"tmdb_id": 63669,
+"name": "Pachaikili Muthucharam",
+"year": 2007,
+"poster": "https://image.tmdb.org/t/p/w500/eAkM2EXdF9IndayhU4PHpEl4nwq.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/5Og8bmZU6vNdlXTMg6z2lA8iGFC.jpg",
+"overview": "After starting an affair with a married woman, a married man's life starts changing for the worse in more ways than he could imagine.",
+"genres": [
+"Action",
+"Thriller"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 702,
+"wr": 6.301
 },
 {
 "id": "tt4102346",
@@ -1840,24 +1856,8 @@
 "Action"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 786,
-"wr": 6.297
-},
-{
-"id": "tt0955313",
-"tmdb_id": 63669,
-"name": "Pachaikili Muthucharam",
-"year": 2007,
-"poster": "https://image.tmdb.org/t/p/w500/eAkM2EXdF9IndayhU4PHpEl4nwq.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/5Og8bmZU6vNdlXTMg6z2lA8iGFC.jpg",
-"overview": "After starting an affair with a married woman, a married man's life starts changing for the worse in more ways than he could imagine.",
-"genres": [
-"Action",
-"Thriller"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 701,
-"wr": 6.297
+"imdb_votes": 789,
+"wr": 6.301
 },
 {
 "id": "tt1503167",
@@ -1873,8 +1873,8 @@
 "Action"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 675,
-"wr": 6.257
+"imdb_votes": 676,
+"wr": 6.26
 },
 {
 "id": "tt1180583",
@@ -1889,7 +1889,7 @@
 "Romance"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 16263,
+"imdb_votes": 16305,
 "wr": 8.09
 },
 {
@@ -1906,8 +1906,8 @@
 "Romance"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 2762,
-"wr": 7.694
+"imdb_votes": 2769,
+"wr": 7.696
 },
 {
 "id": "tt1922545",
@@ -1923,8 +1923,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 2756,
-"wr": 7.62
+"imdb_votes": 2761,
+"wr": 7.622
 },
 {
 "id": "tt1621424",
@@ -1939,8 +1939,8 @@
 "Romance"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 1730,
-"wr": 7.376
+"imdb_votes": 1731,
+"wr": 7.378
 },
 {
 "id": "tt1382339",
@@ -1956,15 +1956,15 @@
 "Family"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2513,
-"wr": 7.229
+"imdb_votes": 2517,
+"wr": 7.231
 },
 {
 "id": "tt0479651",
 "tmdb_id": 17888,
 "name": "Dasavatharam",
 "year": 2008,
-"poster": "https://image.tmdb.org/t/p/w500/xUTVWhYSQktqnmxk7ENDnf2Wq9w.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/6JVJEJmFb0cL7r7p00BvNDeC70Y.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/sVImmZxxflmCxhsMEgWyoPWoTTe.jpg",
 "overview": "Bio-technologist Govind K Somaiyya sets about on a precarious journey to India to retrieve a vial containing a deadly virus and prevent it from reaching the wrong hands of an ex-CIA agent and deadly assassins.",
 "genres": [
@@ -1972,8 +1972,8 @@
 "Adventure"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 11790,
-"wr": 7.221
+"imdb_votes": 11810,
+"wr": 7.222
 },
 {
 "id": "tt1526875",
@@ -1989,8 +1989,8 @@
 "Family"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 1889,
-"wr": 7.214
+"imdb_votes": 1890,
+"wr": 7.216
 },
 {
 "id": "tt1286811",
@@ -2005,7 +2005,7 @@
 ],
 "imdb_rating": 8.2,
 "imdb_votes": 820,
-"wr": 7.154
+"wr": 7.157
 },
 {
 "id": "tt1388444",
@@ -2021,8 +2021,8 @@
 "Action"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 3134,
-"wr": 7.133
+"imdb_votes": 3151,
+"wr": 7.135
 },
 {
 "id": "tt1308015",
@@ -2037,8 +2037,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 1663,
-"wr": 6.798
+"imdb_votes": 1666,
+"wr": 6.8
 },
 {
 "id": "tt1476431",
@@ -2053,8 +2053,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 304,
-"wr": 6.6
+"imdb_votes": 306,
+"wr": 6.606
 },
 {
 "id": "tt1233329",
@@ -2069,7 +2069,7 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 330,
-"wr": 6.321
+"wr": 6.326
 },
 {
 "id": "tt1417299",
@@ -2085,8 +2085,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 6520,
-"wr": 7.687
+"imdb_votes": 6527,
+"wr": 7.688
 },
 {
 "id": "tt1355546",
@@ -2102,7 +2102,7 @@
 "Comedy"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 12990,
+"imdb_votes": 13018,
 "wr": 7.6
 },
 {
@@ -2118,8 +2118,8 @@
 "Horror"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 11522,
-"wr": 7.312
+"imdb_votes": 11576,
+"wr": 7.313
 },
 {
 "id": "tt1379228",
@@ -2134,8 +2134,8 @@
 "Action"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 2508,
-"wr": 7.3
+"imdb_votes": 2510,
+"wr": 7.301
 },
 {
 "id": "tt1670635",
@@ -2150,8 +2150,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2083,
-"wr": 7.177
+"imdb_votes": 2089,
+"wr": 7.18
 },
 {
 "id": "tt1997455",
@@ -2165,8 +2165,8 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 1663,
-"wr": 7.173
+"imdb_votes": 1668,
+"wr": 7.176
 },
 {
 "id": "tt1804623",
@@ -2181,8 +2181,8 @@
 "Family"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 1343,
-"wr": 7.101
+"imdb_votes": 1346,
+"wr": 7.104
 },
 {
 "id": "tt3144804",
@@ -2198,7 +2198,7 @@
 ],
 "imdb_rating": 8.5,
 "imdb_votes": 440,
-"wr": 6.969
+"wr": 6.973
 },
 {
 "id": "tt1535020",
@@ -2213,8 +2213,8 @@
 "Adventure"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1704,
-"wr": 6.865
+"imdb_votes": 1708,
+"wr": 6.868
 },
 {
 "id": "tt1496872",
@@ -2229,8 +2229,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 2274,
-"wr": 6.854
+"imdb_votes": 2279,
+"wr": 6.856
 },
 {
 "id": "tt2196091",
@@ -2246,8 +2246,8 @@
 "Romance"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 813,
-"wr": 6.791
+"imdb_votes": 815,
+"wr": 6.795
 },
 {
 "id": "tt13612828",
@@ -2263,7 +2263,7 @@
 ],
 "imdb_rating": 6.8,
 "imdb_votes": 1027,
-"wr": 6.551
+"wr": 6.554
 },
 {
 "id": "tt1512888",
@@ -2278,8 +2278,8 @@
 "Adventure"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 8734,
-"wr": 7.915
+"imdb_votes": 8752,
+"wr": 7.916
 },
 {
 "id": "tt1609168",
@@ -2294,8 +2294,8 @@
 "Romance"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 7844,
-"wr": 7.896
+"imdb_votes": 7863,
+"wr": 7.897
 },
 {
 "id": "tt1365030",
@@ -2311,8 +2311,8 @@
 "Romance"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 3243,
-"wr": 7.522
+"imdb_votes": 3250,
+"wr": 7.524
 },
 {
 "id": "tt1305797",
@@ -2328,8 +2328,8 @@
 "Adventure"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 34464,
-"wr": 7.174
+"imdb_votes": 34552,
+"wr": 7.175
 },
 {
 "id": "tt1720047",
@@ -2344,8 +2344,8 @@
 "Romance"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 1610,
-"wr": 7.162
+"imdb_votes": 1612,
+"wr": 7.164
 },
 {
 "id": "tt1606183",
@@ -2361,8 +2361,8 @@
 "Action"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 3338,
-"wr": 7.068
+"imdb_votes": 3347,
+"wr": 7.07
 },
 {
 "id": "tt1507005",
@@ -2379,8 +2379,8 @@
 "Crime"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 3154,
-"wr": 6.982
+"imdb_votes": 3161,
+"wr": 6.984
 },
 {
 "id": "tt2613012",
@@ -2394,8 +2394,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 1515,
-"wr": 6.961
+"imdb_votes": 1519,
+"wr": 6.964
 },
 {
 "id": "tt1655607",
@@ -2410,8 +2410,8 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 8934,
-"wr": 6.929
+"imdb_votes": 8953,
+"wr": 6.93
 },
 {
 "id": "tt1784552",
@@ -2425,8 +2425,8 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 702,
-"wr": 6.916
+"imdb_votes": 705,
+"wr": 6.921
 },
 {
 "id": "tt1841762",
@@ -2442,8 +2442,8 @@
 "Romance"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 1224,
-"wr": 6.903
+"imdb_votes": 1230,
+"wr": 6.907
 },
 {
 "id": "tt1664806",
@@ -2459,8 +2459,8 @@
 "Crime"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 5216,
-"wr": 6.887
+"imdb_votes": 5226,
+"wr": 6.888
 },
 {
 "id": "tt1496832",
@@ -2476,8 +2476,8 @@
 "Romance"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 4135,
-"wr": 6.621
+"imdb_votes": 4146,
+"wr": 6.623
 },
 {
 "id": "tt1815775",
@@ -2493,7 +2493,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 643,
-"wr": 6.61
+"wr": 6.614
 },
 {
 "id": "tt1931589",
@@ -2507,8 +2507,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 366,
-"wr": 6.511
+"imdb_votes": 368,
+"wr": 6.516
 },
 {
 "id": "tt1421036",
@@ -2523,8 +2523,8 @@
 "Romance"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 1777,
-"wr": 6.49
+"imdb_votes": 1783,
+"wr": 6.493
 },
 {
 "id": "tt1735932",
@@ -2540,8 +2540,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 527,
-"wr": 6.366
+"imdb_votes": 529,
+"wr": 6.37
 },
 {
 "id": "tt1507255",
@@ -2556,8 +2556,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 452,
-"wr": 6.266
+"imdb_votes": 453,
+"wr": 6.27
 },
 {
 "id": "tt1496729",
@@ -2574,8 +2574,8 @@
 "Drama"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 6216,
-"wr": 8.108
+"imdb_votes": 6233,
+"wr": 8.11
 },
 {
 "id": "tt1857670",
@@ -2590,8 +2590,8 @@
 "Family"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 7686,
-"wr": 8.069
+"imdb_votes": 7713,
+"wr": 8.071
 },
 {
 "id": "tt1821317",
@@ -2607,8 +2607,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 8089,
-"wr": 7.901
+"imdb_votes": 8109,
+"wr": 7.903
 },
 {
 "id": "tt1705772",
@@ -2623,8 +2623,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 17908,
-"wr": 7.72
+"imdb_votes": 17929,
+"wr": 7.721
 },
 {
 "id": "tt1851988",
@@ -2639,8 +2639,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 7155,
-"wr": 7.703
+"imdb_votes": 7164,
+"wr": 7.704
 },
 {
 "id": "tt2072167",
@@ -2655,8 +2655,8 @@
 "Family"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 4788,
-"wr": 7.457
+"imdb_votes": 4805,
+"wr": 7.459
 },
 {
 "id": "tt1843335",
@@ -2672,8 +2672,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 2485,
-"wr": 7.44
+"imdb_votes": 2488,
+"wr": 7.442
 },
 {
 "id": "tt2078763",
@@ -2687,8 +2687,8 @@
 "Drama"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 1329,
-"wr": 7.382
+"imdb_votes": 1334,
+"wr": 7.386
 },
 {
 "id": "tt2065924",
@@ -2702,8 +2702,8 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 2501,
-"wr": 7.37
+"imdb_votes": 2505,
+"wr": 7.372
 },
 {
 "id": "tt1712057",
@@ -2719,8 +2719,8 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 2260,
-"wr": 7.061
+"imdb_votes": 2264,
+"wr": 7.063
 },
 {
 "id": "tt2145803",
@@ -2735,8 +2735,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 1023,
-"wr": 7.056
+"imdb_votes": 1025,
+"wr": 7.06
 },
 {
 "id": "tt1821478",
@@ -2752,7 +2752,7 @@
 "Romance"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 8718,
+"imdb_votes": 8732,
 "wr": 6.928
 },
 {
@@ -2768,9 +2768,9 @@
 "Science Fiction",
 "Thriller"
 ],
-"imdb_rating": 6.7,
-"imdb_votes": 15105,
-"wr": 6.675
+"imdb_rating": 6.8,
+"imdb_votes": 15138,
+"wr": 6.769
 },
 {
 "id": "tt2034026",
@@ -2785,8 +2785,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 2732,
-"wr": 6.592
+"imdb_votes": 2744,
+"wr": 6.593
 },
 {
 "id": "tt3577454",
@@ -2801,7 +2801,7 @@
 ],
 "imdb_rating": 6.8,
 "imdb_votes": 313,
-"wr": 6.416
+"wr": 6.42
 },
 {
 "id": "tt1606376",
@@ -2816,8 +2816,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 1444,
-"wr": 6.357
+"imdb_votes": 1445,
+"wr": 6.36
 },
 {
 "id": "tt2053397",
@@ -2833,7 +2833,7 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 315,
-"wr": 6.32
+"wr": 6.325
 },
 {
 "id": "tt1821607",
@@ -2850,8 +2850,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 2279,
-"wr": 6.299
+"imdb_votes": 2283,
+"wr": 6.3
 },
 {
 "id": "tt1855110",
@@ -2866,8 +2866,8 @@
 "Romance"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 923,
-"wr": 6.25
+"imdb_votes": 924,
+"wr": 6.253
 },
 {
 "id": "tt1965272",
@@ -2881,7 +2881,7 @@
 "Action"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 14478,
+"imdb_votes": 14480,
 "wr": 6.113
 },
 {
@@ -2889,7 +2889,7 @@
 "tmdb_id": 143010,
 "name": "Thuppakki",
 "year": 2012,
-"poster": "https://image.tmdb.org/t/p/w500/18Hvx5MDIVnoexyehnGmMQE1lod.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/uTQNCqMnSDbZghFYNmzDvTVD413.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/qpakrk2P4uyuxgxjTFqEE1S88zp.jpg",
 "overview": "An army officer sets out to save the people of his country when he learns that an entire network of terrorists are operating in the city and are planning to carry out multiple terror attacks.",
 "genres": [
@@ -2897,7 +2897,7 @@
 "Thriller"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 42003,
+"imdb_votes": 42062,
 "wr": 8.058
 },
 {
@@ -2913,8 +2913,8 @@
 "Drama"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 7012,
-"wr": 7.962
+"imdb_votes": 7035,
+"wr": 7.964
 },
 {
 "id": "tt2585562",
@@ -2931,8 +2931,8 @@
 "Horror"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 10024,
-"wr": 7.754
+"imdb_votes": 10056,
+"wr": 7.755
 },
 {
 "id": "tt2180477",
@@ -2947,8 +2947,8 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 18607,
-"wr": 7.723
+"imdb_votes": 18638,
+"wr": 7.724
 },
 {
 "id": "tt2146960",
@@ -2962,8 +2962,8 @@
 "Drama"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 2490,
-"wr": 7.654
+"imdb_votes": 2493,
+"wr": 7.656
 },
 {
 "id": "tt2123129",
@@ -2978,8 +2978,8 @@
 "Romance"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 7452,
-"wr": 7.269
+"imdb_votes": 7475,
+"wr": 7.27
 },
 {
 "id": "tt2331167",
@@ -2995,8 +2995,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2144,
-"wr": 7.185
+"imdb_votes": 2152,
+"wr": 7.188
 },
 {
 "id": "tt2404801",
@@ -3011,8 +3011,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1914,
-"wr": 6.89
+"imdb_votes": 1920,
+"wr": 6.892
 },
 {
 "id": "tt2262126",
@@ -3026,8 +3026,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 1950,
-"wr": 6.827
+"imdb_votes": 1956,
+"wr": 6.83
 },
 {
 "id": "tt2845796",
@@ -3042,8 +3042,8 @@
 "Romance"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1312,
-"wr": 6.809
+"imdb_votes": 1318,
+"wr": 6.812
 },
 {
 "id": "tt2238837",
@@ -3058,8 +3058,8 @@
 "Romance"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 1668,
-"wr": 6.798
+"imdb_votes": 1670,
+"wr": 6.801
 },
 {
 "id": "tt2404818",
@@ -3074,8 +3074,8 @@
 "Romance"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 924,
-"wr": 6.778
+"imdb_votes": 926,
+"wr": 6.781
 },
 {
 "id": "tt2199330",
@@ -3090,8 +3090,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 863,
-"wr": 6.761
+"imdb_votes": 864,
+"wr": 6.764
 },
 {
 "id": "tt2544722",
@@ -3105,8 +3105,8 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 607,
-"wr": 6.713
+"imdb_votes": 609,
+"wr": 6.717
 },
 {
 "id": "tt2391732",
@@ -3122,8 +3122,8 @@
 "Action"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1012,
-"wr": 6.6
+"imdb_votes": 1013,
+"wr": 6.603
 },
 {
 "id": "tt1296162",
@@ -3138,8 +3138,8 @@
 "Romance"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 370,
-"wr": 6.459
+"imdb_votes": 371,
+"wr": 6.463
 },
 {
 "id": "tt2342227",
@@ -3154,8 +3154,8 @@
 "Romance"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 2189,
-"wr": 6.436
+"imdb_votes": 2191,
+"wr": 6.438
 },
 {
 "id": "tt2281103",
@@ -3171,14 +3171,14 @@
 ],
 "imdb_rating": 6.7,
 "imdb_votes": 508,
-"wr": 6.432
+"wr": 6.436
 },
 {
 "id": "tt2217781",
 "tmdb_id": 117072,
 "name": "Dhoni",
 "year": 2012,
-"poster": "https://image.tmdb.org/t/p/w500/liCUJ1Ri4lewwQMmMfTaCdW7tb2.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/aRNPYeTWmj4thmPIO3tEPnfFvis.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/4umxWFgjKtgsPjN7B3oV2lGq4V4.jpg",
 "overview": "A 14 year old boy aspires to become an attacking wicketkeeper-batsman, where his father wants his son to become a MBA graduate.",
 "genres": [
@@ -3186,8 +3186,8 @@
 "Family"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 796,
-"wr": 6.43
+"imdb_votes": 795,
+"wr": 6.434
 },
 {
 "id": "tt2359201",
@@ -3202,8 +3202,8 @@
 "Romance"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 2207,
-"wr": 6.367
+"imdb_votes": 2210,
+"wr": 6.369
 },
 {
 "id": "tt2246837",
@@ -3218,8 +3218,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 7900,
-"wr": 6.299
+"imdb_votes": 7929,
+"wr": 6.3
 },
 {
 "id": "tt1841504",
@@ -3235,8 +3235,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 496,
-"wr": 6.231
+"imdb_votes": 499,
+"wr": 6.234
 },
 {
 "id": "tt1891755",
@@ -3251,23 +3251,23 @@
 "Crime"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 11837,
-"wr": 6.207
+"imdb_votes": 11843,
+"wr": 6.208
 },
 {
 "id": "tt2271641",
 "tmdb_id": 78686,
 "name": "Thaandavam",
 "year": 2012,
-"poster": "https://image.tmdb.org/t/p/w500/tCUGqY1zN8JX7Vg5iK4oDUD3FBn.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/j9Cp5bfTmBSjxT9wSxsjXhUYg1B.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/q3hJe22wXjoHV0K3qUGfcgHgx6r.jpg",
 "overview": "A blind man with his 'Echolocation' power takes on a revenge mission.",
 "genres": [
 "Action"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 2408,
-"wr": 6.157
+"imdb_votes": 2409,
+"wr": 6.159
 },
 {
 "id": "tt1956697",
@@ -3282,8 +3282,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 2795,
-"wr": 6.152
+"imdb_votes": 2797,
+"wr": 6.153
 },
 {
 "id": "tt2877108",
@@ -3299,8 +3299,8 @@
 "Crime"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 13776,
-"wr": 8.071
+"imdb_votes": 13800,
+"wr": 8.072
 },
 {
 "id": "tt2199711",
@@ -3315,7 +3315,7 @@
 "Thriller"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 43758,
+"imdb_votes": 43772,
 "wr": 7.864
 },
 {
@@ -3333,8 +3333,8 @@
 "Action"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 3309,
-"wr": 7.681
+"imdb_votes": 3315,
+"wr": 7.683
 },
 {
 "id": "tt2542406",
@@ -3349,8 +3349,8 @@
 "History"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 2233,
-"wr": 7.473
+"imdb_votes": 2235,
+"wr": 7.475
 },
 {
 "id": "tt3203910",
@@ -3366,15 +3366,15 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 6843,
-"wr": 7.434
+"imdb_votes": 6861,
+"wr": 7.435
 },
 {
 "id": "tt3215356",
 "tmdb_id": 227062,
 "name": "Vanakkam Chennai",
 "year": 2013,
-"poster": "https://image.tmdb.org/t/p/w500/cN5VIYKifPPgDZHa6gv1DOctfdN.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/ausss8xlf0YtktfIah51UafHCeT.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/4AoJGNiwbkGKDFROfzYk4MQsVWt.jpg",
 "overview": "Tricked by a fraudster, Ajay and Anjali are forced to stay in the same flat. They gradually warm up to each other and start getting romantic notions but the arrival of Deepak, Anjali's fiance, puts them in a dilemma.",
 "genres": [
@@ -3382,8 +3382,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 4417,
-"wr": 7.278
+"imdb_votes": 4422,
+"wr": 7.279
 },
 {
 "id": "tt2187248",
@@ -3397,8 +3397,8 @@
 "Drama"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 1244,
-"wr": 7.185
+"imdb_votes": 1248,
+"wr": 7.189
 },
 {
 "id": "tt3182644",
@@ -3412,8 +3412,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 1551,
-"wr": 7.089
+"imdb_votes": 1554,
+"wr": 7.091
 },
 {
 "id": "tt2793930",
@@ -3428,8 +3428,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 4090,
-"wr": 6.942
+"imdb_votes": 4097,
+"wr": 6.943
 },
 {
 "id": "tt2555958",
@@ -3445,7 +3445,7 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 11091,
+"imdb_votes": 11099,
 "wr": 6.942
 },
 {
@@ -3461,8 +3461,8 @@
 "Romance"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 2392,
-"wr": 6.863
+"imdb_votes": 2398,
+"wr": 6.865
 },
 {
 "id": "tt3232156",
@@ -3477,7 +3477,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 1626,
-"wr": 6.856
+"wr": 6.858
 },
 {
 "id": "tt3215258",
@@ -3492,8 +3492,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 2921,
-"wr": 6.82
+"imdb_votes": 2929,
+"wr": 6.822
 },
 {
 "id": "tt2877104",
@@ -3508,8 +3508,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 3233,
-"wr": 6.757
+"imdb_votes": 3245,
+"wr": 6.759
 },
 {
 "id": "tt3209556",
@@ -3525,7 +3525,7 @@
 ],
 "imdb_rating": 7.4,
 "imdb_votes": 514,
-"wr": 6.67
+"wr": 6.674
 },
 {
 "id": "tt2419576",
@@ -3541,7 +3541,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 599,
-"wr": 6.634
+"wr": 6.638
 },
 {
 "id": "tt3215518",
@@ -3556,8 +3556,8 @@
 "Romance"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 1745,
-"wr": 6.616
+"imdb_votes": 1750,
+"wr": 6.619
 },
 {
 "id": "tt3381754",
@@ -3572,15 +3572,15 @@
 "Romance"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 691,
-"wr": 6.583
+"imdb_votes": 692,
+"wr": 6.587
 },
 {
 "id": "tt2309600",
 "tmdb_id": 191735,
 "name": "Singam 2",
 "year": 2013,
-"poster": "https://image.tmdb.org/t/p/w500/6ENAxfZz4IY2NPu89R1SGObjiWF.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/oxOHwGB986pmFYrGnDaSGQWFTDK.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/p0soxXBM9n9uvYMHXyPDKK6QdNZ.jpg",
 "overview": "Picking up the storyline from where Singam ended, Duraisingam has gone undercover after meeting the Home Minister and is working as an NCC officer in a school in Thoothukudi. The only people who know about this operation are the Chief Minister and Home Minister apart from himself.",
 "genres": [
@@ -3589,8 +3589,8 @@
 "Crime"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 8542,
-"wr": 6.389
+"imdb_votes": 8563,
+"wr": 6.39
 },
 {
 "id": "tt2816642",
@@ -3606,7 +3606,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 722,
-"wr": 6.381
+"wr": 6.385
 },
 {
 "id": "tt2771926",
@@ -3622,7 +3622,7 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 368,
-"wr": 6.324
+"wr": 6.328
 },
 {
 "id": "tt2617676",
@@ -3638,7 +3638,7 @@
 "Thriller"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 13043,
+"imdb_votes": 13058,
 "wr": 6.3
 },
 {
@@ -3654,8 +3654,24 @@
 "Thriller"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 789,
-"wr": 6.253
+"imdb_votes": 792,
+"wr": 6.256
+},
+{
+"id": "tt2562162",
+"tmdb_id": 242640,
+"name": "Ivan Veramathiri",
+"year": 2013,
+"poster": "https://image.tmdb.org/t/p/w500/cXVKVA7cZ0mYCPtYMJ5rRQ5P3Ts.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/xAGFr2K3LvUE90LTXZB25LqQfgS.jpg",
+"overview": "The brother of a local law minister, who is out on parole and should be back in custody in the next six days, goes missing. When he doesn't show up on the sixth day, the opposition party blames the law minister for keeping his brother in hiding, and therefore, resulting in his immediate arrest. Meanwhile, the missing brother resurfaces and wants to avenge his captor but he doesn't have a clue about his identity or whereabouts.",
+"genres": [
+"Thriller",
+"Romance"
+],
+"imdb_rating": 6.1,
+"imdb_votes": 456,
+"wr": 6.238
 },
 {
 "id": "tt2889234",
@@ -3671,24 +3687,8 @@
 "Romance"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 1791,
-"wr": 6.234
-},
-{
-"id": "tt2562162",
-"tmdb_id": 242640,
-"name": "Ivan Veramathiri",
-"year": 2013,
-"poster": "https://image.tmdb.org/t/p/w500/cXVKVA7cZ0mYCPtYMJ5rRQ5P3Ts.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/xAGFr2K3LvUE90LTXZB25LqQfgS.jpg",
-"overview": "The brother of a local law minister, who is out on parole and should be back in custody in the next six days, goes missing. When he doesn't show up on the sixth day, the opposition party blames the law minister for keeping his brother in hiding, and therefore, resulting in his immediate arrest. Meanwhile, the missing brother resurfaces and wants to avenge his captor but he doesn't have a clue about his identity or whereabouts.",
-"genres": [
-"Thriller",
-"Romance"
-],
-"imdb_rating": 6.1,
-"imdb_votes": 454,
-"wr": 6.234
+"imdb_votes": 1792,
+"wr": 6.236
 },
 {
 "id": "tt3569782",
@@ -3704,7 +3704,7 @@
 "Thriller"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 15107,
+"imdb_votes": 15139,
 "wr": 8.082
 },
 {
@@ -3720,7 +3720,7 @@
 "Drama"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 33590,
+"imdb_votes": 33630,
 "wr": 8.048
 },
 {
@@ -3737,8 +3737,8 @@
 "Action"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 9861,
-"wr": 7.752
+"imdb_votes": 9892,
+"wr": 7.753
 },
 {
 "id": "tt3711164",
@@ -3754,8 +3754,8 @@
 "Comedy"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 4089,
-"wr": 7.745
+"imdb_votes": 4099,
+"wr": 7.747
 },
 {
 "id": "tt3822388",
@@ -3770,8 +3770,8 @@
 "Action"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 5508,
-"wr": 7.653
+"imdb_votes": 5516,
+"wr": 7.655
 },
 {
 "id": "tt4047112",
@@ -3786,8 +3786,8 @@
 "Romance"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 2448,
-"wr": 7.506
+"imdb_votes": 2452,
+"wr": 7.508
 },
 {
 "id": "tt3426262",
@@ -3803,8 +3803,8 @@
 "Drama"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 2470,
-"wr": 7.438
+"imdb_votes": 2474,
+"wr": 7.44
 },
 {
 "id": "tt3565264",
@@ -3819,8 +3819,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 3398,
-"wr": 7.303
+"imdb_votes": 3402,
+"wr": 7.305
 },
 {
 "id": "tt3681442",
@@ -3835,8 +3835,8 @@
 "Romance"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 1958,
-"wr": 7.225
+"imdb_votes": 1962,
+"wr": 7.228
 },
 {
 "id": "tt4290746",
@@ -3852,8 +3852,8 @@
 "Horror"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 2750,
-"wr": 7.179
+"imdb_votes": 2753,
+"wr": 7.181
 },
 {
 "id": "tt3524290",
@@ -3868,8 +3868,8 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 1204,
-"wr": 7.063
+"imdb_votes": 1205,
+"wr": 7.066
 },
 {
 "id": "tt2624704",
@@ -3886,7 +3886,7 @@
 ],
 "imdb_rating": 7.5,
 "imdb_votes": 1612,
-"wr": 7.039
+"wr": 7.041
 },
 {
 "id": "tt3569652",
@@ -3901,8 +3901,8 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 964,
-"wr": 7.034
+"imdb_votes": 965,
+"wr": 7.037
 },
 {
 "id": "tt3037162",
@@ -3917,8 +3917,8 @@
 "History"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 503,
-"wr": 6.665
+"imdb_votes": 504,
+"wr": 6.669
 },
 {
 "id": "tt3681440",
@@ -3933,15 +3933,15 @@
 "Horror"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1249,
-"wr": 6.631
+"imdb_votes": 1251,
+"wr": 6.634
 },
 {
 "id": "tt3824442",
 "tmdb_id": 280174,
 "name": "Sarabham",
 "year": 2014,
-"poster": "https://image.tmdb.org/t/p/w500/sSe98RrsjU2q7bdnKqf1uCBlG7a.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/pP8vVU9V1DfrM94ky3wYpfUKAP8.jpg",
 "background": null,
 "overview": "Despite being an honest man, Vikram, in order to get extra money without being caught, hatches a plan to kidnap Shruti. His actions land him in trouble and he realises that he is being framed.",
 "genres": [
@@ -3951,7 +3951,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 629,
-"wr": 6.606
+"wr": 6.61
 },
 {
 "id": "tt3824432",
@@ -3966,8 +3966,8 @@
 "Action"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 1280,
-"wr": 6.579
+"imdb_votes": 1284,
+"wr": 6.582
 },
 {
 "id": "tt3465996",
@@ -3982,15 +3982,15 @@
 "Comedy"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 2215,
-"wr": 6.574
+"imdb_votes": 2221,
+"wr": 6.576
 },
 {
 "id": "tt3681464",
 "tmdb_id": 263505,
 "name": "Arima Nambi",
 "year": 2014,
-"poster": "https://image.tmdb.org/t/p/w500/cNa17TU6CSOKT64GB3MwkKPRMb3.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/rMMiIoQFgwc9bA3OoQk8krd5mDo.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/ap80cHoy4oNkcAIRfmQKZDCi5VL.jpg",
 "overview": "When Anamika, the girl who he is on a date with, is kidnapped, Arjun goes to the police for help and gets into a dangerous situation from where there is no escape.",
 "genres": [
@@ -3998,8 +3998,8 @@
 "Action"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 1150,
-"wr": 6.565
+"imdb_votes": 1151,
+"wr": 6.568
 },
 {
 "id": "tt3681448",
@@ -4014,8 +4014,8 @@
 "Family"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 769,
-"wr": 6.558
+"imdb_votes": 767,
+"wr": 6.561
 },
 {
 "id": "tt3885724",
@@ -4033,7 +4033,7 @@
 ],
 "imdb_rating": 6.8,
 "imdb_votes": 887,
-"wr": 6.533
+"wr": 6.536
 },
 {
 "id": "tt3740490",
@@ -4047,8 +4047,8 @@
 "Romance"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 616,
-"wr": 6.488
+"imdb_votes": 617,
+"wr": 6.492
 },
 {
 "id": "tt3320578",
@@ -4063,7 +4063,7 @@
 "Comedy"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 9583,
+"imdb_votes": 9592,
 "wr": 6.481
 },
 {
@@ -4071,7 +4071,7 @@
 "tmdb_id": 79356,
 "name": "Vallinam",
 "year": 2014,
-"poster": "https://image.tmdb.org/t/p/w500/fUCiJpNTLMjQ8RyrJhi5Cz209lV.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/u3cafU0k1qGLDhlTBdifaDvoQnv.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/zc79HKdpiSC67FZhM0mOVTIXAcj.jpg",
 "overview": "Krishna, a talented basketball player, moves to a new college after a fatal accident on court. There, he clashes with the college team's egomaniacal cricket team captain, Vamsi, who will not have any other game sharing the limelight with his own sport.",
 "genres": [
@@ -4080,7 +4080,7 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 414,
-"wr": 6.472
+"wr": 6.477
 },
 {
 "id": "tt3569794",
@@ -4096,7 +4096,7 @@
 ],
 "imdb_rating": 6.6,
 "imdb_votes": 711,
-"wr": 6.422
+"wr": 6.425
 },
 {
 "id": "tt3569788",
@@ -4111,8 +4111,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1310,
-"wr": 6.411
+"imdb_votes": 1311,
+"wr": 6.414
 },
 {
 "id": "tt3646292",
@@ -4128,7 +4128,7 @@
 ],
 "imdb_rating": 6.7,
 "imdb_votes": 387,
-"wr": 6.408
+"wr": 6.412
 },
 {
 "id": "tt4293766",
@@ -4144,7 +4144,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 483,
-"wr": 6.362
+"wr": 6.366
 },
 {
 "id": "tt2827388",
@@ -4160,7 +4160,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 369,
-"wr": 6.351
+"wr": 6.355
 },
 {
 "id": "tt3982448",
@@ -4176,8 +4176,23 @@
 "Comedy"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 641,
-"wr": 6.336
+"imdb_votes": 643,
+"wr": 6.34
+},
+{
+"id": "tt2678948",
+"tmdb_id": 246087,
+"name": "Jilla",
+"year": 2014,
+"poster": "https://image.tmdb.org/t/p/w500/kUBsvLoyzgxTqTvuiE0PmJHpsRU.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/n06GR0Jmd1gwglNVKdyJIphQG3d.jpg",
+"overview": "Shakthi is the adopted son of Sivan, a powerful gangster based in Madurai. Although Shakthi bitterly hates the police, he is forced to become a policeman at his father's behest.",
+"genres": [
+"Action"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 15517,
+"wr": 6.3
 },
 {
 "id": "tt3569748",
@@ -4193,7 +4208,7 @@
 ],
 "imdb_rating": 6.2,
 "imdb_votes": 310,
-"wr": 6.273
+"wr": 6.277
 },
 {
 "id": "tt3039362",
@@ -4209,7 +4224,7 @@
 ],
 "imdb_rating": 6.2,
 "imdb_votes": 395,
-"wr": 6.268
+"wr": 6.273
 },
 {
 "id": "tt3949626",
@@ -4223,8 +4238,8 @@
 "Action"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 563,
-"wr": 6.261
+"imdb_votes": 564,
+"wr": 6.265
 },
 {
 "id": "tt4306694",
@@ -4239,23 +4254,8 @@
 "Action"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 598,
-"wr": 6.222
-},
-{
-"id": "tt2678948",
-"tmdb_id": 246087,
-"name": "Jilla",
-"year": 2014,
-"poster": "https://image.tmdb.org/t/p/w500/kUBsvLoyzgxTqTvuiE0PmJHpsRU.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/n06GR0Jmd1gwglNVKdyJIphQG3d.jpg",
-"overview": "Shakthi is the adopted son of Sivan, a powerful gangster based in Madurai. Although Shakthi bitterly hates the police, he is forced to become a policeman at his father's behest.",
-"genres": [
-"Action"
-],
-"imdb_rating": 6.2,
-"imdb_votes": 15498,
-"wr": 6.206
+"imdb_votes": 600,
+"wr": 6.226
 },
 {
 "id": "tt2339505",
@@ -4272,7 +4272,7 @@
 ],
 "imdb_rating": 6.1,
 "imdb_votes": 5635,
-"wr": 6.129
+"wr": 6.13
 },
 {
 "id": "tt4987556",
@@ -4287,7 +4287,7 @@
 "Action"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 24630,
+"imdb_votes": 24671,
 "wr": 8.318
 },
 {
@@ -4305,8 +4305,8 @@
 "Family"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 9732,
-"wr": 8.204
+"imdb_votes": 9752,
+"wr": 8.205
 },
 {
 "id": "tt3973410",
@@ -4320,7 +4320,7 @@
 "Drama"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 9414,
+"imdb_votes": 9425,
 "wr": 8.108
 },
 {
@@ -4337,8 +4337,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 5702,
-"wr": 7.746
+"imdb_votes": 5714,
+"wr": 7.747
 },
 {
 "id": "tt2302966",
@@ -4354,15 +4354,15 @@
 "Romance"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 26153,
-"wr": 7.359
+"imdb_votes": 26192,
+"wr": 7.36
 },
 {
 "id": "tt4271820",
 "tmdb_id": 329135,
 "name": "O Kadhal Kanmani",
 "year": 2015,
-"poster": "https://image.tmdb.org/t/p/w500/dup1prHufHMpD3Z3MkCkbxCuFlI.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/ucFmFcgtsaRMfsXfq8pvOK2Gu9.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/uvzzMrSADS3FTBOt4xxfdyLXhXX.jpg",
 "overview": "Aadi and Tara fall in love but both hate the idea of marriage and plan to separate when their lives take them to different countries. However, as they grow closer, their emotions are not easily managed.",
 "genres": [
@@ -4370,8 +4370,8 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 8255,
-"wr": 7.281
+"imdb_votes": 8277,
+"wr": 7.282
 },
 {
 "id": "tt4258292",
@@ -4386,8 +4386,8 @@
 "Action"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 11261,
-"wr": 7.218
+"imdb_votes": 11276,
+"wr": 7.219
 },
 {
 "id": "tt4047104",
@@ -4403,8 +4403,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2004,
-"wr": 7.166
+"imdb_votes": 2008,
+"wr": 7.168
 },
 {
 "id": "tt3681422",
@@ -4419,8 +4419,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 4241,
-"wr": 7.108
+"imdb_votes": 4249,
+"wr": 7.11
 },
 {
 "id": "tt4446318",
@@ -4438,8 +4438,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 1595,
-"wr": 7.097
+"imdb_votes": 1596,
+"wr": 7.1
 },
 {
 "id": "tt5128328",
@@ -4456,8 +4456,8 @@
 "Romance"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 5830,
-"wr": 7.068
+"imdb_votes": 5843,
+"wr": 7.069
 },
 {
 "id": "tt5037912",
@@ -4473,8 +4473,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 2120,
-"wr": 7.046
+"imdb_votes": 2126,
+"wr": 7.048
 },
 {
 "id": "tt4112208",
@@ -4490,7 +4490,7 @@
 ],
 "imdb_rating": 7.8,
 "imdb_votes": 853,
-"wr": 6.988
+"wr": 6.991
 },
 {
 "id": "tt5285050",
@@ -4506,8 +4506,8 @@
 "Family"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 2121,
-"wr": 6.978
+"imdb_votes": 2131,
+"wr": 6.981
 },
 {
 "id": "tt4701688",
@@ -4521,8 +4521,8 @@
 "Horror"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3921,
-"wr": 6.937
+"imdb_votes": 3939,
+"wr": 6.938
 },
 {
 "id": "tt17508126",
@@ -4538,8 +4538,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 555,
-"wr": 6.797
+"imdb_votes": 557,
+"wr": 6.802
 },
 {
 "id": "tt4937812",
@@ -4556,7 +4556,7 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 2813,
-"wr": 6.741
+"wr": 6.743
 },
 {
 "id": "tt3982482",
@@ -4571,8 +4571,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 1131,
-"wr": 6.669
+"imdb_votes": 1134,
+"wr": 6.673
 },
 {
 "id": "tt2002868",
@@ -4589,8 +4589,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 4549,
-"wr": 6.627
+"imdb_votes": 4561,
+"wr": 6.628
 },
 {
 "id": "tt4684258",
@@ -4605,8 +4605,8 @@
 "Family"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1087,
-"wr": 6.61
+"imdb_votes": 1088,
+"wr": 6.613
 },
 {
 "id": "tt5090220",
@@ -4623,7 +4623,7 @@
 ],
 "imdb_rating": 7.0,
 "imdb_votes": 457,
-"wr": 6.516
+"wr": 6.52
 },
 {
 "id": "tt4859246",
@@ -4637,8 +4637,8 @@
 "Action"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 6298,
-"wr": 6.472
+"imdb_votes": 6328,
+"wr": 6.473
 },
 {
 "id": "tt4435282",
@@ -4653,8 +4653,8 @@
 "Action"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 640,
-"wr": 6.414
+"imdb_votes": 641,
+"wr": 6.418
 },
 {
 "id": "tt4448310",
@@ -4670,7 +4670,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 915,
-"wr": 6.393
+"wr": 6.396
 },
 {
 "id": "tt5178278",
@@ -4684,8 +4684,8 @@
 "Action"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 9561,
-"wr": 6.39
+"imdb_votes": 9577,
+"wr": 6.391
 },
 {
 "id": "tt4401884",
@@ -4701,8 +4701,8 @@
 "Romance"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 787,
-"wr": 6.341
+"imdb_votes": 788,
+"wr": 6.345
 },
 {
 "id": "tt5290414",
@@ -4716,8 +4716,8 @@
 "Action"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 717,
-"wr": 6.297
+"imdb_votes": 719,
+"wr": 6.301
 },
 {
 "id": "tt4995748",
@@ -4733,8 +4733,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 1217,
-"wr": 6.188
+"imdb_votes": 1219,
+"wr": 6.191
 },
 {
 "id": "tt4991384",
@@ -4750,7 +4750,7 @@
 "Drama"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 16052,
+"imdb_votes": 16074,
 "wr": 8.277
 },
 {
@@ -4768,7 +4768,7 @@
 "Mystery"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 19421,
+"imdb_votes": 19457,
 "wr": 8.012
 },
 {
@@ -4784,7 +4784,7 @@
 ],
 "imdb_rating": 8.3,
 "imdb_votes": 3885,
-"wr": 7.89
+"wr": 7.891
 },
 {
 "id": "tt4981966",
@@ -4800,7 +4800,7 @@
 "Thriller"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 27548,
+"imdb_votes": 27628,
 "wr": 7.844
 },
 {
@@ -4808,7 +4808,7 @@
 "tmdb_id": 369094,
 "name": "Iraivi",
 "year": 2016,
-"poster": "https://image.tmdb.org/t/p/w500/4mTqmGBiqWSFzdDq0exJTQtAmbz.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/81wvyetBoSvsGobxzClUtoTX1UD.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/mlz167d59SaF3BhzWPu6G69sFw7.jpg",
 "overview": "Three men try to overcome the problems in their lives not realising the impact their efforts are having on the women in their lives.",
 "genres": [
@@ -4818,8 +4818,8 @@
 "Romance"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 4245,
-"wr": 7.675
+"imdb_votes": 4260,
+"wr": 7.677
 },
 {
 "id": "tt6076366",
@@ -4835,8 +4835,8 @@
 "Romance"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 3570,
-"wr": 7.627
+"imdb_votes": 3580,
+"wr": 7.629
 },
 {
 "id": "tt5310090",
@@ -4850,8 +4850,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 13086,
-"wr": 7.507
+"imdb_votes": 13101,
+"wr": 7.508
 },
 {
 "id": "tt4741412",
@@ -4866,8 +4866,8 @@
 "Action"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 2920,
-"wr": 7.491
+"imdb_votes": 2926,
+"wr": 7.493
 },
 {
 "id": "tt5440700",
@@ -4883,7 +4883,7 @@
 "Thriller"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 27109,
+"imdb_votes": 27164,
 "wr": 7.361
 },
 {
@@ -4900,8 +4900,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 3127,
-"wr": 7.284
+"imdb_votes": 3137,
+"wr": 7.286
 },
 {
 "id": "tt5200962",
@@ -4917,8 +4917,8 @@
 "Romance"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 4428,
-"wr": 7.278
+"imdb_votes": 4438,
+"wr": 7.28
 },
 {
 "id": "tt5849148",
@@ -4932,8 +4932,8 @@
 "Drama"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 1568,
-"wr": 7.275
+"imdb_votes": 1571,
+"wr": 7.278
 },
 {
 "id": "tt5857968",
@@ -4949,8 +4949,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2512,
-"wr": 7.229
+"imdb_votes": 2520,
+"wr": 7.231
 },
 {
 "id": "tt5934894",
@@ -4965,8 +4965,8 @@
 "Romance"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 2848,
-"wr": 7.187
+"imdb_votes": 2859,
+"wr": 7.189
 },
 {
 "id": "tt5491920",
@@ -4981,8 +4981,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3691,
-"wr": 6.928
+"imdb_votes": 3702,
+"wr": 6.93
 },
 {
 "id": "tt6262750",
@@ -4998,7 +4998,7 @@
 ],
 "imdb_rating": 7.4,
 "imdb_votes": 806,
-"wr": 6.788
+"wr": 6.792
 },
 {
 "id": "tt5459644",
@@ -5015,8 +5015,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 2008,
-"wr": 6.699
+"imdb_votes": 2013,
+"wr": 6.701
 },
 {
 "id": "tt5833302",
@@ -5032,8 +5032,8 @@
 "Crime"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 949,
-"wr": 6.687
+"imdb_votes": 951,
+"wr": 6.691
 },
 {
 "id": "tt5673792",
@@ -5048,8 +5048,8 @@
 "Drama"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1601,
-"wr": 6.668
+"imdb_votes": 1603,
+"wr": 6.67
 },
 {
 "id": "tt6317052",
@@ -5064,8 +5064,8 @@
 "Romance"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1490,
-"wr": 6.657
+"imdb_votes": 1495,
+"wr": 6.66
 },
 {
 "id": "tt5556784",
@@ -5081,8 +5081,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 3872,
-"wr": 6.617
+"imdb_votes": 3886,
+"wr": 6.618
 },
 {
 "id": "tt5795286",
@@ -5098,8 +5098,8 @@
 "Romance"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 650,
-"wr": 6.494
+"imdb_votes": 651,
+"wr": 6.498
 },
 {
 "id": "tt5832922",
@@ -5114,8 +5114,8 @@
 "Family"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 486,
-"wr": 6.493
+"imdb_votes": 488,
+"wr": 6.498
 },
 {
 "id": "tt5304614",
@@ -5131,8 +5131,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 516,
-"wr": 6.433
+"imdb_votes": 518,
+"wr": 6.437
 },
 {
 "id": "tt5476166",
@@ -5149,7 +5149,7 @@
 ],
 "imdb_rating": 6.8,
 "imdb_votes": 326,
-"wr": 6.419
+"wr": 6.424
 },
 {
 "id": "tt5335394",
@@ -5165,8 +5165,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1373,
-"wr": 6.414
+"imdb_votes": 1375,
+"wr": 6.416
 },
 {
 "id": "tt6348566",
@@ -5182,7 +5182,57 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 340,
-"wr": 6.347
+"wr": 6.352
+},
+{
+"id": "tt5655954",
+"tmdb_id": 391059,
+"name": "Vetrivel",
+"year": 2016,
+"poster": "https://image.tmdb.org/t/p/w500/ewSPmhF6ICIN58DgfZlkqs5I14p.jpg",
+"background": null,
+"overview": "A brother attempts to get his younger brother married to the girl he loves by kidnapping her, but the plan goes so wrong and results in messy situations...",
+"genres": [
+"Action",
+"Comedy",
+"Family"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 454,
+"wr": 6.301
+},
+{
+"id": "tt5288552",
+"tmdb_id": 349200,
+"name": "Zero",
+"year": 2016,
+"poster": "https://image.tmdb.org/t/p/w500/61X7qmMTKVgggLoGZS0OycK4XTc.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/2GR6YWvCdtjt1gHiaJcAJAArV5A.jpg",
+"overview": "A newly-wedded couple's domestic bliss is smashed to smithereens when the wife starts acting crazy. Has she become mentally unstable like her dead mother, or is there a sinister force at work?",
+"genres": [
+"Fantasy",
+"Horror",
+"Thriller"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 642,
+"wr": 6.301
+},
+{
+"id": "tt2401585",
+"tmdb_id": 330417,
+"name": "Achcham Yenbadhu Madamaiyada",
+"year": 2016,
+"poster": "https://image.tmdb.org/t/p/w500/lxTQc8uFNroe5CaFXho4uK9tuHk.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/AvwVlInp1p82iO0n0o4gQ4Q15sq.jpg",
+"overview": "A youngster goes on a road trip with the girl of his dreams and but an accident leads things to spiraling out of control.",
+"genres": [
+"Action",
+"Romance"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 2755,
+"wr": 6.3
 },
 {
 "id": "tt5372466",
@@ -5199,58 +5249,21 @@
 "Mystery"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 4880,
-"wr": 6.299
+"imdb_votes": 4885,
+"wr": 6.3
 },
 {
-"id": "tt2401585",
-"tmdb_id": 330417,
-"name": "Achcham Yenbadhu Madamaiyada",
+"id": "tt3426294",
+"tmdb_id": 243708,
+"name": "JK Enum Nanbanin Vaazhkai",
 "year": 2016,
-"poster": "https://image.tmdb.org/t/p/w500/lxTQc8uFNroe5CaFXho4uK9tuHk.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/AvwVlInp1p82iO0n0o4gQ4Q15sq.jpg",
-"overview": "A youngster goes on a road trip with the girl of his dreams and but an accident leads things to spiraling out of control.",
-"genres": [
-"Action",
-"Romance"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 2750,
-"wr": 6.299
-},
-{
-"id": "tt5655954",
-"tmdb_id": 391059,
-"name": "Vetrivel",
-"year": 2016,
-"poster": "https://image.tmdb.org/t/p/w500/ewSPmhF6ICIN58DgfZlkqs5I14p.jpg",
-"background": null,
-"overview": "A brother attempts to get his younger brother married to the girl he loves by kidnapping her, but the plan goes so wrong and results in messy situations...",
-"genres": [
-"Action",
-"Comedy",
-"Family"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 453,
-"wr": 6.297
-},
-{
-"id": "tt5288552",
-"tmdb_id": 349200,
-"name": "Zero",
-"year": 2016,
-"poster": "https://image.tmdb.org/t/p/w500/61X7qmMTKVgggLoGZS0OycK4XTc.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/2GR6YWvCdtjt1gHiaJcAJAArV5A.jpg",
-"overview": "A newly-wedded couple's domestic bliss is smashed to smithereens when the wife starts acting crazy. Has she become mentally unstable like her dead mother, or is there a sinister force at work?",
-"genres": [
-"Fantasy",
-"Horror",
-"Thriller"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 640,
-"wr": 6.297
+"poster": "https://image.tmdb.org/t/p/w500/2PRBkx1TiRBSNujJeHrCgCgpBB7.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/pssRPov9A0DUxAxF36HCV8LTlGI.jpg",
+"overview": "After a party ends in traumatic fashion, the previously hedonistic JK begins to rethink his lifestyle and begins a quest for an honest yet quickly rewarding career to meet his family's needs.",
+"genres": [],
+"imdb_rating": 6.1,
+"imdb_votes": 368,
+"wr": 6.247
 },
 {
 "id": "tt6114940",
@@ -5265,8 +5278,8 @@
 "Horror"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 1324,
-"wr": 6.241
+"imdb_votes": 1326,
+"wr": 6.244
 },
 {
 "id": "tt5159384",
@@ -5281,8 +5294,8 @@
 "Romance"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 499,
-"wr": 6.23
+"imdb_votes": 501,
+"wr": 6.234
 },
 {
 "id": "tt6126294",
@@ -5297,8 +5310,8 @@
 "Romance"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 5059,
-"wr": 6.216
+"imdb_votes": 5070,
+"wr": 6.217
 },
 {
 "id": "tt6286666",
@@ -5313,8 +5326,8 @@
 "Action"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 957,
-"wr": 6.2
+"imdb_votes": 960,
+"wr": 6.203
 },
 {
 "id": "tt5071886",
@@ -5330,7 +5343,7 @@
 "Drama"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 15834,
+"imdb_votes": 15859,
 "wr": 6.112
 },
 {
@@ -5345,7 +5358,7 @@
 "Drama"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 15294,
+"imdb_votes": 15309,
 "wr": 8.177
 },
 {
@@ -5363,7 +5376,7 @@
 "Adventure"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 56537,
+"imdb_votes": 56625,
 "wr": 8.167
 },
 {
@@ -5379,7 +5392,7 @@
 "Thriller"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 20125,
+"imdb_votes": 20183,
 "wr": 8.11
 },
 {
@@ -5387,7 +5400,7 @@
 "tmdb_id": 412096,
 "name": "Maanagaram",
 "year": 2017,
-"poster": "https://image.tmdb.org/t/p/w500/pF3F5J1gMV56Bwtp5PQrHSmL3mN.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/vZjFz8O1xy8TSe6EGNsLtUzA1DZ.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/affYr5pL3tyVzqmJTb26Ir6csqv.jpg",
 "overview": "Upon moving to Chennai, four lives get intertwined as they strive to achieve success in the city. However, when a vicious gangster threatens them, the group must work together to defeat him.",
 "genres": [
@@ -5395,8 +5408,8 @@
 "Action"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 9059,
-"wr": 7.921
+"imdb_votes": 9079,
+"wr": 7.922
 },
 {
 "id": "tt6485666",
@@ -5412,7 +5425,7 @@
 "Crime"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 42901,
+"imdb_votes": 42962,
 "wr": 7.473
 },
 {
@@ -5429,8 +5442,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 6344,
-"wr": 7.422
+"imdb_votes": 6357,
+"wr": 7.423
 },
 {
 "id": "tt7257586",
@@ -5447,8 +5460,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 2535,
-"wr": 7.374
+"imdb_votes": 2542,
+"wr": 7.377
 },
 {
 "id": "tt7161122",
@@ -5464,8 +5477,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 3444,
-"wr": 7.306
+"imdb_votes": 3458,
+"wr": 7.309
 },
 {
 "id": "tt6270936",
@@ -5480,8 +5493,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2140,
-"wr": 7.185
+"imdb_votes": 2144,
+"wr": 7.187
 },
 {
 "id": "tt6734886",
@@ -5497,8 +5510,8 @@
 "Action"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 2601,
-"wr": 7.093
+"imdb_votes": 2611,
+"wr": 7.096
 },
 {
 "id": "tt6747242",
@@ -5514,8 +5527,8 @@
 "Crime"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 2600,
-"wr": 7.093
+"imdb_votes": 2605,
+"wr": 7.095
 },
 {
 "id": "tt6594758",
@@ -5531,8 +5544,8 @@
 "Action"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 3442,
-"wr": 7.074
+"imdb_votes": 3453,
+"wr": 7.076
 },
 {
 "id": "tt7019820",
@@ -5547,8 +5560,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 5472,
-"wr": 7.06
+"imdb_votes": 5486,
+"wr": 7.061
 },
 {
 "id": "tt7221634",
@@ -5564,8 +5577,8 @@
 "Action"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 4596,
-"wr": 7.038
+"imdb_votes": 4601,
+"wr": 7.04
 },
 {
 "id": "tt4328934",
@@ -5580,8 +5593,8 @@
 "Romance"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 2004,
-"wr": 7.032
+"imdb_votes": 2006,
+"wr": 7.034
 },
 {
 "id": "tt6712026",
@@ -5596,8 +5609,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3091,
-"wr": 6.903
+"imdb_votes": 3096,
+"wr": 6.905
 },
 {
 "id": "tt6348454",
@@ -5612,8 +5625,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 1273,
-"wr": 6.858
+"imdb_votes": 1275,
+"wr": 6.861
 },
 {
 "id": "tt7531040",
@@ -5628,8 +5641,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1363,
-"wr": 6.817
+"imdb_votes": 1364,
+"wr": 6.82
 },
 {
 "id": "tt7010156",
@@ -5645,8 +5658,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 2375,
-"wr": 6.791
+"imdb_votes": 2383,
+"wr": 6.793
 },
 {
 "id": "tt5877882",
@@ -5660,8 +5673,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1055,
-"wr": 6.76
+"imdb_votes": 1056,
+"wr": 6.763
 },
 {
 "id": "tt6998574",
@@ -5675,8 +5688,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 439,
-"wr": 6.693
+"imdb_votes": 441,
+"wr": 6.699
 },
 {
 "id": "tt6642814",
@@ -5692,7 +5705,7 @@
 ],
 "imdb_rating": 7.3,
 "imdb_votes": 584,
-"wr": 6.666
+"wr": 6.669
 },
 {
 "id": "tt6998596",
@@ -5708,8 +5721,8 @@
 "Action"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 785,
-"wr": 6.605
+"imdb_votes": 794,
+"wr": 6.61
 },
 {
 "id": "tt7471004",
@@ -5724,8 +5737,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 3112,
-"wr": 6.602
+"imdb_votes": 3125,
+"wr": 6.603
 },
 {
 "id": "tt3407614",
@@ -5740,8 +5753,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 1249,
-"wr": 6.465
+"imdb_votes": 1252,
+"wr": 6.467
 },
 {
 "id": "tt6278350",
@@ -5758,7 +5771,7 @@
 ],
 "imdb_rating": 6.7,
 "imdb_votes": 666,
-"wr": 6.457
+"wr": 6.461
 },
 {
 "id": "tt7505152",
@@ -5774,8 +5787,8 @@
 "Romance"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 1006,
-"wr": 6.448
+"imdb_votes": 1007,
+"wr": 6.451
 },
 {
 "id": "tt5159408",
@@ -5791,8 +5804,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1153,
-"wr": 6.405
+"imdb_votes": 1154,
+"wr": 6.408
 },
 {
 "id": "tt6340112",
@@ -5807,41 +5820,8 @@
 "Crime"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 2370,
-"wr": 6.369
-},
-{
-"id": "tt6522546",
-"tmdb_id": 452447,
-"name": "Spyder",
-"year": 2017,
-"poster": "https://image.tmdb.org/t/p/w500/tjHOHJ8RtmUle2tSpyumEf4ryeh.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/bmqA5ZGbuHx23pIbIBnAfd5qSa8.jpg",
-"overview": "A surveillance expert who wants to help people comes across a foe who is the very definition of evil. Can he stop the man before he destroys everything?",
-"genres": [
-"Action",
-"Thriller",
-"Crime"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 12728,
-"wr": 6.3
-},
-{
-"id": "tt6567396",
-"tmdb_id": 383703,
-"name": "Yaman",
-"year": 2017,
-"poster": "https://image.tmdb.org/t/p/w500/77fTcQEdfgZ3LOMS062uGZUydYi.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/tlTe1zCPcApPqWpeeYCWt6515Oa.jpg",
-"overview": "In a malicious world of ruthless politicians and gangsters, a common man develops a dream to make it big in politics and takes on a few big shots.",
-"genres": [
-"Action",
-"Thriller"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 639,
-"wr": 6.297
+"imdb_votes": 2375,
+"wr": 6.371
 },
 {
 "id": "tt7080686",
@@ -5857,23 +5837,23 @@
 ],
 "imdb_rating": 6.3,
 "imdb_votes": 457,
-"wr": 6.297
+"wr": 6.301
 },
 {
-"id": "tt6237984",
-"tmdb_id": 450036,
-"name": "Magalir Mattum",
+"id": "tt6567396",
+"tmdb_id": 383703,
+"name": "Yaman",
 "year": 2017,
-"poster": "https://image.tmdb.org/t/p/w500/nCcDsyvQwiyF6KipXM3Obja6xau.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/zpxDYWYjeG9sZ7E1MVT0C730aYq.jpg",
-"overview": "A progressive-minded documentary filmmaker reunites three older women who have been separated since college and takes them on a trip.",
+"poster": "https://image.tmdb.org/t/p/w500/77fTcQEdfgZ3LOMS062uGZUydYi.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/tlTe1zCPcApPqWpeeYCWt6515Oa.jpg",
+"overview": "In a malicious world of ruthless politicians and gangsters, a common man develops a dream to make it big in politics and takes on a few big shots.",
 "genres": [
-"Drama",
-"Family"
+"Action",
+"Thriller"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 674,
-"wr": 6.297
+"imdb_votes": 642,
+"wr": 6.301
 },
 {
 "id": "tt7087934",
@@ -5889,8 +5869,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 694,
-"wr": 6.297
+"imdb_votes": 695,
+"wr": 6.301
 },
 {
 "id": "tt7087944",
@@ -5906,8 +5886,41 @@
 "Thriller"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 321,
-"wr": 6.297
+"imdb_votes": 322,
+"wr": 6.301
+},
+{
+"id": "tt6522546",
+"tmdb_id": 452447,
+"name": "Spyder",
+"year": 2017,
+"poster": "https://image.tmdb.org/t/p/w500/tjHOHJ8RtmUle2tSpyumEf4ryeh.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/bmqA5ZGbuHx23pIbIBnAfd5qSa8.jpg",
+"overview": "A surveillance expert who wants to help people comes across a foe who is the very definition of evil. Can he stop the man before he destroys everything?",
+"genres": [
+"Action",
+"Thriller",
+"Crime"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 12747,
+"wr": 6.3
+},
+{
+"id": "tt6237984",
+"tmdb_id": 450036,
+"name": "Magalir Mattum",
+"year": 2017,
+"poster": "https://image.tmdb.org/t/p/w500/nCcDsyvQwiyF6KipXM3Obja6xau.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/zpxDYWYjeG9sZ7E1MVT0C730aYq.jpg",
+"overview": "A progressive-minded documentary filmmaker reunites three older women who have been separated since college and takes them on a trip.",
+"genres": [
+"Drama",
+"Family"
+],
+"imdb_rating": 6.2,
+"imdb_votes": 677,
+"wr": 6.26
 },
 {
 "id": "tt6878378",
@@ -5922,8 +5935,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 17985,
-"wr": 6.11
+"imdb_votes": 17997,
+"wr": 6.111
 },
 {
 "id": "tt8176054",
@@ -5938,7 +5951,7 @@
 "Drama"
 ],
 "imdb_rating": 8.6,
-"imdb_votes": 20904,
+"imdb_votes": 20938,
 "wr": 8.495
 },
 {
@@ -5953,15 +5966,15 @@
 "Romance"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 47161,
-"wr": 8.356
+"imdb_votes": 47306,
+"wr": 8.357
 },
 {
 "id": "tt5959980",
 "tmdb_id": 410331,
 "name": "Vada Chennai",
 "year": 2018,
-"poster": "https://image.tmdb.org/t/p/w500/12TfMF60mrh9Uo5MD98zKUkSQ9t.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/tl3WcNY41um1OOsjr3z6eqK31yN.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/a2VB68TZft81Vvgs3eLPIiXSBjb.jpg",
 "overview": "Anbu, a young carrom player in North Chennai becomes inadvertently involved in an ongoing conflict between two local gangsters.",
 "genres": [
@@ -5970,7 +5983,7 @@
 "Thriller"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 25148,
+"imdb_votes": 25223,
 "wr": 8.32
 },
 {
@@ -5987,7 +6000,7 @@
 "Mystery"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 61745,
+"imdb_votes": 61905,
 "wr": 8.268
 },
 {
@@ -6002,8 +6015,8 @@
 "Drama"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 2053,
-"wr": 7.711
+"imdb_votes": 2057,
+"wr": 7.713
 },
 {
 "id": "tt7179784",
@@ -6018,8 +6031,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 6381,
-"wr": 7.423
+"imdb_votes": 6397,
+"wr": 7.424
 },
 {
 "id": "tt8458718",
@@ -6034,8 +6047,8 @@
 "Family"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 4750,
-"wr": 7.373
+"imdb_votes": 4755,
+"wr": 7.374
 },
 {
 "id": "tt7822440",
@@ -6051,7 +6064,7 @@
 ],
 "imdb_rating": 7.6,
 "imdb_votes": 4194,
-"wr": 7.349
+"wr": 7.35
 },
 {
 "id": "tt6186910",
@@ -6068,8 +6081,8 @@
 "Crime"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 7046,
-"wr": 7.175
+"imdb_votes": 7056,
+"wr": 7.176
 },
 {
 "id": "tt7986222",
@@ -6084,8 +6097,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 4187,
-"wr": 7.106
+"imdb_votes": 4211,
+"wr": 7.108
 },
 {
 "id": "tt7892050",
@@ -6101,8 +6114,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 7580,
-"wr": 7.006
+"imdb_votes": 7589,
+"wr": 7.007
 },
 {
 "id": "tt7179714",
@@ -6118,8 +6131,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 1579,
-"wr": 6.91
+"imdb_votes": 1583,
+"wr": 6.913
 },
 {
 "id": "tt8364418",
@@ -6135,8 +6148,8 @@
 "Crime"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3200,
-"wr": 6.908
+"imdb_votes": 3206,
+"wr": 6.91
 },
 {
 "id": "tt9277762",
@@ -6150,8 +6163,8 @@
 "Drama"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 510,
-"wr": 6.871
+"imdb_votes": 511,
+"wr": 6.876
 },
 {
 "id": "tt8733898",
@@ -6167,8 +6180,8 @@
 "Crime"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 4842,
-"wr": 6.797
+"imdb_votes": 4853,
+"wr": 6.798
 },
 {
 "id": "tt8303588",
@@ -6183,8 +6196,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 848,
-"wr": 6.711
+"imdb_votes": 849,
+"wr": 6.714
 },
 {
 "id": "tt7715202",
@@ -6199,7 +6212,7 @@
 "Drama"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 24301,
+"imdb_votes": 24331,
 "wr": 6.684
 },
 {
@@ -6216,7 +6229,7 @@
 ],
 "imdb_rating": 7.0,
 "imdb_votes": 978,
-"wr": 6.644
+"wr": 6.647
 },
 {
 "id": "tt7943040",
@@ -6231,8 +6244,8 @@
 "Family"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 660,
-"wr": 6.615
+"imdb_votes": 661,
+"wr": 6.619
 },
 {
 "id": "tt8023734",
@@ -6249,8 +6262,8 @@
 "Action"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 3334,
-"wr": 6.607
+"imdb_votes": 3345,
+"wr": 6.608
 },
 {
 "id": "tt8011324",
@@ -6265,8 +6278,8 @@
 "Drama"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 1016,
-"wr": 6.55
+"imdb_votes": 1019,
+"wr": 6.553
 },
 {
 "id": "tt7738594",
@@ -6281,8 +6294,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 1071,
-"wr": 6.505
+"imdb_votes": 1073,
+"wr": 6.508
 },
 {
 "id": "tt6929642",
@@ -6298,7 +6311,7 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 11807,
+"imdb_votes": 11822,
 "wr": 6.484
 },
 {
@@ -6316,7 +6329,7 @@
 ],
 "imdb_rating": 6.6,
 "imdb_votes": 898,
-"wr": 6.44
+"wr": 6.443
 },
 {
 "id": "tt7329602",
@@ -6330,8 +6343,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1981,
-"wr": 6.431
+"imdb_votes": 1983,
+"wr": 6.433
 },
 {
 "id": "tt8208098",
@@ -6347,8 +6360,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 1318,
-"wr": 6.355
+"imdb_votes": 1319,
+"wr": 6.357
 },
 {
 "id": "tt7852918",
@@ -6365,7 +6378,7 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 514,
-"wr": 6.331
+"wr": 6.335
 },
 {
 "id": "tt8076418",
@@ -6380,7 +6393,7 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 394,
-"wr": 6.325
+"wr": 6.329
 },
 {
 "id": "tt6726070",
@@ -6396,25 +6409,8 @@
 "Romance"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 365,
-"wr": 6.323
-},
-{
-"id": "tt6237966",
-"tmdb_id": 433121,
-"name": "Thaanaa Serndha Koottam",
-"year": 2018,
-"poster": "https://image.tmdb.org/t/p/w500/aBMQTZgjUH5JsfMVApIFNBUXjMt.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/kDnpdMY9iaAkGkvQtFBM3T5tBNz.jpg",
-"overview": "Angered by the corruption that stopped him from becoming a CBI officer, a young man forms a gang who pose as CBI officers and raids the corrupt.",
-"genres": [
-"Crime",
-"Action",
-"Comedy"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 6943,
-"wr": 6.299
+"imdb_votes": 366,
+"wr": 6.328
 },
 {
 "id": "tt7853268",
@@ -6430,8 +6426,8 @@
 "Horror"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 355,
-"wr": 6.297
+"imdb_votes": 356,
+"wr": 6.301
 },
 {
 "id": "tt7853282",
@@ -6447,7 +6443,24 @@
 ],
 "imdb_rating": 6.3,
 "imdb_votes": 349,
-"wr": 6.297
+"wr": 6.301
+},
+{
+"id": "tt6237966",
+"tmdb_id": 433121,
+"name": "Thaanaa Serndha Koottam",
+"year": 2018,
+"poster": "https://image.tmdb.org/t/p/w500/aBMQTZgjUH5JsfMVApIFNBUXjMt.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/kDnpdMY9iaAkGkvQtFBM3T5tBNz.jpg",
+"overview": "Angered by the corruption that stopped him from becoming a CBI officer, a young man forms a gang who pose as CBI officers and raids the corrupt.",
+"genres": [
+"Crime",
+"Action",
+"Comedy"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 6950,
+"wr": 6.3
 },
 {
 "id": "tt7509020",
@@ -6462,8 +6475,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 516,
-"wr": 6.263
+"imdb_votes": 518,
+"wr": 6.267
 },
 {
 "id": "tt8108034",
@@ -6477,15 +6490,15 @@
 "Drama"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 3849,
-"wr": 6.22
+"imdb_votes": 3853,
+"wr": 6.221
 },
 {
 "id": "tt7738784",
 "tmdb_id": 412865,
 "name": "Peranbu",
 "year": 2019,
-"poster": "https://image.tmdb.org/t/p/w500/uogOObqRReG91niJ2X7WNMpRkH8.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/dDDnU7AkZz3Mbvc7DpaCG7NBO2V.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/colSf7p8fj9OfyNDibFsJHeLFMh.jpg",
 "overview": "A single father tries to raise his daughter, who has cerebral palsy, even as she is beginning to wake up to her sexuality.",
 "genres": [
@@ -6493,7 +6506,7 @@
 "Family"
 ],
 "imdb_rating": 8.6,
-"imdb_votes": 19015,
+"imdb_votes": 19028,
 "wr": 8.485
 },
 {
@@ -6510,8 +6523,8 @@
 "Crime"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 53462,
-"wr": 8.361
+"imdb_votes": 53629,
+"wr": 8.362
 },
 {
 "id": "tt9477520",
@@ -6526,7 +6539,7 @@
 "Drama"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 38081,
+"imdb_votes": 38156,
 "wr": 8.346
 },
 {
@@ -6544,7 +6557,7 @@
 "Crime"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 20567,
+"imdb_votes": 20609,
 "wr": 8.112
 },
 {
@@ -6561,8 +6574,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 10210,
-"wr": 7.939
+"imdb_votes": 10236,
+"wr": 7.94
 },
 {
 "id": "tt10370116",
@@ -6577,8 +6590,8 @@
 "Drama"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 3590,
-"wr": 7.863
+"imdb_votes": 3598,
+"wr": 7.865
 },
 {
 "id": "tt8747560",
@@ -6592,8 +6605,8 @@
 "Drama"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 2237,
-"wr": 7.75
+"imdb_votes": 2240,
+"wr": 7.752
 },
 {
 "id": "tt9675716",
@@ -6609,8 +6622,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 11472,
-"wr": 7.587
+"imdb_votes": 11478,
+"wr": 7.588
 },
 {
 "id": "tt9614988",
@@ -6625,8 +6638,8 @@
 "Romance"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 2237,
-"wr": 7.404
+"imdb_votes": 2241,
+"wr": 7.407
 },
 {
 "id": "tt10370932",
@@ -6642,8 +6655,8 @@
 "Crime"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2827,
-"wr": 7.259
+"imdb_votes": 2833,
+"wr": 7.261
 },
 {
 "id": "tt10556036",
@@ -6658,8 +6671,8 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 2107,
-"wr": 7.248
+"imdb_votes": 2108,
+"wr": 7.25
 },
 {
 "id": "tt8959820",
@@ -6673,8 +6686,8 @@
 "Action"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 15547,
-"wr": 7.145
+"imdb_votes": 15599,
+"wr": 7.146
 },
 {
 "id": "tt10431010",
@@ -6689,8 +6702,8 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 2483,
-"wr": 7.083
+"imdb_votes": 2488,
+"wr": 7.085
 },
 {
 "id": "tt6982254",
@@ -6705,7 +6718,7 @@
 ],
 "imdb_rating": 7.9,
 "imdb_votes": 909,
-"wr": 7.059
+"wr": 7.062
 },
 {
 "id": "tt7725626",
@@ -6720,7 +6733,7 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 15408,
+"imdb_votes": 15418,
 "wr": 7.051
 },
 {
@@ -6737,8 +6750,8 @@
 "Drama"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 1516,
-"wr": 7.021
+"imdb_votes": 1520,
+"wr": 7.024
 },
 {
 "id": "tt8042116",
@@ -6754,8 +6767,8 @@
 "Action"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 6330,
-"wr": 6.904
+"imdb_votes": 6331,
+"wr": 6.905
 },
 {
 "id": "tt10711648",
@@ -6770,8 +6783,8 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 5232,
-"wr": 6.887
+"imdb_votes": 5256,
+"wr": 6.888
 },
 {
 "id": "tt10334602",
@@ -6785,8 +6798,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 2406,
-"wr": 6.864
+"imdb_votes": 2411,
+"wr": 6.866
 },
 {
 "id": "tt10915930",
@@ -6802,7 +6815,7 @@
 ],
 "imdb_rating": 8.4,
 "imdb_votes": 365,
-"wr": 6.858
+"wr": 6.862
 },
 {
 "id": "tt8914492",
@@ -6819,8 +6832,8 @@
 "Horror"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 9090,
-"wr": 6.84
+"imdb_votes": 9098,
+"wr": 6.841
 },
 {
 "id": "tt10055770",
@@ -6836,8 +6849,8 @@
 "Crime"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 2039,
-"wr": 6.835
+"imdb_votes": 2045,
+"wr": 6.838
 },
 {
 "id": "tt9109794",
@@ -6854,8 +6867,24 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 1801,
-"wr": 6.813
+"imdb_votes": 1804,
+"wr": 6.815
+},
+{
+"id": "tt11224722",
+"tmdb_id": 1747666,
+"name": "Insha Allah: An Inception at Closure",
+"year": 2019,
+"poster": "https://image.tmdb.org/t/p/w500/7Wn58hXRfUjMasXTOHcB8Ra7W0Z.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/e3jSbxkjF04mLndsvg4NnAQN5hs.jpg",
+"overview": "Insha Allah explores the domestic lives of Muslim blue-collar workers to shed light on the philosophy behind the Islamic way of life, contrasting the experiences of those who fulfill the five duties of Islam with those who do not.",
+"genres": [
+"Drama",
+"Family"
+],
+"imdb_rating": 8.0,
+"imdb_votes": 350,
+"wr": 6.742
 },
 {
 "id": "tt10996896",
@@ -6871,7 +6900,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 1140,
-"wr": 6.724
+"wr": 6.727
 },
 {
 "id": "tt9260636",
@@ -6887,7 +6916,7 @@
 "Family"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 27851,
+"imdb_votes": 27907,
 "wr": 6.686
 },
 {
@@ -6903,8 +6932,8 @@
 "Drama"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1780,
-"wr": 6.683
+"imdb_votes": 1785,
+"wr": 6.685
 },
 {
 "id": "tt9665400",
@@ -6918,8 +6947,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 698,
-"wr": 6.667
+"imdb_votes": 701,
+"wr": 6.672
 },
 {
 "id": "tt10121762",
@@ -6934,8 +6963,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 1046,
-"wr": 6.656
+"imdb_votes": 1048,
+"wr": 6.659
 },
 {
 "id": "tt12531704",
@@ -6950,8 +6979,8 @@
 "Romance"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 313,
-"wr": 6.63
+"imdb_votes": 314,
+"wr": 6.635
 },
 {
 "id": "tt10468636",
@@ -6966,8 +6995,8 @@
 "Action"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 3087,
-"wr": 6.601
+"imdb_votes": 3093,
+"wr": 6.603
 },
 {
 "id": "tt9077038",
@@ -6983,8 +7012,8 @@
 "Family"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 3005,
-"wr": 6.599
+"imdb_votes": 3006,
+"wr": 6.6
 },
 {
 "id": "tt10731866",
@@ -6999,7 +7028,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 322,
-"wr": 6.516
+"wr": 6.52
 },
 {
 "id": "tt8530836",
@@ -7013,8 +7042,23 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 374,
-"wr": 6.514
+"imdb_votes": 375,
+"wr": 6.519
+},
+{
+"id": "tt10023080",
+"tmdb_id": 588471,
+"name": "Nedunalvaadai",
+"year": 2019,
+"poster": "https://image.tmdb.org/t/p/w500/yaD3E4cU68E8vBMVKaxlnt2jmIg.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/fXgrNo1rWhn8N4XCbjac7HUBAdQ.jpg",
+"overview": "An unemployed youngster is at the crossroads, puzzled about choosing between family and love.",
+"genres": [
+"Drama"
+],
+"imdb_rating": 7.1,
+"imdb_votes": 347,
+"wr": 6.507
 },
 {
 "id": "tt8976418",
@@ -7030,22 +7074,7 @@
 ],
 "imdb_rating": 7.0,
 "imdb_votes": 417,
-"wr": 6.503
-},
-{
-"id": "tt10023080",
-"tmdb_id": 588471,
-"name": "Nedunalvaadai",
-"year": 2019,
-"poster": "https://image.tmdb.org/t/p/w500/yaD3E4cU68E8vBMVKaxlnt2jmIg.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/fXgrNo1rWhn8N4XCbjac7HUBAdQ.jpg",
-"overview": "An unemployed youngster is at the crossroads, puzzled about choosing between family and love.",
-"genres": [
-"Drama"
-],
-"imdb_rating": 7.1,
-"imdb_votes": 347,
-"wr": 6.503
+"wr": 6.507
 },
 {
 "id": "tt8042132",
@@ -7061,7 +7090,7 @@
 ],
 "imdb_rating": 6.6,
 "imdb_votes": 1709,
-"wr": 6.488
+"wr": 6.49
 },
 {
 "id": "tt8458736",
@@ -7075,8 +7104,8 @@
 "Action"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1649,
-"wr": 6.423
+"imdb_votes": 1652,
+"wr": 6.425
 },
 {
 "id": "tt9615020",
@@ -7090,8 +7119,8 @@
 "Drama"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 1395,
-"wr": 6.356
+"imdb_votes": 1399,
+"wr": 6.359
 },
 {
 "id": "tt10016532",
@@ -7106,8 +7135,24 @@
 "Romance"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 777,
-"wr": 6.341
+"imdb_votes": 779,
+"wr": 6.344
+},
+{
+"id": "tt8011308",
+"tmdb_id": 508376,
+"name": "Suttu Pidikka Utharavu",
+"year": 2019,
+"poster": "https://image.tmdb.org/t/p/w500/mIjglzVOeQRvI85eox9GqZdCDFx.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/70TTOG242VRFeATzGZymnZTdX0e.jpg",
+"overview": "The people of a crowded colony in Coimbatore city go through a hard time as a few heavily armed criminals enter the place when they try to escape from the cops.",
+"genres": [
+"Action",
+"Thriller"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 368,
+"wr": 6.301
 },
 {
 "id": "tt10709232",
@@ -7123,24 +7168,8 @@
 "Action"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 3035,
-"wr": 6.299
-},
-{
-"id": "tt8011308",
-"tmdb_id": 508376,
-"name": "Suttu Pidikka Utharavu",
-"year": 2019,
-"poster": "https://image.tmdb.org/t/p/w500/mIjglzVOeQRvI85eox9GqZdCDFx.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/70TTOG242VRFeATzGZymnZTdX0e.jpg",
-"overview": "The people of a crowded colony in Coimbatore city go through a hard time as a few heavily armed criminals enter the place when they try to escape from the cops.",
-"genres": [
-"Action",
-"Thriller"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 366,
-"wr": 6.297
+"imdb_votes": 3043,
+"wr": 6.3
 },
 {
 "id": "tt8042260",
@@ -7156,8 +7185,8 @@
 "Romance"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 385,
-"wr": 6.269
+"imdb_votes": 386,
+"wr": 6.273
 },
 {
 "id": "tt8411144",
@@ -7172,7 +7201,7 @@
 "Thriller"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 7145,
+"imdb_votes": 7160,
 "wr": 6.212
 },
 {
@@ -7189,7 +7218,7 @@
 ],
 "imdb_rating": 6.1,
 "imdb_votes": 1394,
-"wr": 6.182
+"wr": 6.184
 },
 {
 "id": "tt9304360",
@@ -7205,8 +7234,8 @@
 "Drama"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 1515,
-"wr": 6.178
+"imdb_votes": 1516,
+"wr": 6.18
 },
 {
 "id": "tt8944398",
@@ -7222,8 +7251,8 @@
 "Action"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 1664,
-"wr": 6.173
+"imdb_votes": 1665,
+"wr": 6.175
 },
 {
 "id": "tt10189514",
@@ -7238,7 +7267,7 @@
 "Action"
 ],
 "imdb_rating": 8.6,
-"imdb_votes": 133557,
+"imdb_votes": 133662,
 "wr": 8.583
 },
 {
@@ -7254,8 +7283,8 @@
 "Romance"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 6364,
-"wr": 7.769
+"imdb_votes": 6395,
+"wr": 7.77
 },
 {
 "id": "tt8042292",
@@ -7271,8 +7300,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 9339,
-"wr": 7.474
+"imdb_votes": 9371,
+"wr": 7.475
 },
 {
 "id": "tt9110340",
@@ -7286,8 +7315,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 4387,
-"wr": 7.276
+"imdb_votes": 4390,
+"wr": 7.278
 },
 {
 "id": "tt11731768",
@@ -7301,8 +7330,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 2251,
-"wr": 6.922
+"imdb_votes": 2255,
+"wr": 6.924
 },
 {
 "id": "tt13087958",
@@ -7317,8 +7346,8 @@
 "Family"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 1918,
-"wr": 6.627
+"imdb_votes": 1919,
+"wr": 6.629
 },
 {
 "id": "tt11323324",
@@ -7333,8 +7362,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 464,
-"wr": 6.614
+"imdb_votes": 463,
+"wr": 6.617
 },
 {
 "id": "tt10692888",
@@ -7350,7 +7379,7 @@
 ],
 "imdb_rating": 6.7,
 "imdb_votes": 3328,
-"wr": 6.607
+"wr": 6.608
 },
 {
 "id": "tt11311958",
@@ -7365,8 +7394,8 @@
 "Fantasy"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 5259,
-"wr": 6.551
+"imdb_votes": 5291,
+"wr": 6.553
 },
 {
 "id": "tt12077850",
@@ -7382,7 +7411,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 341,
-"wr": 6.525
+"wr": 6.53
 },
 {
 "id": "tt9890308",
@@ -7397,7 +7426,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 350,
-"wr": 6.504
+"wr": 6.508
 },
 {
 "id": "tt11731984",
@@ -7412,23 +7441,7 @@
 ],
 "imdb_rating": 6.7,
 "imdb_votes": 1019,
-"wr": 6.5
-},
-{
-"id": "tt10750020",
-"tmdb_id": 619188,
-"name": "Pattas",
-"year": 2020,
-"poster": "https://image.tmdb.org/t/p/w500/A7sFExysd0q4QkiB6kglSJdDd6h.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/oOV0TOdcxKuctnxTkO3VhcJak8t.jpg",
-"overview": "A petty thief learns about his father's illustrious legacy and decides to attack the man who murdered him in order to bring the ancient martial art form that his father had practiced to limelight.",
-"genres": [
-"Action",
-"Comedy"
-],
-"imdb_rating": 6.5,
-"imdb_votes": 4059,
-"wr": 6.46
+"wr": 6.502
 },
 {
 "id": "tt7533410",
@@ -7443,8 +7456,24 @@
 "Drama"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 477,
-"wr": 6.458
+"imdb_votes": 480,
+"wr": 6.463
+},
+{
+"id": "tt10750020",
+"tmdb_id": 619188,
+"name": "Pattas",
+"year": 2020,
+"poster": "https://image.tmdb.org/t/p/w500/A7sFExysd0q4QkiB6kglSJdDd6h.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/oOV0TOdcxKuctnxTkO3VhcJak8t.jpg",
+"overview": "A petty thief learns about his father's illustrious legacy and decides to attack the man who murdered him in order to bring the ancient martial art form that his father had practiced to limelight.",
+"genres": [
+"Action",
+"Comedy"
+],
+"imdb_rating": 6.5,
+"imdb_votes": 4068,
+"wr": 6.461
 },
 {
 "id": "tt8042112",
@@ -7459,24 +7488,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 862,
-"wr": 6.39
-},
-{
-"id": "tt11216782",
-"tmdb_id": 732927,
-"name": "Lockup",
-"year": 2020,
-"poster": "https://image.tmdb.org/t/p/w500/j8nDMmpHdZOFqHNEPw5fvVqsotp.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/5AVUgPMGJWX4ZjCm6mEhMyPZdIX.jpg",
-"overview": "The mysterious death of a cop becomes complex as investigation progresses because of fabricated evidences and indirect involvement of a few other cops in the case.",
-"genres": [
-"Crime",
-"Thriller"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 459,
-"wr": 6.297
+"imdb_votes": 861,
+"wr": 6.393
 },
 {
 "id": "tt11318228",
@@ -7492,7 +7505,23 @@
 ],
 "imdb_rating": 6.3,
 "imdb_votes": 736,
-"wr": 6.297
+"wr": 6.301
+},
+{
+"id": "tt11216782",
+"tmdb_id": 732927,
+"name": "Lockup",
+"year": 2020,
+"poster": "https://image.tmdb.org/t/p/w500/j8nDMmpHdZOFqHNEPw5fvVqsotp.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/5AVUgPMGJWX4ZjCm6mEhMyPZdIX.jpg",
+"overview": "The mysterious death of a cop becomes complex as investigation progresses because of fabricated evidences and indirect involvement of a few other cops in the case.",
+"genres": [
+"Crime",
+"Thriller"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 459,
+"wr": 6.301
 },
 {
 "id": "tt9109976",
@@ -7507,8 +7536,8 @@
 "Drama"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 4254,
-"wr": 6.137
+"imdb_votes": 4263,
+"wr": 6.138
 },
 {
 "id": "tt15097216",
@@ -7525,7 +7554,7 @@
 "History"
 ],
 "imdb_rating": 8.6,
-"imdb_votes": 237502,
+"imdb_votes": 237697,
 "wr": 8.59
 },
 {
@@ -7542,8 +7571,8 @@
 "Drama"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 29266,
-"wr": 8.33
+"imdb_votes": 29303,
+"wr": 8.331
 },
 {
 "id": "tt14923112",
@@ -7573,8 +7602,8 @@
 "Drama"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 10149,
-"wr": 8.12
+"imdb_votes": 10166,
+"wr": 8.121
 },
 {
 "id": "tt4983780",
@@ -7590,7 +7619,7 @@
 "Science Fiction"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 28345,
+"imdb_votes": 28389,
 "wr": 8.039
 },
 {
@@ -7606,7 +7635,7 @@
 "Action"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 25460,
+"imdb_votes": 25489,
 "wr": 7.936
 },
 {
@@ -7622,8 +7651,8 @@
 "Comedy"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 2367,
-"wr": 7.494
+"imdb_votes": 2369,
+"wr": 7.496
 },
 {
 "id": "tt10579952",
@@ -7638,7 +7667,7 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 92248,
+"imdb_votes": 92374,
 "wr": 7.388
 },
 {
@@ -7655,7 +7684,7 @@
 "Action"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 22349,
+"imdb_votes": 22403,
 "wr": 7.353
 },
 {
@@ -7670,8 +7699,8 @@
 "Drama"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 4491,
-"wr": 7.281
+"imdb_votes": 4500,
+"wr": 7.282
 },
 {
 "id": "tt11772600",
@@ -7687,8 +7716,8 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 1861,
-"wr": 7.274
+"imdb_votes": 1867,
+"wr": 7.277
 },
 {
 "id": "tt7822758",
@@ -7702,8 +7731,8 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 3552,
-"wr": 7.157
+"imdb_votes": 3553,
+"wr": 7.159
 },
 {
 "id": "tt14452368",
@@ -7717,8 +7746,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 1846,
-"wr": 7.142
+"imdb_votes": 1847,
+"wr": 7.144
 },
 {
 "id": "tt11991132",
@@ -7733,8 +7762,8 @@
 "Romance"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 1530,
-"wr": 7.024
+"imdb_votes": 1529,
+"wr": 7.026
 },
 {
 "id": "tt11441458",
@@ -7750,8 +7779,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 1699,
-"wr": 6.991
+"imdb_votes": 1700,
+"wr": 6.993
 },
 {
 "id": "tt14095634",
@@ -7765,8 +7794,8 @@
 "Drama"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 682,
-"wr": 6.987
+"imdb_votes": 681,
+"wr": 6.989
 },
 {
 "id": "tt11143400",
@@ -7783,7 +7812,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 4099,
-"wr": 6.942
+"wr": 6.943
 },
 {
 "id": "tt12299714",
@@ -7799,8 +7828,8 @@
 "Crime"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3115,
-"wr": 6.904
+"imdb_votes": 3120,
+"wr": 6.906
 },
 {
 "id": "tt11947256",
@@ -7816,23 +7845,23 @@
 "Comedy"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 2024,
-"wr": 6.834
+"imdb_votes": 2025,
+"wr": 6.836
 },
 {
 "id": "tt11143480",
 "tmdb_id": 606517,
 "name": "Kasada Thapara",
 "year": 2021,
-"poster": "https://image.tmdb.org/t/p/w500/taHSWPck0emMUWQmPIFiPd8HAn0.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/lCqy88ilgdHXzPbIyTFBbDMkTvf.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/juImjSzm6Q3ZNr36a1ouEdQRDYW.jpg",
 "overview": "The lives of a few individuals get impacted, both in good and bad ways, by the actions of others who are hardly connected to them.",
 "genres": [
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1432,
-"wr": 6.828
+"imdb_votes": 1431,
+"wr": 6.83
 },
 {
 "id": "tt15289238",
@@ -7846,9 +7875,9 @@
 "Drama",
 "Comedy"
 ],
-"imdb_rating": 7.3,
-"imdb_votes": 881,
-"wr": 6.766
+"imdb_rating": 7.4,
+"imdb_votes": 880,
+"wr": 6.816
 },
 {
 "id": "tt11803618",
@@ -7864,8 +7893,8 @@
 "Family"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 429,
-"wr": 6.717
+"imdb_votes": 428,
+"wr": 6.72
 },
 {
 "id": "tt13710226",
@@ -7879,8 +7908,8 @@
 "Drama"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1184,
-"wr": 6.623
+"imdb_votes": 1187,
+"wr": 6.626
 },
 {
 "id": "tt10275546",
@@ -7894,8 +7923,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 824,
-"wr": 6.614
+"imdb_votes": 826,
+"wr": 6.617
 },
 {
 "id": "tt13451738",
@@ -7910,8 +7939,8 @@
 "Drama"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 2405,
-"wr": 6.581
+"imdb_votes": 2407,
+"wr": 6.583
 },
 {
 "id": "tt15392264",
@@ -7929,7 +7958,7 @@
 ],
 "imdb_rating": 7.4,
 "imdb_votes": 344,
-"wr": 6.578
+"wr": 6.582
 },
 {
 "id": "tt11444602",
@@ -7943,8 +7972,8 @@
 "Drama"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 1394,
-"wr": 6.531
+"imdb_votes": 1398,
+"wr": 6.534
 },
 {
 "id": "tt11948256",
@@ -7960,8 +7989,8 @@
 "Mystery"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 3979,
-"wr": 6.459
+"imdb_votes": 3980,
+"wr": 6.46
 },
 {
 "id": "tt15477878",
@@ -7977,7 +8006,7 @@
 ],
 "imdb_rating": 6.6,
 "imdb_votes": 738,
-"wr": 6.425
+"wr": 6.428
 },
 {
 "id": "tt14092076",
@@ -7991,8 +8020,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 432,
-"wr": 6.417
+"imdb_votes": 431,
+"wr": 6.421
 },
 {
 "id": "tt8144782",
@@ -8007,8 +8036,8 @@
 "Family"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 817,
-"wr": 6.387
+"imdb_votes": 816,
+"wr": 6.391
 },
 {
 "id": "tt14748152",
@@ -8023,7 +8052,7 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 1223,
-"wr": 6.353
+"wr": 6.356
 },
 {
 "id": "tt15462382",
@@ -8043,7 +8072,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 379,
-"wr": 6.352
+"wr": 6.356
 },
 {
 "id": "tt14591278",
@@ -8057,8 +8086,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 666,
-"wr": 6.337
+"imdb_votes": 665,
+"wr": 6.341
 },
 {
 "id": "tt15029764",
@@ -8073,8 +8102,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 524,
-"wr": 6.331
+"imdb_votes": 523,
+"wr": 6.335
 },
 {
 "id": "tt16420402",
@@ -8090,7 +8119,23 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 422,
-"wr": 6.326
+"wr": 6.331
+},
+{
+"id": "tt11468156",
+"tmdb_id": 791272,
+"name": "Kabadadaari",
+"year": 2021,
+"poster": "https://image.tmdb.org/t/p/w500/h4wi9r3nH55TOUuwq2uDGDLzbMl.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/jSJ3iR8WB8j2UfuAv7ZZE9w1Al7.jpg",
+"overview": "An ambitious traffic cop sets out to solve a murder which took place four decades ago with the help of a journalist and a retired cop.",
+"genres": [
+"Crime",
+"Thriller"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 1183,
+"wr": 6.301
 },
 {
 "id": "tt10888824",
@@ -8107,8 +8152,8 @@
 "Adventure"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 3717,
-"wr": 6.299
+"imdb_votes": 3721,
+"wr": 6.3
 },
 {
 "id": "tt11640022",
@@ -8122,24 +8167,8 @@
 "Action"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 4710,
-"wr": 6.299
-},
-{
-"id": "tt11468156",
-"tmdb_id": 791272,
-"name": "Kabadadaari",
-"year": 2021,
-"poster": "https://image.tmdb.org/t/p/w500/h4wi9r3nH55TOUuwq2uDGDLzbMl.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/jSJ3iR8WB8j2UfuAv7ZZE9w1Al7.jpg",
-"overview": "An ambitious traffic cop sets out to solve a murder which took place four decades ago with the help of a journalist and a retired cop.",
-"genres": [
-"Crime",
-"Thriller"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 1182,
-"wr": 6.298
+"imdb_votes": 4709,
+"wr": 6.3
 },
 {
 "id": "tt11502940",
@@ -8155,8 +8184,8 @@
 "Romance"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 5351,
-"wr": 6.215
+"imdb_votes": 5355,
+"wr": 6.216
 },
 {
 "id": "tt13131186",
@@ -8171,8 +8200,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.1,
-"imdb_votes": 5410,
-"wr": 6.13
+"imdb_votes": 5415,
+"wr": 6.131
 },
 {
 "id": "tt9263550",
@@ -8187,7 +8216,7 @@
 "History"
 ],
 "imdb_rating": 8.6,
-"imdb_votes": 63006,
+"imdb_votes": 63065,
 "wr": 8.564
 },
 {
@@ -8202,8 +8231,8 @@
 "Drama"
 ],
 "imdb_rating": 8.7,
-"imdb_votes": 11409,
-"wr": 8.506
+"imdb_votes": 11470,
+"wr": 8.508
 },
 {
 "id": "tt9179430",
@@ -8219,8 +8248,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 92089,
-"wr": 8.278
+"imdb_votes": 92318,
+"wr": 8.279
 },
 {
 "id": "tt22488728",
@@ -8235,7 +8264,7 @@
 "Romance"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 19024,
+"imdb_votes": 19072,
 "wr": 7.915
 },
 {
@@ -8251,8 +8280,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 8714,
-"wr": 7.914
+"imdb_votes": 8747,
+"wr": 7.915
 },
 {
 "id": "tt11772746",
@@ -8268,7 +8297,7 @@
 "Romance"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 19485,
+"imdb_votes": 19550,
 "wr": 7.822
 },
 {
@@ -8283,8 +8312,8 @@
 "Drama"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 3800,
-"wr": 7.724
+"imdb_votes": 3802,
+"wr": 7.725
 },
 {
 "id": "tt12472554",
@@ -8300,7 +8329,7 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 19886,
+"imdb_votes": 19914,
 "wr": 7.633
 },
 {
@@ -8315,25 +8344,8 @@
 "Drama"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 4312,
-"wr": 7.598
-},
-{
-"id": "tt10701074",
-"tmdb_id": 660046,
-"name": "Ponniyin Selvan: Part I",
-"year": 2022,
-"poster": "https://image.tmdb.org/t/p/w500/zSNyZUeqDdii0doQ9970E90kCkb.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/nrVpYaBw0kqm2ySiwbxo33LnRkr.jpg",
-"overview": "The Chola kingdom is under threat from forces both internal and external, and with crown prince Aaditha Karikalan, his younger brother Arunmozhi Varman and the emperor, Sundara Cholar separated by situations, it is up to a messenger to ensure the safety of the kingdom. Can he succeed in his mission, especially with Karikalan's former girlfriend, Nandhini, plotting to bring down the entire Chola empire?",
-"genres": [
-"Action",
-"Adventure",
-"History"
-],
-"imdb_rating": 7.5,
-"imdb_votes": 39029,
-"wr": 7.47
+"imdb_votes": 4317,
+"wr": 7.599
 },
 {
 "id": "tt14989778",
@@ -8349,7 +8361,24 @@
 "Science Fiction"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 3566,
+"imdb_votes": 3568,
+"wr": 7.472
+},
+{
+"id": "tt10701074",
+"tmdb_id": 660046,
+"name": "Ponniyin Selvan: Part I",
+"year": 2022,
+"poster": "https://image.tmdb.org/t/p/w500/zSNyZUeqDdii0doQ9970E90kCkb.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/nrVpYaBw0kqm2ySiwbxo33LnRkr.jpg",
+"overview": "The Chola kingdom is under threat from forces both internal and external, and with crown prince Aaditha Karikalan, his younger brother Arunmozhi Varman and the emperor, Sundara Cholar separated by situations, it is up to a messenger to ensure the safety of the kingdom. Can he succeed in his mission, especially with Karikalan's former girlfriend, Nandhini, plotting to bring down the entire Chola empire?",
+"genres": [
+"Action",
+"Adventure",
+"History"
+],
+"imdb_rating": 7.5,
+"imdb_votes": 39071,
 "wr": 7.47
 },
 {
@@ -8365,8 +8394,8 @@
 "Action"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 9266,
-"wr": 7.292
+"imdb_votes": 9285,
+"wr": 7.293
 },
 {
 "id": "tt15561224",
@@ -8380,16 +8409,16 @@
 "Drama"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 1296,
-"wr": 7.258
+"imdb_votes": 1300,
+"wr": 7.261
 },
 {
 "id": "tt14182646",
 "tmdb_id": 800623,
 "name": "Vendhu Thanindhathu Kaadu",
 "year": 2022,
-"poster": "https://image.tmdb.org/t/p/w500/7z2D25a4h4hs8PHrTia8pPkHijE.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/1L0BG4iYnVEpBvG5RjiiMkld2r5.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/aSooIFr8Yh4zLT9w5aKcSzxh4R8.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/7gZl7BlLJChKiHzIakRJRDkxNgc.jpg",
 "overview": "A youngster from Tamil Nadu goes to Bombay in search of a better life and gets sucked into the underworld. Will he be able to find a way out of the violence and bloodshed?",
 "genres": [
 "Drama",
@@ -8397,8 +8426,8 @@
 "Crime"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 8705,
-"wr": 7.196
+"imdb_votes": 8711,
+"wr": 7.197
 },
 {
 "id": "tt15465098",
@@ -8413,8 +8442,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2212,
-"wr": 7.194
+"imdb_votes": 2211,
+"wr": 7.196
 },
 {
 "id": "tt13466166",
@@ -8431,8 +8460,8 @@
 "Romance"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 4166,
-"wr": 7.186
+"imdb_votes": 4173,
+"wr": 7.188
 },
 {
 "id": "tt24655230",
@@ -8445,7 +8474,7 @@
 "genres": [],
 "imdb_rating": 8.3,
 "imdb_votes": 581,
-"wr": 7.032
+"wr": 7.036
 },
 {
 "id": "tt13648270",
@@ -8462,7 +8491,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 3750,
-"wr": 7.01
+"wr": 7.011
 },
 {
 "id": "tt15568760",
@@ -8478,8 +8507,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 2396,
-"wr": 7.004
+"imdb_votes": 2400,
+"wr": 7.006
 },
 {
 "id": "tt12747570",
@@ -8494,8 +8523,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 2815,
-"wr": 6.963
+"imdb_votes": 2819,
+"wr": 6.965
 },
 {
 "id": "tt12953750",
@@ -8511,8 +8540,8 @@
 "Mystery"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 1719,
-"wr": 6.804
+"imdb_votes": 1718,
+"wr": 6.806
 },
 {
 "id": "tt11468258",
@@ -8527,8 +8556,8 @@
 "Action"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 4945,
-"wr": 6.798
+"imdb_votes": 4947,
+"wr": 6.799
 },
 {
 "id": "tt10709484",
@@ -8543,8 +8572,8 @@
 "Romance"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 13189,
-"wr": 6.764
+"imdb_votes": 13201,
+"wr": 6.765
 },
 {
 "id": "tt11268878",
@@ -8560,7 +8589,7 @@
 ],
 "imdb_rating": 7.4,
 "imdb_votes": 442,
-"wr": 6.634
+"wr": 6.638
 },
 {
 "id": "tt15097236",
@@ -8576,8 +8605,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 1837,
-"wr": 6.622
+"imdb_votes": 1836,
+"wr": 6.624
 },
 {
 "id": "tt15115714",
@@ -8592,8 +8621,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1140,
-"wr": 6.617
+"imdb_votes": 1139,
+"wr": 6.62
 },
 {
 "id": "tt21917050",
@@ -8609,7 +8638,7 @@
 ],
 "imdb_rating": 6.7,
 "imdb_votes": 1774,
-"wr": 6.554
+"wr": 6.556
 },
 {
 "id": "tt15433700",
@@ -8623,8 +8652,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 462,
-"wr": 6.55
+"imdb_votes": 461,
+"wr": 6.553
 },
 {
 "id": "tt15097330",
@@ -8639,8 +8668,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 1701,
-"wr": 6.487
+"imdb_votes": 1702,
+"wr": 6.489
 },
 {
 "id": "tt21371218",
@@ -8655,8 +8684,8 @@
 "Action"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 1631,
-"wr": 6.484
+"imdb_votes": 1634,
+"wr": 6.487
 },
 {
 "id": "tt11102262",
@@ -8672,8 +8701,23 @@
 "Mystery"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 4283,
-"wr": 6.461
+"imdb_votes": 4297,
+"wr": 6.462
+},
+{
+"id": "tt23897366",
+"tmdb_id": 970784,
+"name": "Witness",
+"year": 2022,
+"poster": "https://image.tmdb.org/t/p/w500/onY1KVwZMPgJdtWo0o8MBnSuQc.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/mAayNAB218P3ZfRFMU9fnqcwGgn.jpg",
+"overview": "With the world of conservancy workers at its center, Witness presents a never-seen-before view of metropolitan cities and the invisible corridors of power lying underneath them.",
+"genres": [
+"Drama"
+],
+"imdb_rating": 6.9,
+"imdb_votes": 358,
+"wr": 6.459
 },
 {
 "id": "tt21617996",
@@ -8688,23 +8732,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 3709,
-"wr": 6.457
-},
-{
-"id": "tt23897366",
-"tmdb_id": 970784,
-"name": "Witness",
-"year": 2022,
-"poster": "https://image.tmdb.org/t/p/w500/onY1KVwZMPgJdtWo0o8MBnSuQc.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/mAayNAB218P3ZfRFMU9fnqcwGgn.jpg",
-"overview": "With the world of conservancy workers at its center, Witness presents a never-seen-before view of metropolitan cities and the invisible corridors of power lying underneath them.",
-"genres": [
-"Drama"
-],
-"imdb_rating": 6.9,
-"imdb_votes": 357,
-"wr": 6.454
+"imdb_votes": 3724,
+"wr": 6.458
 },
 {
 "id": "tt20205172",
@@ -8720,7 +8749,7 @@
 ],
 "imdb_rating": 6.8,
 "imdb_votes": 376,
-"wr": 6.433
+"wr": 6.437
 },
 {
 "id": "tt11731024",
@@ -8736,7 +8765,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 2035,
-"wr": 6.433
+"wr": 6.434
 },
 {
 "id": "tt15392812",
@@ -8751,8 +8780,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 780,
-"wr": 6.429
+"imdb_votes": 779,
+"wr": 6.432
 },
 {
 "id": "tt13654572",
@@ -8767,8 +8796,8 @@
 "Drama"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 650,
-"wr": 6.415
+"imdb_votes": 649,
+"wr": 6.419
 },
 {
 "id": "tt15353864",
@@ -8782,8 +8811,8 @@
 "Drama"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 378,
-"wr": 6.406
+"imdb_votes": 379,
+"wr": 6.411
 },
 {
 "id": "tt10340562",
@@ -8799,8 +8828,8 @@
 "Family"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 14308,
-"wr": 6.393
+"imdb_votes": 14317,
+"wr": 6.394
 },
 {
 "id": "tt11953194",
@@ -8815,8 +8844,8 @@
 "Romance"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 5935,
-"wr": 6.385
+"imdb_votes": 5964,
+"wr": 6.386
 },
 {
 "id": "tt14086420",
@@ -8831,7 +8860,7 @@
 ],
 "imdb_rating": 6.6,
 "imdb_votes": 372,
-"wr": 6.378
+"wr": 6.382
 },
 {
 "id": "tt15341044",
@@ -8846,8 +8875,8 @@
 "Drama"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 3051,
-"wr": 6.374
+"imdb_votes": 3055,
+"wr": 6.376
 },
 {
 "id": "tt15353762",
@@ -8863,8 +8892,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 573,
-"wr": 6.37
+"imdb_votes": 572,
+"wr": 6.374
 },
 {
 "id": "tt16077646",
@@ -8881,7 +8910,7 @@
 ],
 "imdb_rating": 6.6,
 "imdb_votes": 323,
-"wr": 6.37
+"wr": 6.374
 },
 {
 "id": "tt8042330",
@@ -8896,7 +8925,7 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 819,
-"wr": 6.343
+"wr": 6.346
 },
 {
 "id": "tt23709864",
@@ -8912,7 +8941,39 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 752,
-"wr": 6.34
+"wr": 6.344
+},
+{
+"id": "tt13654146",
+"tmdb_id": 961248,
+"name": "Oh My Dog",
+"year": 2022,
+"poster": "https://image.tmdb.org/t/p/w500/9mRbPM6EzzfIKSD7PVdwKWFTibF.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/xwBHJiAedJ9WqLIdKOcrw4XGVFc.jpg",
+"overview": "A school kid rescues a blind Siberian Husky to prove its worth to the outside world where it was neglected.",
+"genres": [
+"Drama",
+"Family"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 885,
+"wr": 6.301
+},
+{
+"id": "tt7023644",
+"tmdb_id": 460401,
+"name": "Ayngaran",
+"year": 2022,
+"poster": "https://image.tmdb.org/t/p/w500/nDEMetMugPfTxslrCb5pP0EpvKn.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/1hAjL8ZAA55g0b7ZHC3AgSyqzPv.jpg",
+"overview": "A young mechanical engineer invents a machine that not only saves a four-year-old baby girl from a borewell pit, but also unearths a mysterious theft case in the city.",
+"genres": [
+"Action",
+"Drama"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 607,
+"wr": 6.301
 },
 {
 "id": "tt10981012",
@@ -8928,39 +8989,7 @@
 ],
 "imdb_rating": 6.3,
 "imdb_votes": 2757,
-"wr": 6.299
-},
-{
-"id": "tt13654146",
-"tmdb_id": 961248,
-"name": "Oh My Dog",
-"year": 2022,
-"poster": "https://image.tmdb.org/t/p/w500/9mRbPM6EzzfIKSD7PVdwKWFTibF.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/xwBHJiAedJ9WqLIdKOcrw4XGVFc.jpg",
-"overview": "A school kid rescues a blind Siberian Husky to prove its worth to the outside world where it was neglected.",
-"genres": [
-"Drama",
-"Family"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 884,
-"wr": 6.298
-},
-{
-"id": "tt7023644",
-"tmdb_id": 460401,
-"name": "Ayngaran",
-"year": 2022,
-"poster": "https://image.tmdb.org/t/p/w500/nDEMetMugPfTxslrCb5pP0EpvKn.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/1hAjL8ZAA55g0b7ZHC3AgSyqzPv.jpg",
-"overview": "A young mechanical engineer invents a machine that not only saves a four-year-old baby girl from a borewell pit, but also unearths a mysterious theft case in the city.",
-"genres": [
-"Action",
-"Drama"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 608,
-"wr": 6.297
+"wr": 6.3
 },
 {
 "id": "tt14657380",
@@ -8975,8 +9004,8 @@
 "Drama"
 ],
 "imdb_rating": 6.2,
-"imdb_votes": 331,
-"wr": 6.272
+"imdb_votes": 330,
+"wr": 6.276
 },
 {
 "id": "tt27540185",
@@ -8992,8 +9021,8 @@
 "Mystery"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 9846,
-"wr": 8.024
+"imdb_votes": 9867,
+"wr": 8.025
 },
 {
 "id": "tt11396310",
@@ -9009,8 +9038,8 @@
 "Drama"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 12379,
-"wr": 7.965
+"imdb_votes": 12421,
+"wr": 7.966
 },
 {
 "id": "tt25405130",
@@ -9026,8 +9055,8 @@
 "Romance"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 8655,
-"wr": 7.913
+"imdb_votes": 8667,
+"wr": 7.914
 },
 {
 "id": "tt27542289",
@@ -9043,7 +9072,7 @@
 "Action"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 13763,
+"imdb_votes": 13818,
 "wr": 7.885
 },
 {
@@ -9060,8 +9089,8 @@
 "Comedy"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 12304,
-"wr": 7.872
+"imdb_votes": 12335,
+"wr": 7.873
 },
 {
 "id": "tt16211122",
@@ -9076,8 +9105,8 @@
 "Drama"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 4227,
-"wr": 7.836
+"imdb_votes": 4231,
+"wr": 7.837
 },
 {
 "id": "tt16103606",
@@ -9093,8 +9122,8 @@
 "Drama"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 3726,
-"wr": 7.718
+"imdb_votes": 3730,
+"wr": 7.72
 },
 {
 "id": "tt28184712",
@@ -9109,8 +9138,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 14272,
-"wr": 7.701
+"imdb_votes": 14292,
+"wr": 7.702
 },
 {
 "id": "tt26691319",
@@ -9125,8 +9154,8 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 6253,
-"wr": 7.506
+"imdb_votes": 6270,
+"wr": 7.508
 },
 {
 "id": "tt22543326",
@@ -9143,8 +9172,8 @@
 "Fantasy"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 11998,
-"wr": 7.315
+"imdb_votes": 12018,
+"wr": 7.316
 },
 {
 "id": "tt15427980",
@@ -9159,8 +9188,8 @@
 "Action"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 12305,
-"wr": 7.224
+"imdb_votes": 12341,
+"wr": 7.225
 },
 {
 "id": "tt15654328",
@@ -9176,7 +9205,7 @@
 "Thriller"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 75782,
+"imdb_votes": 75949,
 "wr": 7.188
 },
 {
@@ -9192,7 +9221,7 @@
 "Comedy"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 49242,
+"imdb_votes": 49821,
 "wr": 7.182
 },
 {
@@ -9210,8 +9239,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 20195,
-"wr": 7.157
+"imdb_votes": 20228,
+"wr": 7.158
 },
 {
 "id": "tt23475032",
@@ -9226,8 +9255,23 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 3478,
-"wr": 7.153
+"imdb_votes": 3494,
+"wr": 7.155
+},
+{
+"id": "tt27539086",
+"tmdb_id": 752936,
+"name": "800",
+"year": 2023,
+"poster": "https://image.tmdb.org/t/p/w500/8IhUIXCoKobODeq3FbTet9gMAfx.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/wZB3KwGK0AXSjMrGobiLYQRrGeD.jpg",
+"overview": "Muttiah Muralitharan's inspirational journey shedding light on the challenges and triumphs that defined his illustrious cricket career is brought together here.",
+"genres": [
+"Drama"
+],
+"imdb_rating": 7.2,
+"imdb_votes": 4406,
+"wr": 7.034
 },
 {
 "id": "tt15163636",
@@ -9243,8 +9287,21 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 3312,
-"wr": 6.99
+"imdb_votes": 3315,
+"wr": 6.992
+},
+{
+"id": "tt25504694",
+"tmdb_id": 1225033,
+"name": "Route No 17",
+"year": 2023,
+"poster": "https://image.tmdb.org/t/p/w500/qciSZYl22bmv5Io3kxBb1oA9MLw.jpg",
+"background": null,
+"overview": "Set in three different time periods between 1990 and 2020, \"Route No 17\" unfolds a revenge thriller narrative as trespassers venture into the closed-off path, only to face a fate shrouded in mystery.",
+"genres": [],
+"imdb_rating": 7.3,
+"imdb_votes": 1998,
+"wr": 6.967
 },
 {
 "id": "tt27179211",
@@ -9257,22 +9314,7 @@
 "genres": [],
 "imdb_rating": 8.3,
 "imdb_votes": 492,
-"wr": 6.956
-},
-{
-"id": "tt27539086",
-"tmdb_id": 752936,
-"name": "800",
-"year": 2023,
-"poster": "https://image.tmdb.org/t/p/w500/8IhUIXCoKobODeq3FbTet9gMAfx.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/wZB3KwGK0AXSjMrGobiLYQRrGeD.jpg",
-"overview": "Muttiah Muralitharan's inspirational journey shedding light on the challenges and triumphs that defined his illustrious cricket career is brought together here.",
-"genres": [
-"Drama"
-],
-"imdb_rating": 7.1,
-"imdb_votes": 4406,
-"wr": 6.951
+"wr": 6.96
 },
 {
 "id": "tt16239334",
@@ -9286,8 +9328,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 801,
-"wr": 6.876
+"imdb_votes": 800,
+"wr": 6.878
 },
 {
 "id": "tt27171776",
@@ -9303,21 +9345,8 @@
 "Action"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 4081,
-"wr": 6.861
-},
-{
-"id": "tt25504694",
-"tmdb_id": 1225033,
-"name": "Route No 17",
-"year": 2023,
-"poster": "https://image.tmdb.org/t/p/w500/qciSZYl22bmv5Io3kxBb1oA9MLw.jpg",
-"background": null,
-"overview": "Set in three different time periods between 1990 and 2020, \"Route No 17\" unfolds a revenge thriller narrative as trespassers venture into the closed-off path, only to face a fate shrouded in mystery.",
-"genres": [],
-"imdb_rating": 7.1,
-"imdb_votes": 1998,
-"wr": 6.832
+"imdb_votes": 4080,
+"wr": 6.862
 },
 {
 "id": "tt27789115",
@@ -9332,8 +9361,8 @@
 "Family"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 909,
-"wr": 6.821
+"imdb_votes": 908,
+"wr": 6.824
 },
 {
 "id": "tt24720644",
@@ -9351,7 +9380,7 @@
 ],
 "imdb_rating": 7.6,
 "imdb_votes": 617,
-"wr": 6.793
+"wr": 6.797
 },
 {
 "id": "tt21328202",
@@ -9367,8 +9396,8 @@
 "Romance"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 1615,
-"wr": 6.792
+"imdb_votes": 1618,
+"wr": 6.795
 },
 {
 "id": "tt23710126",
@@ -9385,7 +9414,7 @@
 ],
 "imdb_rating": 7.3,
 "imdb_votes": 837,
-"wr": 6.753
+"wr": 6.756
 },
 {
 "id": "tt27925780",
@@ -9400,8 +9429,8 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 1590,
-"wr": 6.728
+"imdb_votes": 1589,
+"wr": 6.73
 },
 {
 "id": "tt28372289",
@@ -9418,7 +9447,7 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 1976,
-"wr": 6.697
+"wr": 6.699
 },
 {
 "id": "tt16578852",
@@ -9433,8 +9462,8 @@
 "Family"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 416,
-"wr": 6.649
+"imdb_votes": 415,
+"wr": 6.653
 },
 {
 "id": "tt20242416",
@@ -9449,8 +9478,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 6498,
-"wr": 6.646
+"imdb_votes": 6505,
+"wr": 6.647
 },
 {
 "id": "tt24177410",
@@ -9465,8 +9494,8 @@
 "Family"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 404,
-"wr": 6.642
+"imdb_votes": 405,
+"wr": 6.647
 },
 {
 "id": "tt27610443",
@@ -9481,8 +9510,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 1824,
-"wr": 6.621
+"imdb_votes": 1836,
+"wr": 6.624
 },
 {
 "id": "tt27917153",
@@ -9498,15 +9527,15 @@
 ],
 "imdb_rating": 7.4,
 "imdb_votes": 341,
-"wr": 6.576
+"wr": 6.581
 },
 {
 "id": "tt11732164",
 "tmdb_id": 882392,
 "name": "Pathu Thala",
 "year": 2023,
-"poster": "https://image.tmdb.org/t/p/w500/rNI3Y4mfsOUpQidwBtZj9EjwImb.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/suNieOOgWZ4lhFk6K94HtKIuptj.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/YHAjj8EUg9Wb7n80yY53OxCZ4L.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/p5rhqWHA1tIfEgozKnJZpUwOUYJ.jpg",
 "overview": "An undercover cop goes into the big bad world, a place taken over by a don, where his safety may be compromised.",
 "genres": [
 "Action",
@@ -9514,8 +9543,8 @@
 "Drama"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 10433,
-"wr": 6.573
+"imdb_votes": 10439,
+"wr": 6.574
 },
 {
 "id": "tt23052532",
@@ -9531,8 +9560,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 6675,
-"wr": 6.56
+"imdb_votes": 6685,
+"wr": 6.561
 },
 {
 "id": "tt28356777",
@@ -9546,8 +9575,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 452,
-"wr": 6.546
+"imdb_votes": 453,
+"wr": 6.55
 },
 {
 "id": "tt21835934",
@@ -9562,8 +9591,8 @@
 "Drama"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 1277,
-"wr": 6.522
+"imdb_votes": 1278,
+"wr": 6.525
 },
 {
 "id": "tt26733340",
@@ -9578,8 +9607,8 @@
 "Comedy"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 1079,
-"wr": 6.505
+"imdb_votes": 1078,
+"wr": 6.508
 },
 {
 "id": "tt13899570",
@@ -9593,8 +9622,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 5378,
-"wr": 6.468
+"imdb_votes": 5379,
+"wr": 6.469
 },
 {
 "id": "tt25050902",
@@ -9608,8 +9637,8 @@
 "Drama"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 471,
-"wr": 6.425
+"imdb_votes": 470,
+"wr": 6.429
 },
 {
 "id": "tt15327052",
@@ -9624,8 +9653,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1378,
-"wr": 6.414
+"imdb_votes": 1379,
+"wr": 6.416
 },
 {
 "id": "tt21767274",
@@ -9641,7 +9670,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 1290,
-"wr": 6.411
+"wr": 6.413
 },
 {
 "id": "tt24803050",
@@ -9656,7 +9685,7 @@
 ],
 "imdb_rating": 6.6,
 "imdb_votes": 345,
-"wr": 6.374
+"wr": 6.378
 },
 {
 "id": "tt16751974",
@@ -9672,7 +9701,7 @@
 ],
 "imdb_rating": 6.5,
 "imdb_votes": 369,
-"wr": 6.351
+"wr": 6.355
 },
 {
 "id": "tt27236842",
@@ -9688,8 +9717,8 @@
 "Romance"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 803,
-"wr": 6.342
+"imdb_votes": 802,
+"wr": 6.345
 },
 {
 "id": "tt30487236",
@@ -9705,73 +9734,25 @@
 ],
 "imdb_rating": 6.4,
 "imdb_votes": 545,
-"wr": 6.332
+"wr": 6.336
 },
 {
-"id": "tt27598618",
-"tmdb_id": 1153326,
-"name": "Die No Sirs",
+"id": "tt23951484",
+"tmdb_id": 1021792,
+"name": "Thugs",
 "year": 2023,
-"poster": "https://image.tmdb.org/t/p/w500/nEsu11WHtfmSxwEL683vGNesC52.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/phHAHvhlZhZp8ywg2xm5pC2mtcu.jpg",
-"overview": "Mannu, an ambitious yet carefree guy who wants to stay away from this violence, gets entangled in the lives of gangsters as Durai, whom his brother Dhana wanted to protect, dies.",
+"poster": "https://image.tmdb.org/t/p/w500/pZK0AkM2YT9dNjZfRaNWDu1kkuJ.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/rkg6OMYoETz0M8hQIHQ64KVaS03.jpg",
+"overview": "Sethu, along with his prison inmates, plots a plan to escape from the district jail of Nagercoil. Can these remand prisoners carry out their plan despite all the odds they face every day?",
 "genres": [
 "Action",
-"Drama"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 2166,
-"wr": 6.299
-},
-{
-"id": "tt24067680",
-"tmdb_id": 1061597,
-"name": "Run Baby Run",
-"year": 2023,
-"poster": "https://image.tmdb.org/t/p/w500/ea8IuI1vB8qcrH6MKPu9FP0Xtbh.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/1ffhek5LfLX1FC7iJ9YIaEvMPRP.jpg",
-"overview": "A bank employee encounters a stranger girl inside his car on his way home from work. Little did he know the girl's presence would put his life in trouble.",
-"genres": [
 "Thriller",
-"Action"
+"Crime",
+"Romance"
 ],
 "imdb_rating": 6.3,
-"imdb_votes": 1667,
-"wr": 6.298
-},
-{
-"id": "tt27618123",
-"tmdb_id": 1118801,
-"name": "Adiyae!",
-"year": 2023,
-"poster": "https://image.tmdb.org/t/p/w500/kynXOnVNi5s1BgLNILii00RJdaW.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/18I3LZimp45og6Fo3uIJ0Y9fv8.jpg",
-"overview": "Jeeva, a grieving youngster, who is on the verge of taking his life, finds new hope when he listens to his school-time crush Senthazhini’s song on TV. But Post a fatal accident, things take a turn for the worse when he accidentally enters an alternate reality.",
-"genres": [
-"Science Fiction",
-"Romance",
-"Comedy"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 1427,
-"wr": 6.298
-},
-{
-"id": "tt15029754",
-"tmdb_id": 893514,
-"name": "Paayum Oli Nee Yenakku",
-"year": 2023,
-"poster": "https://image.tmdb.org/t/p/w500/wR07XZNsWmPGFvitMN1zSk7gFbk.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/kNoCrVHYHW5iUZENNDuTs0Cj83B.jpg",
-"overview": "A man with partial blindness embarks on a journey to solve the mystery behind his father's death and uncovers a sinister political conspiracy.",
-"genres": [
-"Thriller",
-"Romance",
-"Action"
-],
-"imdb_rating": 6.3,
-"imdb_votes": 857,
-"wr": 6.298
+"imdb_votes": 589,
+"wr": 6.301
 },
 {
 "id": "tt15434268",
@@ -9787,7 +9768,56 @@
 ],
 "imdb_rating": 6.3,
 "imdb_votes": 906,
-"wr": 6.298
+"wr": 6.301
+},
+{
+"id": "tt27055072",
+"tmdb_id": 1109057,
+"name": "Yaanai Mugathaan",
+"year": 2023,
+"poster": "https://image.tmdb.org/t/p/w500/wqgRSOUTtOTqKZ0r8gf4yyWEPvn.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/auwlBfPeerjJn24CCI2N1OU7dGZ.jpg",
+"overview": "Ganesha, an autorickshaw driver is an ardent devotee of Lord Ganesha. While he is an extremely religious person, he is unscrupulous in his day-to-day life. One day he finds he can't see his favourite God anymore and starts experiencing strange things after the disappearance of an idol at his place.",
+"genres": [
+"Comedy",
+"Fantasy"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 916,
+"wr": 6.301
+},
+{
+"id": "tt15029754",
+"tmdb_id": 893514,
+"name": "Paayum Oli Nee Yenakku",
+"year": 2023,
+"poster": "https://image.tmdb.org/t/p/w500/wR07XZNsWmPGFvitMN1zSk7gFbk.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/kNoCrVHYHW5iUZENNDuTs0Cj83B.jpg",
+"overview": "A man with partial blindness embarks on a journey to solve the mystery behind his father's death and uncovers a sinister political conspiracy.",
+"genres": [
+"Thriller",
+"Romance",
+"Action"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 856,
+"wr": 6.301
+},
+{
+"id": "tt21370972",
+"tmdb_id": 930108,
+"name": "Ratham",
+"year": 2023,
+"poster": "https://image.tmdb.org/t/p/w500/ArP7qfQtNNBMsrBtqTJlMaVyWjH.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/3Skc4sLrQwGCBMzkO9Pn1YrnfQX.jpg",
+"overview": "A father grieving his late wife joins a team of journalists investigating a series of interconnected murders.",
+"genres": [
+"Crime",
+"Thriller"
+],
+"imdb_rating": 6.3,
+"imdb_votes": 851,
+"wr": 6.301
 },
 {
 "id": "tt26758372",
@@ -9802,8 +9832,8 @@
 "Drama"
 ],
 "imdb_rating": 8.5,
-"imdb_votes": 25169,
-"wr": 8.416
+"imdb_votes": 25383,
+"wr": 8.417
 },
 {
 "id": "tt26548265",
@@ -9819,8 +9849,8 @@
 "Mystery"
 ],
 "imdb_rating": 8.3,
-"imdb_votes": 87455,
-"wr": 8.277
+"imdb_votes": 87897,
+"wr": 8.278
 },
 {
 "id": "tt27118357",
@@ -9837,7 +9867,7 @@
 "War"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 24792,
+"imdb_votes": 24870,
 "wr": 8.03
 },
 {
@@ -9854,8 +9884,8 @@
 "Comedy"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 9025,
-"wr": 7.92
+"imdb_votes": 9038,
+"wr": 7.921
 },
 {
 "id": "tt26445355",
@@ -9872,8 +9902,8 @@
 "Science Fiction"
 ],
 "imdb_rating": 8.0,
-"imdb_votes": 4652,
-"wr": 7.698
+"imdb_votes": 4654,
+"wr": 7.7
 },
 {
 "id": "tt23782140",
@@ -9887,8 +9917,8 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 5802,
-"wr": 7.494
+"imdb_votes": 5812,
+"wr": 7.495
 },
 {
 "id": "tt27744719",
@@ -9903,7 +9933,7 @@
 ],
 "imdb_rating": 7.9,
 "imdb_votes": 2730,
-"wr": 7.47
+"wr": 7.471
 },
 {
 "id": "tt25434834",
@@ -9919,8 +9949,8 @@
 "Drama"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 18518,
-"wr": 7.438
+"imdb_votes": 18534,
+"wr": 7.439
 },
 {
 "id": "tt32864342",
@@ -9935,22 +9965,22 @@
 ],
 "imdb_rating": 7.8,
 "imdb_votes": 1771,
-"wr": 7.257
+"wr": 7.259
 },
 {
 "id": "tt23723678",
 "tmdb_id": 962085,
 "name": "Sattam En Kaiyil",
 "year": 2024,
-"poster": "https://image.tmdb.org/t/p/w500/1PnXRvkYa8ZwYA6SFRfY1FmHmxG.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/i0CP708EzebFniHpX5B5zVEMrUr.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/8cXYORf9oyXFr0tRA0dTesfNk8d.jpg",
 "overview": "Gowtham finds himself in need to overcome an increasingly dire predicament after accidentally killing a motorcyclist, hiding the body in his car trunk and feigns drunk driving to avoid suspicion at a police checkpoint.",
 "genres": [
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 2471,
-"wr": 7.224
+"imdb_votes": 2475,
+"wr": 7.226
 },
 {
 "id": "tt28803144",
@@ -9965,8 +9995,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 1686,
-"wr": 7.114
+"imdb_votes": 1685,
+"wr": 7.116
 },
 {
 "id": "tt32402578",
@@ -9983,7 +10013,7 @@
 ],
 "imdb_rating": 7.3,
 "imdb_votes": 4041,
-"wr": 7.101
+"wr": 7.102
 },
 {
 "id": "tt29137349",
@@ -9999,7 +10029,7 @@
 ],
 "imdb_rating": 8.0,
 "imdb_votes": 848,
-"wr": 7.078
+"wr": 7.081
 },
 {
 "id": "tt30523278",
@@ -10014,7 +10044,7 @@
 ],
 "imdb_rating": 8.7,
 "imdb_votes": 463,
-"wr": 7.056
+"wr": 7.06
 },
 {
 "id": "tt22170036",
@@ -10029,8 +10059,8 @@
 "War"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 14558,
-"wr": 7.048
+"imdb_votes": 14585,
+"wr": 7.049
 },
 {
 "id": "tt33298423",
@@ -10044,23 +10074,8 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 2043,
-"wr": 7.037
-},
-{
-"id": "tt31410956",
-"tmdb_id": 1247584,
-"name": "Nalla Perai Vaanga Vendum Pillaigale",
-"year": 2024,
-"poster": "https://image.tmdb.org/t/p/w500/p2j7h8mCUvZLNmgpEdF4QSDNNDM.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/jhR8t01dE6ndEVWjaSlGh6WrQ0y.jpg",
-"overview": "A carefree youngster from a small town meets an assertive girl on a bike ride. What happens when true intentions are revealed? Will the trip change their lives better, good or worse?",
-"genres": [
-"Comedy"
-],
-"imdb_rating": 8.3,
-"imdb_votes": 573,
-"wr": 7.026
+"imdb_votes": 2044,
+"wr": 7.039
 },
 {
 "id": "tt29463725",
@@ -10075,8 +10090,23 @@
 "Drama"
 ],
 "imdb_rating": 8.4,
-"imdb_votes": 531,
-"wr": 7.025
+"imdb_votes": 532,
+"wr": 7.03
+},
+{
+"id": "tt31410956",
+"tmdb_id": 1247584,
+"name": "Nalla Perai Vaanga Vendum Pillaigale",
+"year": 2024,
+"poster": "https://image.tmdb.org/t/p/w500/p2j7h8mCUvZLNmgpEdF4QSDNNDM.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/jhR8t01dE6ndEVWjaSlGh6WrQ0y.jpg",
+"overview": "A carefree youngster from a small town meets an assertive girl on a bike ride. What happens when true intentions are revealed? Will the trip change their lives better, good or worse?",
+"genres": [
+"Comedy"
+],
+"imdb_rating": 8.3,
+"imdb_votes": 573,
+"wr": 7.029
 },
 {
 "id": "tt24803454",
@@ -10089,7 +10119,7 @@
 "genres": [],
 "imdb_rating": 7.5,
 "imdb_votes": 1186,
-"wr": 6.949
+"wr": 6.952
 },
 {
 "id": "tt28566478",
@@ -10104,7 +10134,20 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3757,
+"imdb_votes": 3767,
+"wr": 6.932
+},
+{
+"id": "tt26903465",
+"tmdb_id": 1372611,
+"name": "Sir",
+"year": 2024,
+"poster": "https://image.tmdb.org/t/p/w500/pt1jvwxgZMIVbaJaKUpq4N7MrzS.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/b9im9QSS66Bk0JaIHkqUucAGmoW.jpg",
+"overview": "The people of Mangollai village like Colochi Saami and Saamikannu opposed education for the poor while people like Annadurai and Sivangaanam fought against oppression.",
+"genres": [],
+"imdb_rating": 7.2,
+"imdb_votes": 2345,
 "wr": 6.931
 },
 {
@@ -10121,8 +10164,8 @@
 "Thriller"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3677,
-"wr": 6.928
+"imdb_votes": 3683,
+"wr": 6.929
 },
 {
 "id": "tt33298502",
@@ -10138,21 +10181,8 @@
 "Horror"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 3381,
-"wr": 6.916
-},
-{
-"id": "tt26903465",
-"tmdb_id": 1372611,
-"name": "Sir",
-"year": 2024,
-"poster": "https://image.tmdb.org/t/p/w500/pt1jvwxgZMIVbaJaKUpq4N7MrzS.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/b9im9QSS66Bk0JaIHkqUucAGmoW.jpg",
-"overview": "The people of Mangollai village like Colochi Saami and Saamikannu opposed education for the poor while people like Annadurai and Sivangaanam fought against oppression.",
-"genres": [],
-"imdb_rating": 7.1,
-"imdb_votes": 2346,
-"wr": 6.86
+"imdb_votes": 3386,
+"wr": 6.918
 },
 {
 "id": "tt26936666",
@@ -10168,7 +10198,7 @@
 "Drama"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 41650,
+"imdb_votes": 41697,
 "wr": 6.788
 },
 {
@@ -10183,8 +10213,8 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 1169,
-"wr": 6.783
+"imdb_votes": 1170,
+"wr": 6.786
 },
 {
 "id": "tt18305194",
@@ -10201,8 +10231,8 @@
 "Drama"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 2571,
-"wr": 6.731
+"imdb_votes": 2575,
+"wr": 6.733
 },
 {
 "id": "tt15380516",
@@ -10216,8 +10246,8 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 1560,
-"wr": 6.725
+"imdb_votes": 1561,
+"wr": 6.727
 },
 {
 "id": "tt15163886",
@@ -10232,7 +10262,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 893,
-"wr": 6.722
+"wr": 6.725
 },
 {
 "id": "tt29866070",
@@ -10246,8 +10276,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 1528,
-"wr": 6.721
+"imdb_votes": 1527,
+"wr": 6.723
 },
 {
 "id": "tt31719063",
@@ -10262,7 +10292,7 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 2229,
-"wr": 6.713
+"wr": 6.715
 },
 {
 "id": "tt18748910",
@@ -10276,8 +10306,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 437,
-"wr": 6.692
+"imdb_votes": 436,
+"wr": 6.696
 },
 {
 "id": "tt15440460",
@@ -10291,8 +10321,8 @@
 "Drama"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 1693,
-"wr": 6.676
+"imdb_votes": 1696,
+"wr": 6.678
 },
 {
 "id": "tt28020734",
@@ -10307,7 +10337,7 @@
 ],
 "imdb_rating": 7.0,
 "imdb_votes": 1137,
-"wr": 6.67
+"wr": 6.673
 },
 {
 "id": "tt29959080",
@@ -10324,7 +10354,7 @@
 ],
 "imdb_rating": 7.5,
 "imdb_votes": 404,
-"wr": 6.642
+"wr": 6.646
 },
 {
 "id": "tt23772282",
@@ -10339,8 +10369,8 @@
 "Drama"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 1913,
-"wr": 6.627
+"imdb_votes": 1916,
+"wr": 6.629
 },
 {
 "id": "tt31124095",
@@ -10355,8 +10385,8 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 701,
-"wr": 6.586
+"imdb_votes": 703,
+"wr": 6.59
 },
 {
 "id": "tt30488824",
@@ -10371,8 +10401,8 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 534,
-"wr": 6.541
+"imdb_votes": 533,
+"wr": 6.544
 },
 {
 "id": "tt32639066",
@@ -10386,8 +10416,24 @@
 "Comedy"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 1237,
-"wr": 6.519
+"imdb_votes": 1236,
+"wr": 6.522
+},
+{
+"id": "tt33075455",
+"tmdb_id": 1335741,
+"name": "Adharma Kadhaigal",
+"year": 2024,
+"poster": "https://image.tmdb.org/t/p/w500/7fWjMAffZhe2b8ecDkFwbQpkuKw.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/njo5GLWQ3YdoCHE9Pf8IeLAc6gR.jpg",
+"overview": "Four anthologies about revenge explore the need for vengeance, the effects of self-harm, and forgiveness through the lives of different people.",
+"genres": [
+"Thriller",
+"Drama"
+],
+"imdb_rating": 6.7,
+"imdb_votes": 1182,
+"wr": 6.517
 },
 {
 "id": "tt28539705",
@@ -10402,8 +10448,8 @@
 "Romance"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 2464,
-"wr": 6.512
+"imdb_votes": 2472,
+"wr": 6.514
 },
 {
 "id": "tt32524560",
@@ -10420,7 +10466,22 @@
 ],
 "imdb_rating": 6.7,
 "imdb_votes": 1013,
-"wr": 6.499
+"wr": 6.502
+},
+{
+"id": "tt27080561",
+"tmdb_id": 1098332,
+"name": "The Adamant Girl",
+"year": 2024,
+"poster": "https://image.tmdb.org/t/p/w500/8zsfFnOFSn6fxedlf3dL4ESIsJL.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/m9trQEeSF27oRVxuHYG5bPkpyaW.jpg",
+"overview": "A family decides to visit their clan God to cure their daughter, thought to be possessed because she is in love with a man from a different caste. The journey, accompanied by her betrothed, unveils tensions between tradition and personal freedom, exposing her silent rebellion.",
+"genres": [
+"Drama"
+],
+"imdb_rating": 6.6,
+"imdb_votes": 1675,
+"wr": 6.488
 },
 {
 "id": "tt26233598",
@@ -10436,23 +10497,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 14215,
+"imdb_votes": 14241,
 "wr": 6.487
-},
-{
-"id": "tt27080561",
-"tmdb_id": 1098332,
-"name": "The Adamant Girl",
-"year": 2024,
-"poster": "https://image.tmdb.org/t/p/w500/8zsfFnOFSn6fxedlf3dL4ESIsJL.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/m9trQEeSF27oRVxuHYG5bPkpyaW.jpg",
-"overview": "A family decides to visit their clan God to cure their daughter, thought to be possessed because she is in love with a man from a different caste. The journey, accompanied by her betrothed, unveils tensions between tradition and personal freedom, exposing her silent rebellion.",
-"genres": [
-"Drama"
-],
-"imdb_rating": 6.6,
-"imdb_votes": 1669,
-"wr": 6.486
 },
 {
 "id": "tt27179695",
@@ -10469,8 +10515,8 @@
 "Drama"
 ],
 "imdb_rating": 6.6,
-"imdb_votes": 1595,
-"wr": 6.483
+"imdb_votes": 1598,
+"wr": 6.485
 },
 {
 "id": "tt23018924",
@@ -10487,7 +10533,7 @@
 "History"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 7356,
+"imdb_votes": 7363,
 "wr": 6.476
 },
 {
@@ -10503,24 +10549,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 4909,
-"wr": 6.465
-},
-{
-"id": "tt33075455",
-"tmdb_id": 1335741,
-"name": "Adharma Kadhaigal",
-"year": 2024,
-"poster": "https://image.tmdb.org/t/p/w500/7fWjMAffZhe2b8ecDkFwbQpkuKw.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/njo5GLWQ3YdoCHE9Pf8IeLAc6gR.jpg",
-"overview": "Four anthologies about revenge explore the need for vengeance, the effects of self-harm, and forgiveness through the lives of different people.",
-"genres": [
-"Thriller",
-"Drama"
-],
-"imdb_rating": 6.6,
-"imdb_votes": 1181,
-"wr": 6.46
+"imdb_votes": 4918,
+"wr": 6.466
 },
 {
 "id": "tt32096149",
@@ -10536,8 +10566,8 @@
 "Drama"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 613,
-"wr": 6.449
+"imdb_votes": 614,
+"wr": 6.453
 },
 {
 "id": "tt32607317",
@@ -10552,7 +10582,7 @@
 ],
 "imdb_rating": 6.7,
 "imdb_votes": 577,
-"wr": 6.443
+"wr": 6.447
 },
 {
 "id": "tt13130428",
@@ -10567,8 +10597,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1282,
-"wr": 6.41
+"imdb_votes": 1281,
+"wr": 6.413
 },
 {
 "id": "tt21935200",
@@ -10584,8 +10614,8 @@
 "Action"
 ],
 "imdb_rating": 6.4,
-"imdb_votes": 3185,
-"wr": 6.375
+"imdb_votes": 3193,
+"wr": 6.376
 },
 {
 "id": "tt15176374",
@@ -10600,7 +10630,7 @@
 "Mystery"
 ],
 "imdb_rating": 9.0,
-"imdb_votes": 10062,
+"imdb_votes": 10064,
 "wr": 8.756
 },
 {
@@ -10617,7 +10647,7 @@
 "Family"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 16805,
+"imdb_votes": 16865,
 "wr": 7.999
 },
 {
@@ -10634,8 +10664,8 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 19733,
-"wr": 7.727
+"imdb_votes": 19793,
+"wr": 7.728
 },
 {
 "id": "tt36092523",
@@ -10650,8 +10680,8 @@
 "Comedy"
 ],
 "imdb_rating": 8.5,
-"imdb_votes": 1314,
-"wr": 7.547
+"imdb_votes": 1315,
+"wr": 7.55
 },
 {
 "id": "tt35684868",
@@ -10666,8 +10696,8 @@
 "Romance"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 5394,
-"wr": 7.48
+"imdb_votes": 5424,
+"wr": 7.482
 },
 {
 "id": "tt15097358",
@@ -10682,8 +10712,8 @@
 "Action"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 8161,
-"wr": 7.458
+"imdb_votes": 8180,
+"wr": 7.459
 },
 {
 "id": "tt28679253",
@@ -10697,7 +10727,7 @@
 "Thriller"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 12930,
+"imdb_votes": 12962,
 "wr": 7.321
 },
 {
@@ -10714,8 +10744,8 @@
 "Action"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 10299,
-"wr": 7.302
+"imdb_votes": 10336,
+"wr": 7.303
 },
 {
 "id": "tt28601576",
@@ -10729,8 +10759,8 @@
 "Drama"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 1668,
-"wr": 7.299
+"imdb_votes": 1669,
+"wr": 7.301
 },
 {
 "id": "tt36454677",
@@ -10745,8 +10775,8 @@
 "Family"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 1747,
-"wr": 7.252
+"imdb_votes": 1748,
+"wr": 7.255
 },
 {
 "id": "tt32411272",
@@ -10761,8 +10791,8 @@
 "Drama"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 4776,
-"wr": 7.209
+"imdb_votes": 4804,
+"wr": 7.211
 },
 {
 "id": "tt28508934",
@@ -10778,15 +10808,15 @@
 "Drama"
 ],
 "imdb_rating": 7.2,
-"imdb_votes": 10290,
-"wr": 7.12
+"imdb_votes": 10324,
+"wr": 7.121
 },
 {
 "id": "tt38098022",
 "tmdb_id": 1583926,
 "name": "Uruttu Uruttu",
 "year": 2025,
-"poster": "https://image.tmdb.org/t/p/w500/xV0SIhzhuiKqXBSKKDaTWMfjZLF.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/e0IMTp0FCkjB04sSShZxMrBoLN0.jpg",
 "background": null,
 "overview": "A village girl's heart unexpectedly belongs to a gang member who allegedly wronged her. As she defies her gangster father to protect him, their forbidden love unleashes chaos in their dangerous world.",
 "genres": [
@@ -10794,7 +10824,7 @@
 ],
 "imdb_rating": 7.8,
 "imdb_votes": 1206,
-"wr": 7.118
+"wr": 7.121
 },
 {
 "id": "tt31958285",
@@ -10810,8 +10840,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 3515,
-"wr": 7.078
+"imdb_votes": 3532,
+"wr": 7.08
 },
 {
 "id": "tt37605189",
@@ -10827,7 +10857,7 @@
 ],
 "imdb_rating": 7.5,
 "imdb_votes": 1276,
-"wr": 6.971
+"wr": 6.973
 },
 {
 "id": "tt32278054",
@@ -10845,8 +10875,8 @@
 "Science Fiction"
 ],
 "imdb_rating": 7.3,
-"imdb_votes": 1943,
-"wr": 6.959
+"imdb_votes": 1944,
+"wr": 6.961
 },
 {
 "id": "tt37528759",
@@ -10861,7 +10891,7 @@
 ],
 "imdb_rating": 7.6,
 "imdb_votes": 943,
-"wr": 6.929
+"wr": 6.932
 },
 {
 "id": "tt35231012",
@@ -10877,23 +10907,7 @@
 ],
 "imdb_rating": 8.0,
 "imdb_votes": 589,
-"wr": 6.927
-},
-{
-"id": "tt39195686",
-"tmdb_id": 1310458,
-"name": "Saayavanam",
-"year": 2025,
-"poster": "https://image.tmdb.org/t/p/w500/tSuqCq3YYLS8VOdiU9ikKOBs5Tz.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/anz69m07H9b2zG5Hw5OSQ71dwxJ.jpg",
-"overview": "Sita tries to live an honest and truthful life following all religious and social norms of her upbringing while unraveling the true agenda of men around her. In this process, she emerges victorious as a strong and brave woman.",
-"genres": [
-"Thriller",
-"Drama"
-],
-"imdb_rating": 7.5,
-"imdb_votes": 1039,
-"wr": 6.909
+"wr": 6.931
 },
 {
 "id": "tt29471661",
@@ -10907,8 +10921,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 2946,
-"wr": 6.896
+"imdb_votes": 2957,
+"wr": 6.898
 },
 {
 "id": "tt36587142",
@@ -10924,8 +10938,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 2838,
-"wr": 6.89
+"imdb_votes": 2849,
+"wr": 6.892
 },
 {
 "id": "tt38394613",
@@ -10941,7 +10955,7 @@
 ],
 "imdb_rating": 7.3,
 "imdb_votes": 1418,
-"wr": 6.885
+"wr": 6.887
 },
 {
 "id": "tt36931506",
@@ -10957,8 +10971,8 @@
 "Drama"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 2627,
-"wr": 6.878
+"imdb_votes": 2632,
+"wr": 6.88
 },
 {
 "id": "tt32284122",
@@ -10974,8 +10988,21 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 2568,
-"wr": 6.803
+"imdb_votes": 2579,
+"wr": 6.805
+},
+{
+"id": "tt36966119",
+"tmdb_id": 1638930,
+"name": "Ondimuniyum Nallapaadanum",
+"year": 2025,
+"poster": null,
+"background": null,
+"overview": "A poor low-caste farmer wants to sacrifice his goat to deity Ondimuni for saving his son, but temple festivities are suspended due to upper-caste feuding. Can he fulfill his vow?",
+"genres": [],
+"imdb_rating": 7.3,
+"imdb_votes": 1004,
+"wr": 6.802
 },
 {
 "id": "tt36575995",
@@ -10992,20 +11019,7 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 3163,
-"wr": 6.755
-},
-{
-"id": "tt36966119",
-"tmdb_id": 1638930,
-"name": "Ondimuniyum Nallapaadanum",
-"year": 2025,
-"poster": null,
-"background": null,
-"overview": "A poor low-caste farmer wants to sacrifice his goat to deity Ondimuni for saving his son, but temple festivities are suspended due to upper-caste feuding. Can he fulfill his vow?",
-"genres": [],
-"imdb_rating": 7.2,
-"imdb_votes": 1005,
-"wr": 6.749
+"wr": 6.756
 },
 {
 "id": "tt14465196",
@@ -11021,7 +11035,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 1190,
-"wr": 6.733
+"wr": 6.735
 },
 {
 "id": "tt29084914",
@@ -11037,7 +11051,7 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 1154,
-"wr": 6.726
+"wr": 6.729
 },
 {
 "id": "tt29998414",
@@ -11052,7 +11066,7 @@
 ],
 "imdb_rating": 7.6,
 "imdb_votes": 487,
-"wr": 6.723
+"wr": 6.727
 },
 {
 "id": "tt28298511",
@@ -11067,7 +11081,7 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 2235,
-"wr": 6.713
+"wr": 6.715
 },
 {
 "id": "tt33949346",
@@ -11084,8 +11098,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.8,
-"imdb_votes": 4410,
-"wr": 6.707
+"imdb_votes": 4421,
+"wr": 6.708
 },
 {
 "id": "tt28252563",
@@ -11101,23 +11115,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 10862,
+"imdb_votes": 10888,
 "wr": 6.666
-},
-{
-"id": "tt38573838",
-"tmdb_id": 1553472,
-"name": "Marutham",
-"year": 2025,
-"poster": "https://image.tmdb.org/t/p/w500/aYecxi22s9gDVFfjojhdyZiWUcp.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/cqFKO97SXxXZ1vIgQXEToEyzpJW.jpg",
-"overview": "Kanniyappan, A Hardworking Farmer, Is Devastated When He Learns That His Ancestral Farmland Has Been Auctioned Off Due To An Unpaid Loan. Despite Being A Diligent Farmer, Kanniyappan Is Shocked Because He Never Took Out Any Loan From A Bank Or Any Financial Institution. His Peaceful Life Takes A Dark Turn As He Begins To Unravel The Truth Behind This Mysterious Auction.",
-"genres": [
-"Drama"
-],
-"imdb_rating": 7.0,
-"imdb_votes": 1031,
-"wr": 6.653
 },
 {
 "id": "tt37846158",
@@ -11132,7 +11131,7 @@
 ],
 "imdb_rating": 7.4,
 "imdb_votes": 456,
-"wr": 6.641
+"wr": 6.645
 },
 {
 "id": "tt37997809",
@@ -11148,7 +11147,7 @@
 ],
 "imdb_rating": 7.6,
 "imdb_votes": 335,
-"wr": 6.623
+"wr": 6.627
 },
 {
 "id": "tt36505217",
@@ -11164,7 +11163,7 @@
 ],
 "imdb_rating": 7.2,
 "imdb_votes": 529,
-"wr": 6.608
+"wr": 6.612
 },
 {
 "id": "tt27851746",
@@ -11180,23 +11179,22 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 1053,
-"wr": 6.606
+"wr": 6.608
 },
 {
-"id": "tt36987350",
-"tmdb_id": 1484304,
-"name": "School",
+"id": "tt38573838",
+"tmdb_id": 1553472,
+"name": "Marutham",
 "year": 2025,
-"poster": "https://image.tmdb.org/t/p/w500/2GJ3wFUFpaD3VKNlLyuQbtFVkZU.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/6D7Bfl5U9mdQUzzMrYyNEDLRRoQ.jpg",
-"overview": "In Winner Higher Secondary School, a series of mysterious deaths leads to the revelation that two spirits former students who died tragically have returned to prevent further loss caused by a toxic mindset of success. As a sorcerer named Mastaan tries to exploit the chaos, two spirit-sent teachers transform the school by challenging narrow definitions of achievement and promoting equality, mental well-being, and humanity. The film concludes with a powerful message: true success lies not in degrees or prestige, but in empathy, self-discovery, and purpose.",
+"poster": "https://image.tmdb.org/t/p/w500/aYecxi22s9gDVFfjojhdyZiWUcp.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/cqFKO97SXxXZ1vIgQXEToEyzpJW.jpg",
+"overview": "Kanniyappan, A Hardworking Farmer, Is Devastated When He Learns That His Ancestral Farmland Has Been Auctioned Off Due To An Unpaid Loan. Despite Being A Diligent Farmer, Kanniyappan Is Shocked Because He Never Took Out Any Loan From A Bank Or Any Financial Institution. His Peaceful Life Takes A Dark Turn As He Begins To Unravel The Truth Behind This Mysterious Auction.",
 "genres": [
-"Horror",
-"Thriller"
+"Drama"
 ],
-"imdb_rating": 7.4,
-"imdb_votes": 378,
-"wr": 6.598
+"imdb_rating": 6.9,
+"imdb_votes": 1032,
+"wr": 6.605
 },
 {
 "id": "tt37897558",
@@ -11211,8 +11209,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 1898,
-"wr": 6.56
+"imdb_votes": 1899,
+"wr": 6.562
 },
 {
 "id": "tt35742406",
@@ -11228,7 +11226,7 @@
 ],
 "imdb_rating": 7.3,
 "imdb_votes": 344,
-"wr": 6.553
+"wr": 6.557
 },
 {
 "id": "tt12378954",
@@ -11245,24 +11243,7 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 492,
-"wr": 6.495
-},
-{
-"id": "tt35624287",
-"tmdb_id": 1425630,
-"name": "Shakthi Thirumagan",
-"year": 2025,
-"poster": "https://image.tmdb.org/t/p/w500/eKMNqfF6BJZ47O7OklrMgZ5r6T.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/A4IZqRHc1I8BshxP5OIpwsDQCTd.jpg",
-"overview": "A tribal woman is brutally assaulted and killed. Her newborn is mercilessly abandoned in a dump yard, left to die. But fate intervenes — an old man discovers the infant and decides to raise him as his own. The child, named Kittu,After the old man’s death, Kittu is left to fend for himself,determined to confront his mother’s killer.",
-"genres": [
-"Action",
-"Drama",
-"Thriller"
-],
-"imdb_rating": 6.6,
-"imdb_votes": 1596,
-"wr": 6.483
+"wr": 6.499
 },
 {
 "id": "tt36718029",
@@ -11278,24 +11259,24 @@
 ],
 "imdb_rating": 7.1,
 "imdb_votes": 301,
-"wr": 6.482
+"wr": 6.486
 },
 {
-"id": "tt33029024",
-"tmdb_id": 1323880,
-"name": "Idli Kadai",
+"id": "tt35624287",
+"tmdb_id": 1425630,
+"name": "Shakthi Thirumagan",
 "year": 2025,
-"poster": "https://image.tmdb.org/t/p/w500/9ViF6UTWMh14gx77RvFALe5R6AL.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
-"overview": "A simple man's search for success leads him to rediscover his roots.",
+"poster": "https://image.tmdb.org/t/p/w500/eKMNqfF6BJZ47O7OklrMgZ5r6T.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/A4IZqRHc1I8BshxP5OIpwsDQCTd.jpg",
+"overview": "A tribal woman is brutally assaulted and killed. Her newborn is mercilessly abandoned in a dump yard, left to die. But fate intervenes — an old man discovers the infant and decides to raise him as his own. The child, named Kittu,After the old man’s death, Kittu is left to fend for himself,determined to confront his mother’s killer.",
 "genres": [
 "Action",
 "Drama",
-"Comedy"
+"Thriller"
 ],
-"imdb_rating": 6.5,
-"imdb_votes": 7371,
-"wr": 6.476
+"imdb_rating": 6.6,
+"imdb_votes": 1599,
+"wr": 6.485
 },
 {
 "id": "tt37365029",
@@ -11311,7 +11292,24 @@
 ],
 "imdb_rating": 6.9,
 "imdb_votes": 417,
-"wr": 6.473
+"wr": 6.477
+},
+{
+"id": "tt33029024",
+"tmdb_id": 1323880,
+"name": "Idli Kadai",
+"year": 2025,
+"poster": "https://image.tmdb.org/t/p/w500/9ViF6UTWMh14gx77RvFALe5R6AL.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/mXRzeWQXDdfPuT9KckNjSdiWo6Z.jpg",
+"overview": "A simple man's search for success leads him to rediscover his roots.",
+"genres": [
+"Action",
+"Drama",
+"Comedy"
+],
+"imdb_rating": 6.5,
+"imdb_votes": 7429,
+"wr": 6.476
 },
 {
 "id": "tt27802912",
@@ -11327,8 +11325,24 @@
 "Action"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 5952,
+"imdb_votes": 5961,
 "wr": 6.471
+},
+{
+"id": "tt36987350",
+"tmdb_id": 1484304,
+"name": "School",
+"year": 2025,
+"poster": "https://image.tmdb.org/t/p/w500/2GJ3wFUFpaD3VKNlLyuQbtFVkZU.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/6D7Bfl5U9mdQUzzMrYyNEDLRRoQ.jpg",
+"overview": "In Winner Higher Secondary School, a series of mysterious deaths leads to the revelation that two spirits former students who died tragically have returned to prevent further loss caused by a toxic mindset of success. As a sorcerer named Mastaan tries to exploit the chaos, two spirit-sent teachers transform the school by challenging narrow definitions of achievement and promoting equality, mental well-being, and humanity. The film concludes with a powerful message: true success lies not in degrees or prestige, but in empathy, self-discovery, and purpose.",
+"genres": [
+"Horror",
+"Thriller"
+],
+"imdb_rating": 6.9,
+"imdb_votes": 379,
+"wr": 6.466
 },
 {
 "id": "tt33092529",
@@ -11342,8 +11356,8 @@
 "Thriller"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 314,
-"wr": 6.44
+"imdb_votes": 315,
+"wr": 6.445
 },
 {
 "id": "tt32423736",
@@ -11360,8 +11374,8 @@
 "Drama"
 ],
 "imdb_rating": 6.5,
-"imdb_votes": 1684,
-"wr": 6.424
+"imdb_votes": 1691,
+"wr": 6.426
 },
 {
 "id": "tt35465537",
@@ -11376,8 +11390,8 @@
 "Drama"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 450,
-"wr": 6.421
+"imdb_votes": 453,
+"wr": 6.426
 },
 {
 "id": "tt32378056",
@@ -11393,23 +11407,56 @@
 ],
 "imdb_rating": 6.6,
 "imdb_votes": 640,
-"wr": 6.414
+"wr": 6.418
 },
 {
-"id": "tt35682855",
-"tmdb_id": 1431738,
-"name": "Anbil Avan",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/2cN2WjL4xQvbJIhxSjGmhXL41rX.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/uHSlzN0WbaNMgmmgkpQlod9hWje.jpg",
-"overview": "A married couple attempts to start a good life together, but unexpected trouble traps them in an unsettling situation that forces them to fight back for their survival.",
+"id": "tt39195686",
+"tmdb_id": 1310458,
+"name": "Saayavanam",
+"year": 2025,
+"poster": "https://image.tmdb.org/t/p/w500/tSuqCq3YYLS8VOdiU9ikKOBs5Tz.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/anz69m07H9b2zG5Hw5OSQ71dwxJ.jpg",
+"overview": "Sita tries to live an honest and truthful life following all religious and social norms of her upbringing while unraveling the true agenda of men around her. In this process, she emerges victorious as a strong and brave woman.",
 "genres": [
-"Romance",
+"Thriller",
+"Drama"
+],
+"imdb_rating": 6.5,
+"imdb_votes": 1081,
+"wr": 6.404
+},
+{
+"id": "tt34515768",
+"tmdb_id": 1384528,
+"name": "O.M: Operation Mole",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/gWWedXJXLrEaKCTrC4nMPPumDSb.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
+"overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+"genres": [
+"Crime",
+"Action",
 "Thriller"
 ],
-"imdb_rating": 9.5,
-"imdb_votes": 2498,
-"wr": 8.584
+"imdb_rating": 8.8,
+"imdb_votes": 13999,
+"wr": 8.633
+},
+{
+"id": "tt38123579",
+"tmdb_id": 1540824,
+"name": "Sathyavan Savithiri",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/6CTZmOW9YrHxxaYjK56rB8DvefR.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/4bNoP82L9EX7aM78tJYj9T6PPoC.jpg",
+"overview": "Follows a cheerful lawyer whose life turns upside down when she takes up a major case while navigating her own emotional pain and fighting for social justice.",
+"genres": [
+"Drama",
+"Crime"
+],
+"imdb_rating": 9.4,
+"imdb_votes": 2561,
+"wr": 8.53
 },
 {
 "id": "tt44090278",
@@ -11425,8 +11472,25 @@
 "Action"
 ],
 "imdb_rating": 8.5,
-"imdb_votes": 14255,
-"wr": 8.355
+"imdb_votes": 15858,
+"wr": 8.37
+},
+{
+"id": "tt49855692",
+"tmdb_id": 1655020,
+"name": "John Doe",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
+"background": null,
+"overview": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
+"genres": [
+"Action",
+"Mystery",
+"Thriller"
+],
+"imdb_rating": 8.9,
+"imdb_votes": 2261,
+"wr": 8.103
 },
 {
 "id": "tt42897565",
@@ -11440,44 +11504,9 @@
 "Drama",
 "Romance"
 ],
-"imdb_rating": 8.6,
-"imdb_votes": 3120,
-"wr": 8.041
-},
-{
-"id": "tt32909364",
-"tmdb_id": 1327835,
-"name": "Mookuthi Amman 2",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
-"overview": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
-"genres": [
-"Fantasy",
-"Drama",
-"Comedy"
-],
-"imdb_rating": 8.2,
-"imdb_votes": 5202,
-"wr": 7.893
-},
-{
-"id": "tt38192494",
-"tmdb_id": 1402181,
-"name": "Scene",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/1vjVJKpdT6gha7cpkmDJODpk8mU.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/xhBaF3bpEnZhf61klsWaFKkNZF.jpg",
-"overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
-"genres": [
-"Comedy",
-"Crime",
-"Romance",
-"Action"
-],
-"imdb_rating": 8.2,
-"imdb_votes": 4801,
-"wr": 7.872
+"imdb_rating": 8.5,
+"imdb_votes": 3125,
+"wr": 7.967
 },
 {
 "id": "tt32986244",
@@ -11494,7 +11523,25 @@
 ],
 "imdb_rating": 9.4,
 "imdb_votes": 1023,
-"wr": 7.865
+"wr": 7.868
+},
+{
+"id": "tt38192494",
+"tmdb_id": 1402181,
+"name": "Scene",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/vSZYVmxI810mMdDMCfksI0ZRNVN.jpg",
+"overview": "Inbaraj, a police officer, is forced to come back from retirement when a new case resembles one he closed years ago. This time, he must solve it with a chaotic and troublesome team. As they struggle to work together and deal with the twists and turns of the case, the investigation takes them on a chaotic and unpredictable ride.",
+"genres": [
+"Comedy",
+"Crime",
+"Romance",
+"Action"
+],
+"imdb_rating": 8.1,
+"imdb_votes": 5865,
+"wr": 7.838
 },
 {
 "id": "tt36596965",
@@ -11509,75 +11556,24 @@
 "Drama"
 ],
 "imdb_rating": 7.9,
-"imdb_votes": 12420,
-"wr": 7.78
-},
-{
-"id": "tt22754948",
-"tmdb_id": 954445,
-"name": "Yezhu Kadal Yezhu Malai",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/8HN26ItPXKT1us3TdskExilPn4J.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/2XznIOzFh36V0O0Hnxq8b9xTMlg.jpg",
-"overview": "Caught between family duty and romantic love, a young man faces an impossible choice.",
-"genres": [
-"Drama",
-"Romance",
-"Fantasy"
-],
-"imdb_rating": 8.6,
-"imdb_votes": 1728,
-"wr": 7.755
-},
-{
-"id": "tt33318732",
-"tmdb_id": 1234139,
-"name": "Jailer 2",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/m0ks2o59mOAz6WdCybJ5FAUNTOU.jpg",
-"overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
-"genres": [
-"Action",
-"Comedy",
-"Drama"
-],
-"imdb_rating": 7.8,
-"imdb_votes": 20443,
-"wr": 7.73
-},
-{
-"id": "tt43681681",
-"tmdb_id": 1800255,
-"name": "Enemy Of The Smuggler",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/pDZxgWM1t2fTOB5IUyPJGlDFthl.jpg",
-"background": null,
-"overview": "Inspired by real customs investigations, a relentless battle unfolds against organized smuggling networks, exposing the hidden world of coastal operations, airport cartels and the officers determined to stop them.",
-"genres": [
-"Crime",
-"Action",
-"Thriller"
-],
-"imdb_rating": 9.0,
-"imdb_votes": 1125,
-"wr": 7.727
+"imdb_votes": 12620,
+"wr": 7.783
 },
 {
 "id": "tt38349121",
 "tmdb_id": 1773328,
 "name": "Cold Call",
 "year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/hsKckxgxWBnDqv8NgSjsQpxHGbb.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/nARglbGFgqIwxxlsIZUrJCQI4lp.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/3jl6rEDFk45qCw2gxNiqeo0rZwM.jpg",
 "overview": "In the winter of 2023, the Media is buzz with the kidnapping case of a 13-year-old boy. The Investigators find that a group of 4 Market Research Executive (MRE) are prime suspects.",
 "genres": [
 "Comedy",
 "Family"
 ],
-"imdb_rating": 8.4,
-"imdb_votes": 1984,
-"wr": 7.695
+"imdb_rating": 8.5,
+"imdb_votes": 1985,
+"wr": 7.763
 },
 {
 "id": "tt37501035",
@@ -11593,8 +11589,25 @@
 "Drama"
 ],
 "imdb_rating": 7.8,
-"imdb_votes": 10582,
-"wr": 7.67
+"imdb_votes": 10895,
+"wr": 7.674
+},
+{
+"id": "tt33318732",
+"tmdb_id": 1234139,
+"name": "Jailer 2",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/1f0FXDSqINFNIxJFSQd6HNvrd5d.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/uxGoKyTnXylK5M4z1hyyaWbmBV7.jpg",
+"overview": "When a dangerous syndicate threatens his family, retired jailer Tiger Muthuvel Pandian goes undercover as a driver to battle enemies from the shadows.",
+"genres": [
+"Action",
+"Comedy",
+"Drama"
+],
+"imdb_rating": 7.7,
+"imdb_votes": 23143,
+"wr": 7.642
 },
 {
 "id": "tt39122441",
@@ -11608,8 +11621,25 @@
 "Action"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 14751,
+"imdb_votes": 14752,
 "wr": 7.611
+},
+{
+"id": "tt22754948",
+"tmdb_id": 954445,
+"name": "Yezhu Kadal Yezhu Malai",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/8HN26ItPXKT1us3TdskExilPn4J.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/2XznIOzFh36V0O0Hnxq8b9xTMlg.jpg",
+"overview": "Caught between family duty and romantic love, a young man faces an impossible choice.",
+"genres": [
+"Drama",
+"Romance",
+"Fantasy"
+],
+"imdb_rating": 8.3,
+"imdb_votes": 1780,
+"wr": 7.581
 },
 {
 "id": "tt39141842",
@@ -11625,23 +11655,7 @@
 ],
 "imdb_rating": 9.3,
 "imdb_votes": 710,
-"wr": 7.543
-},
-{
-"id": "tt38915678",
-"tmdb_id": 1578079,
-"name": "Dorothy",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
-"overview": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them.",
-"genres": [
-"Crime",
-"Drama"
-],
-"imdb_rating": 7.7,
-"imdb_votes": 6211,
-"wr": 7.505
+"wr": 7.546
 },
 {
 "id": "tt38123566",
@@ -11656,8 +11670,40 @@
 "Comedy"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 7396,
-"wr": 7.445
+"imdb_votes": 7501,
+"wr": 7.447
+},
+{
+"id": "tt38915678",
+"tmdb_id": 1578079,
+"name": "Dorothy",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/o3r5DmWhOKdFmeIUoRJj4CvCqOP.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/wlJmF47IHYwzVpG1qA6aYA0UHj.jpg",
+"overview": "In rural Tamil Nadu, two inseparable childhood friends navigate a world shaped by caste, violence and toxic masculinity, until a compassionate woman enters their lives and quietly challenges the social order around them.",
+"genres": [
+"Crime",
+"Drama"
+],
+"imdb_rating": 7.6,
+"imdb_votes": 6798,
+"wr": 7.433
+},
+{
+"id": "tt40428579",
+"tmdb_id": 1644705,
+"name": "Police Family",
+"year": 2026,
+"poster": null,
+"background": null,
+"overview": "At a Madurai police station, Vinoth—the son of powerful Chennai gangster Dhana—is brutally beaten by four policemen led by SI Raja and secretly dumped outside the city. The next day, he is found murdered.  Blaming the officers, Dhana unleashes ruthless revenge on them and their families. As fear and suspicion close in, SI Raja races to uncover the real killer—before Dhana’s trap destroys everything.  Who truly killed Vinoth?  What was the motive?  The shocking truth erupts in the climax.",
+"genres": [
+"Thriller",
+"Crime"
+],
+"imdb_rating": 9.3,
+"imdb_votes": 605,
+"wr": 7.432
 },
 {
 "id": "tt37737315",
@@ -11673,8 +11719,8 @@
 "Drama"
 ],
 "imdb_rating": 7.6,
-"imdb_votes": 6659,
-"wr": 7.43
+"imdb_votes": 6687,
+"wr": 7.431
 },
 {
 "id": "tt33029123",
@@ -11689,59 +11735,8 @@
 "Drama"
 ],
 "imdb_rating": 7.7,
-"imdb_votes": 4152,
-"wr": 7.427
-},
-{
-"id": "tt40428579",
-"tmdb_id": 1644705,
-"name": "Police Family",
-"year": 2026,
-"poster": null,
-"background": null,
-"overview": "At a Madurai police station, Vinoth—the son of powerful Chennai gangster Dhana—is brutally beaten by four policemen led by SI Raja and secretly dumped outside the city. The next day, he is found murdered.  Blaming the officers, Dhana unleashes ruthless revenge on them and their families. As fear and suspicion close in, SI Raja races to uncover the real killer—before Dhana’s trap destroys everything.  Who truly killed Vinoth?  What was the motive?  The shocking truth erupts in the climax.",
-"genres": [
-"Thriller",
-"Crime"
-],
-"imdb_rating": 9.3,
-"imdb_votes": 604,
-"wr": 7.427
-},
-{
-"id": "tt32741341",
-"tmdb_id": 1504848,
-"name": "Leader",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/eitNeP5lMT67piVVA8h31lb5keN.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/sa3TBhb5S4ppfDcUuiAq2MYKra2.jpg",
-"overview": "An ordinary man becomes trapped between warring criminal factions and law enforcement, forcing him to use his wits to survive while shielding his loved ones from the deadly crossfire that threatens to consume them all.",
-"genres": [
-"Action",
-"Drama"
-],
-"imdb_rating": 7.5,
-"imdb_votes": 7216,
-"wr": 7.353
-},
-{
-"id": "tt43723233",
-"tmdb_id": 1728763,
-"name": "Drones",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/k14luImbnzAhFZzqFKgvVrnOF4D.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/7bIrEDdkZCMjLf2pz9YS8t8r2D2.jpg",
-"overview": "A sleepwalking student, a mysterious miniature artist, an ancient witch, a doll house of trapped souls, and a cop cursed by love collide in a surreal world.",
-"genres": [
-"Romance",
-"Comedy",
-"Mystery",
-"Horror",
-"Fantasy"
-],
-"imdb_rating": 7.9,
-"imdb_votes": 1872,
-"wr": 7.341
+"imdb_votes": 4202,
+"wr": 7.431
 },
 {
 "id": "tt38589436",
@@ -11756,9 +11751,42 @@
 "Drama",
 "Thriller"
 ],
-"imdb_rating": 9.8,
-"imdb_votes": 425,
-"wr": 7.341
+"imdb_rating": 9.6,
+"imdb_votes": 510,
+"wr": 7.415
+},
+{
+"id": "tt32741341",
+"tmdb_id": 1504848,
+"name": "Leader",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/eitNeP5lMT67piVVA8h31lb5keN.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/sa3TBhb5S4ppfDcUuiAq2MYKra2.jpg",
+"overview": "An ordinary man becomes trapped between warring criminal factions and law enforcement, forcing him to use his wits to survive while shielding his loved ones from the deadly crossfire that threatens to consume them all.",
+"genres": [
+"Action",
+"Drama"
+],
+"imdb_rating": 7.5,
+"imdb_votes": 7223,
+"wr": 7.354
+},
+{
+"id": "tt39674550",
+"tmdb_id": 1631717,
+"name": "Dream Girl",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/lFGujFFdclNXyqr9Yq2bpUxnLVP.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/5BKPdDLOUc0T8zLPnvkfPOswDRV.jpg",
+"overview": "He Falls in Love With an Angel Who Appears in His Dreams. That Love Ends in Heartbreak. Yet The Same Emotions Continue in Real Life Without Changing a Single Frame. The Story Follows How the Hero, Carrying the Same Love in His Heart, Finds a Way to Reclaim the Angel He Lost in His Dream, This Time in Reality",
+"genres": [
+"Romance",
+"Comedy",
+"Drama"
+],
+"imdb_rating": 8.3,
+"imdb_votes": 1090,
+"wr": 7.344
 },
 {
 "id": "tt43727339",
@@ -11774,8 +11802,8 @@
 "Thriller"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 1303,
-"wr": 7.316
+"imdb_votes": 1308,
+"wr": 7.321
 },
 {
 "id": "tt42262473",
@@ -11791,8 +11819,25 @@
 "Family"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 5141,
-"wr": 7.304
+"imdb_votes": 5356,
+"wr": 7.311
+},
+{
+"id": "tt32909364",
+"tmdb_id": 1327835,
+"name": "Mookuthi Amman 2",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/dNNzsstJeQxnESyH0hZcLGblLMz.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/mxrT9YpOPuLq2PpSehAuCGCqu8r.jpg",
+"overview": "A queen sacrifices herself to protect her son, the prince, from invading enemies.Mookuthi Amman returns to protect the child and confronts a mysterious woman who embodies a new and dangerous evil.",
+"genres": [
+"Fantasy",
+"Drama",
+"Comedy"
+],
+"imdb_rating": 7.5,
+"imdb_votes": 5318,
+"wr": 7.31
 },
 {
 "id": "tt35712605",
@@ -11805,58 +11850,25 @@
 "genres": [
 "Drama"
 ],
-"imdb_rating": 7.6,
-"imdb_votes": 3309,
-"wr": 7.297
+"imdb_rating": 7.5,
+"imdb_votes": 3376,
+"wr": 7.226
 },
 {
-"id": "tt39674550",
-"tmdb_id": 1631717,
-"name": "Dream Girl",
+"id": "tt39130951",
+"tmdb_id": 1593339,
+"name": "Yaarra Antha Paiyan Naanthan Antha Paiyan",
 "year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/lFGujFFdclNXyqr9Yq2bpUxnLVP.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/5BKPdDLOUc0T8zLPnvkfPOswDRV.jpg",
-"overview": "He Falls in Love With an Angel Who Appears in His Dreams. That Love Ends in Heartbreak. Yet The Same Emotions Continue in Real Life Without Changing a Single Frame. The Story Follows How the Hero, Carrying the Same Love in His Heart, Finds a Way to Reclaim the Angel He Lost in His Dream, This Time in Reality",
+"poster": "https://image.tmdb.org/t/p/w500/dfyjU8XdjWzhVYGEhMYR16wrxu8.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/ajPkRtIi64sDWXQ5VE6vy2dzO4E.jpg",
+"overview": "Vijay and Shalini’s marriage is crumbling under constant misunderstandings. In the same city, Deepika loses her alcoholic husband Manikandan and is left drowning in loneliness.  Seeking comfort, Deepika and Vijay cross the line and fall into a secret affair.But danger strikes when Sukumar, a corrupt sub-inspector obsessed with Deepika, begins  hunting her for his own desires. As guilt closes in on Vijay and suspicion rises for Shalini, Deepika is trapped between a forbidden relationship and a ruthless predator.  Will Shalini discover the truth? And can Deepika escape Sukumar’s grip before everything collapses?",
 "genres": [
-"Romance",
-"Comedy",
-"Drama"
-],
-"imdb_rating": 8.2,
-"imdb_votes": 1091,
-"wr": 7.289
-},
-{
-"id": "tt37971394",
-"tmdb_id": 1515729,
-"name": "Blast",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/lpsUpXieodUhN6DlK9ZDnjkysLk.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
-"overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
-"genres": [
-"Action",
-"Thriller"
-],
-"imdb_rating": 7.3,
-"imdb_votes": 18101,
-"wr": 7.247
-},
-{
-"id": "tt39089210",
-"tmdb_id": 1786905,
-"name": "All Pass",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/sQiLftJQCZPjZuzpn8Xzb5I6tlW.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/tKRDOQrGawdeVws7GT3kiJDsl63.jpg",
-"overview": "Three families from different parts of North Chennai come together through circumstances and, despite financial struggles, decide to live under one roof in Sathya Nagar. Their friendship grows into a close-knit bond, with the three families living like one. But when a conflict threatens this unity and puts their relationships at risk, they must face its consequences and decide whether their bond can survive.",
-"genres": [
-"Family",
-"Drama"
+"Drama",
+"Romance"
 ],
 "imdb_rating": 8.1,
-"imdb_votes": 1109,
-"wr": 7.244
+"imdb_votes": 1027,
+"wr": 7.213
 },
 {
 "id": "tt39255646",
@@ -11871,31 +11883,79 @@
 "Drama"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 3066,
-"wr": 7.204
+"imdb_votes": 3116,
+"wr": 7.209
 },
 {
-"id": "tt39130951",
-"tmdb_id": 1593339,
-"name": "Yaarra Antha Paiyan Naanthan Antha Paiyan",
+"id": "tt39089210",
+"tmdb_id": 1786905,
+"name": "All Pass",
 "year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/dfyjU8XdjWzhVYGEhMYR16wrxu8.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/ajPkRtIi64sDWXQ5VE6vy2dzO4E.jpg",
-"overview": "Vijay and Shalini’s marriage is crumbling under constant misunderstandings. In the same city, Deepika loses her alcoholic husband Manikandan and is left drowning in loneliness.  Seeking comfort, Deepika and Vijay cross the line and fall into a secret affair.But danger strikes when Sukumar, a corrupt sub-inspector obsessed with Deepika, begins  hunting her for his own desires. As guilt closes in on Vijay and suspicion rises for Shalini, Deepika is trapped between a forbidden relationship and a ruthless predator.  Will Shalini discover the truth? And can Deepika escape Sukumar’s grip before everything collapses?",
+"poster": "https://image.tmdb.org/t/p/w500/sQiLftJQCZPjZuzpn8Xzb5I6tlW.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/tKRDOQrGawdeVws7GT3kiJDsl63.jpg",
+"overview": "Three families from different parts of North Chennai come together through circumstances and, despite financial struggles, decide to live under one roof in Sathya Nagar. Their friendship grows into a close-knit bond, with the three families living like one. But when a conflict threatens this unity and puts their relationships at risk, they must face its consequences and decide whether their bond can survive.",
 "genres": [
-"Drama",
-"Romance"
+"Family",
+"Drama"
 ],
-"imdb_rating": 7.9,
-"imdb_votes": 1028,
-"wr": 7.109
+"imdb_rating": 8.0,
+"imdb_votes": 1120,
+"wr": 7.199
+},
+{
+"id": "tt48954397",
+"tmdb_id": 1634545,
+"name": "Signal at 11:30",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/czlaICKGbzAeGh9h9fD7xRIYrsK.jpg",
+"background": null,
+"overview": "A late night commute turns into a nightmare when a sudden road encounter triggers pure chaos. Santhosh Prathap and Bhavya Trikha race across dark city streets to escape deadly pursuers in the dark shadows before dawn breaks.",
+"genres": [
+"Mystery",
+"Thriller"
+],
+"imdb_rating": 10.0,
+"imdb_votes": 319,
+"wr": 7.196
+},
+{
+"id": "tt35434009",
+"tmdb_id": 1728047,
+"name": "Delivery Boy",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/5JykVg5yWm5QiFyeEBq3diDmI5.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/simwM18UKG0DSZXvzdKYM6ihUch.jpg",
+"overview": "A young food delivery rider, who dreams of becoming a police officer, is forced to steal money to save his critically injured mother. Months later, when he discovers that the same man has been falsely accused of murder, he risks everything to save the life he once unknowingly changed forever.",
+"genres": [
+"Action",
+"Drama"
+],
+"imdb_rating": 9.4,
+"imdb_votes": 404,
+"wr": 7.193
+},
+{
+"id": "tt37971394",
+"tmdb_id": 1515729,
+"name": "Blast",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/lpsUpXieodUhN6DlK9ZDnjkysLk.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/xsoKAonKy1zk5XoQoUG1dUXDCKH.jpg",
+"overview": "A seemingly ordinary family must unleash their hidden martial arts skills when they clash with a ruthless criminal gang tied to corruption and violence.",
+"genres": [
+"Action",
+"Thriller"
+],
+"imdb_rating": 7.2,
+"imdb_votes": 18219,
+"wr": 7.153
 },
 {
 "id": "tt35836025",
 "tmdb_id": 1408162,
 "name": "Vishwanath & Sons",
 "year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/mLsvCffzpxxDwC7yVLJSLLjgzoq.jpg",
+"poster": "https://image.tmdb.org/t/p/w500/f5yXF2vBOxZcPxvw1P7kXXqOVFV.jpg",
 "background": "https://image.tmdb.org/t/p/w1280/nfNaAiiILjYRc2CKkId1ZfPTtlh.jpg",
 "overview": "A celebrated Olympian shooter travels to America looking for a donor to help his sick child — but unexpected romance complicates his search.",
 "genres": [
@@ -11904,8 +11964,8 @@
 "Comedy"
 ],
 "imdb_rating": 7.1,
-"imdb_votes": 10383,
-"wr": 7.029
+"imdb_votes": 10806,
+"wr": 7.032
 },
 {
 "id": "tt38267486",
@@ -11920,8 +11980,8 @@
 "Family"
 ],
 "imdb_rating": 7.4,
-"imdb_votes": 1719,
-"wr": 6.994
+"imdb_votes": 1726,
+"wr": 6.997
 },
 {
 "id": "tt38693888",
@@ -11937,8 +11997,24 @@
 "Drama"
 ],
 "imdb_rating": 7.0,
-"imdb_votes": 9441,
-"wr": 6.933
+"imdb_votes": 9520,
+"wr": 6.934
+},
+{
+"id": "tt35682855",
+"tmdb_id": 1431738,
+"name": "Anbil Avan",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/4sMOtNG5oMNfBOc3WwWYzEJ3tnw.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/uHSlzN0WbaNMgmmgkpQlod9hWje.jpg",
+"overview": "A married couple attempts to start a good life together, but unexpected trouble traps them in an unsettling situation that forces them to fight back for their survival.",
+"genres": [
+"Romance",
+"Thriller"
+],
+"imdb_rating": 7.1,
+"imdb_votes": 3173,
+"wr": 6.909
 },
 {
 "id": "tt11247720",
@@ -11954,23 +12030,7 @@
 ],
 "imdb_rating": 8.6,
 "imdb_votes": 328,
-"wr": 6.865
-},
-{
-"id": "tt38990721",
-"tmdb_id": 1620357,
-"name": "Lakshmikanthan Kolai Vazhakku",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/pGS1KRODHNYzR35slcgJp9NzMiP.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/zOwMpeSzfAQCxfhm2Me8cN1eBib.jpg",
-"overview": "A young man convicted of murder awaits execution, while a conflicted judge, an aging hangman, and a morally torn jailer confront the weight of justice, guilt, and humanity in the final hours before dawn.",
-"genres": [
-"Crime",
-"Drama"
-],
-"imdb_rating": 7.9,
-"imdb_votes": 540,
-"wr": 6.858
+"wr": 6.869
 },
 {
 "id": "tt37174734",
@@ -11985,24 +12045,24 @@
 "Action"
 ],
 "imdb_rating": 8.2,
-"imdb_votes": 406,
-"wr": 6.845
+"imdb_votes": 407,
+"wr": 6.85
 },
 {
-"id": "tt38947564",
-"tmdb_id": 1542884,
-"name": "4 Idiots",
+"id": "tt38990721",
+"tmdb_id": 1620357,
+"name": "Lakshmikanthan Kolai Vazhakku",
 "year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/zcHMRPurZAF9SOrKIwT2WtjX9JH.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/ikKdgB2wHJo17OF2R9ejllsYPgk.jpg",
-"overview": "King, Queen, Jack, and Ace-four misfits surviving through petty crimes in Chennai-found their world turned upside down when COVID-19 lockdowns shut down public transport, their main source of income. Desperate for a way out, King discovered an audio recording about a bungalow filled with black money, supposedly guarded by a lone watchman. Seeing it as their golden opportunity, the gang set out to execute the perfect heist. However, upon entering the bungalow, the door slammed shut behind them, and a chilling voice welcomed them. The so-called security guard was none other than Pulibaba, a notorious gangster. With a gun in hand, he forced them to surrender their belongings and made a sinister phone call: \"Doctor, the delivery is ready... Eight kidneys.",
+"poster": "https://image.tmdb.org/t/p/w500/pGS1KRODHNYzR35slcgJp9NzMiP.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/zOwMpeSzfAQCxfhm2Me8cN1eBib.jpg",
+"overview": "A young man convicted of murder awaits execution, while a conflicted judge, an aging hangman, and a morally torn jailer confront the weight of justice, guilt, and humanity in the final hours before dawn.",
 "genres": [
-"Comedy",
-"Thriller"
+"Crime",
+"Drama"
 ],
-"imdb_rating": 7.5,
-"imdb_votes": 838,
-"wr": 6.845
+"imdb_rating": 7.8,
+"imdb_votes": 545,
+"wr": 6.83
 },
 {
 "id": "tt35723557",
@@ -12018,8 +12078,8 @@
 "Drama"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 6596,
-"wr": 6.82
+"imdb_votes": 6673,
+"wr": 6.822
 },
 {
 "id": "tt41101621",
@@ -12033,8 +12093,8 @@
 "Drama"
 ],
 "imdb_rating": 7.5,
-"imdb_votes": 728,
-"wr": 6.803
+"imdb_votes": 738,
+"wr": 6.81
 },
 {
 "id": "tt39988920",
@@ -12047,23 +12107,55 @@
 "genres": [],
 "imdb_rating": 7.8,
 "imdb_votes": 508,
-"wr": 6.802
+"wr": 6.806
+},
+{
+"id": "tt38947564",
+"tmdb_id": 1542884,
+"name": "4 Idiots",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/zcHMRPurZAF9SOrKIwT2WtjX9JH.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/ikKdgB2wHJo17OF2R9ejllsYPgk.jpg",
+"overview": "King, Queen, Jack, and Ace-four misfits surviving through petty crimes in Chennai-found their world turned upside down when COVID-19 lockdowns shut down public transport, their main source of income. Desperate for a way out, King discovered an audio recording about a bungalow filled with black money, supposedly guarded by a lone watchman. Seeing it as their golden opportunity, the gang set out to execute the perfect heist. However, upon entering the bungalow, the door slammed shut behind them, and a chilling voice welcomed them. The so-called security guard was none other than Pulibaba, a notorious gangster. With a gun in hand, he forced them to surrender their belongings and made a sinister phone call: \"Doctor, the delivery is ready... Eight kidneys.",
+"genres": [
+"Comedy",
+"Thriller"
+],
+"imdb_rating": 7.4,
+"imdb_votes": 841,
+"wr": 6.803
+},
+{
+"id": "tt18933846",
+"tmdb_id": 926867,
+"name": "Nooru Kodi Vaanavil",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/gSJodOp12s5qFU3pO9Cz1sjQSYZ.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/oiFiQY14r8mcqCfNmnaPLBzdbnJ.jpg",
+"overview": "Vino and Fenny's lives intertwine in a poignant tale of love, hope, and heartbreak.",
+"genres": [
+"Romance",
+"Drama"
+],
+"imdb_rating": 7.0,
+"imdb_votes": 2034,
+"wr": 6.77
 },
 {
 "id": "tt24075166",
 "tmdb_id": 1398084,
 "name": "Salliyargal",
 "year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/23YYV6nqEkrsBCxpfcNkY1ZUqOc.jpg",
-"background": null,
-"overview": "Set against the backdrop of the Tamil Eelam battlefield, the story follows a group of courageous doctors who work tirelessly in an underground bunker to save lives amidst the chaos of war. Balancing their duty to humanity over allegiance, they treat both allies and enemies alike, showcasing resilience, compassion, and ethical strength even in the face of grave danger and moral dilemmas. The narrative highlights the enduring spirit of humanitarianism in the most harrowing of circumstances, inspired by historical and cultural values.",
+"poster": "https://image.tmdb.org/t/p/w500/J69uqtfSBvx2Sifu0IdpLoSsy5.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/fxK2hKjd40wfLCoACzxGTYecF0m.jpg",
+"overview": "Amidst the Sri Lankan civil war, doctors toil in a hideout to treat both allies and foes. Despite facing peril, ethical quandaries and constant turmoil, they remain steadfast..",
 "genres": [
 "War",
 "Drama"
 ],
 "imdb_rating": 8.0,
 "imdb_votes": 380,
-"wr": 6.765
+"wr": 6.769
 },
 {
 "id": "tt36926733",
@@ -12078,24 +12170,8 @@
 "Drama"
 ],
 "imdb_rating": 6.9,
-"imdb_votes": 3439,
-"wr": 6.764
-},
-{
-"id": "tt33095205",
-"tmdb_id": 1686999,
-"name": "Enna Vilai",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/NkklX4xp3BlLmlMT0LXehkStJZ.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/80DEQikGK5bSlbyBbNWV9ieVy6g.jpg",
-"overview": "A humble fisherman from Rameswaram lives a quiet life with his family until he finds a gold pendant washed ashore. What initially seems like a blessing soon turns into a nightmare when false accusations threaten his peace and dignity, forcing him to stand up against a powerful system.",
-"genres": [
-"Drama",
-"Thriller"
-],
-"imdb_rating": 7.0,
-"imdb_votes": 1716,
-"wr": 6.741
+"imdb_votes": 3459,
+"wr": 6.766
 },
 {
 "id": "tt44636709",
@@ -12109,9 +12185,25 @@
 "Thriller",
 "Mystery"
 ],
-"imdb_rating": 7.4,
-"imdb_votes": 602,
-"wr": 6.711
+"imdb_rating": 7.5,
+"imdb_votes": 603,
+"wr": 6.752
+},
+{
+"id": "tt33095205",
+"tmdb_id": 1686999,
+"name": "Enna Vilai",
+"year": 2026,
+"poster": "https://image.tmdb.org/t/p/w500/NkklX4xp3BlLmlMT0LXehkStJZ.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/80DEQikGK5bSlbyBbNWV9ieVy6g.jpg",
+"overview": "A humble fisherman from Rameswaram lives a quiet life with his family until he finds a gold pendant washed ashore. What initially seems like a blessing soon turns into a nightmare when false accusations threaten his peace and dignity, forcing him to stand up against a powerful system.",
+"genres": [
+"Drama",
+"Thriller"
+],
+"imdb_rating": 6.9,
+"imdb_votes": 1784,
+"wr": 6.685
 },
 {
 "id": "tt37458112",
@@ -12128,91 +12220,23 @@
 "Action"
 ],
 "imdb_rating": 6.7,
-"imdb_votes": 6504,
-"wr": 6.646
+"imdb_votes": 6608,
+"wr": 6.648
 },
 {
-"id": "tt23865792",
-"tmdb_id": 1607661,
-"name": "Aazhi",
+"id": "tt38496328",
+"tmdb_id": 1566325,
+"name": "Mellisai",
 "year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/1SQ0PL6bf0IHdf2xV8sIiMbc8Wq.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/tYCUdUBtVWLKj7MghRFkUi3ZDRY.jpg",
-"overview": "Mukhila's Father Murthy comes to know about Arul and Mukhilas love affair. Murthy, who works as a boat mechanic, kidnaps Arul in a boat and beats him up. He plans to kill Arul so that he will not fall in love with his daughter. When the boat breaks down in the sea, Murthy, foot stuck in the motor and is both of them survived the rainstorm or not.",
+"poster": "https://image.tmdb.org/t/p/w500/tkXbSUHh9XhEwUQkSiCZxUfbtYm.jpg",
+"background": "https://image.tmdb.org/t/p/w1280/gQDE6lZPqnIQk3hI5YXWyBb1aWf.jpg",
+"overview": "A beautiful family drama woven around a central theme of father daughter bond which emphasizes human emotions at its depths.A daughters wish to make her dad participate in a reality show singing competition forms the crux of this emotional family dramaThe story takes place in two different time lines which reflects all these emotions in a poetic harmony of love, ambition, failure, success and the wheel of life.",
 "genres": [
-"Action",
-"Drama"
+"Drama",
+"Family"
 ],
-"imdb_rating": 7.3,
-"imdb_votes": 393,
-"wr": 6.579
-},
-{
-"id": "tt8555488",
-"tmdb_id": 564338,
-"name": "Maayabimbum",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/6zMiVFdjJ4JXlkeHctHYQQOtEoy.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/1MHPvsrLnntPnR2KjyGr5LmUdJX.jpg",
-"overview": "A man’s illusion of love turns tragic when misplaced desire and misunderstanding pull him into consequences he never anticipated.",
-"genres": [
-"Romance",
-"Drama"
-],
-"imdb_rating": 7.0,
-"imdb_votes": 633,
-"wr": 6.569
-},
-{
-"id": "tt36931126",
-"tmdb_id": 1505305,
-"name": "Immortal",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/9wGj5f5AAOVZ8nHvEy5SaHlmogH.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/4akmXHqanJ2r7efr9tyJT08oFMm.jpg",
-"overview": "An unsuspecting man finds himself at the center of a series of mysterious deaths, forcing him to confront a truth that could cost him everything.",
-"genres": [
-"Romance",
-"Thriller",
-"Horror",
-"Fantasy"
-],
-"imdb_rating": 6.7,
-"imdb_votes": 2021,
-"wr": 6.566
-},
-{
-"id": "tt39260895",
-"tmdb_id": 1538273,
-"name": "Pyaar Prema Kalyanam",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/AjaNAeMXOrK9n0YqGqX0Lz5qxYu.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/jgsptBYJbuO7omWLOj1HNsqvgLM.jpg",
-"overview": "When a bride refuses to leave her family home after marriage, her husband must find out if he can adjust to life under his in-laws' roof.",
-"genres": [
-"Romance",
-"Comedy",
-"Drama"
-],
-"imdb_rating": 6.7,
-"imdb_votes": 1983,
-"wr": 6.564
-},
-{
-"id": "tt39122419",
-"tmdb_id": 1518247,
-"name": "Happy Raj",
-"year": 2026,
-"poster": "https://image.tmdb.org/t/p/w500/8hmB6KNUFFzChYJxngIp063H2YR.jpg",
-"background": "https://image.tmdb.org/t/p/w1280/fug20H3qffP941XVDJCnpY61GVn.jpg",
-"overview": "A city romance meets a rural family invasion. What follows is chaos, comedy, and heartfelt moments. The story unfolds as a joyful entertainer that explores love, cultural clashes, and the importance of family bonds.",
-"genres": [
-"Romance",
-"Comedy",
-"Drama"
-],
-"imdb_rating": 6.7,
-"imdb_votes": 1622,
-"wr": 6.546
+"imdb_rating": 7.1,
+"imdb_votes": 669,
+"wr": 6.621
 }
 ]
